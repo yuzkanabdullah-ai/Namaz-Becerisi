@@ -2027,6 +2027,10 @@
           return true;
         }
 
+        if (step.pose === `niyet`) {
+          return false;
+        }
+
         try {
           if (`speechSynthesis` in window && window.speechSynthesis) {
             const textToSpeak = step.trans ? `${step.banner}. ${step.trans}` : step.banner;
