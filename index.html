@@ -1849,11 +1849,12 @@
       function buildPrayerSteps(vakitKey, rekatObj) {
         const steps = [];
         const total = rekatObj.count;
+        const NIYET_AUDIO = [`ses/niyet.mp3`];
         const TEKBIR_GIRIS = [`ses/tekbir_giris.mp3`];
         const TEKBIR_TAHIYYAT = [`ses/tekbir_tahiyyat.mp3`];
         const TEKBIR_GENEL = [`ses/tekbir_genel.mp3`];
 
-        steps.push({ pose: `niyet`, rekatLabel: `Hazırlık`, banner: `Niyet`, arabic: ``, trans: rekatObj.niyet, meaning: `Kıbleye dönülür ve kılınacak namaza kalben niyet edilir.`, duration: 5000 });
+        steps.push({ pose: `niyet`, rekatLabel: `Hazırlık`, banner: `Niyet`, arabic: ``, trans: rekatObj.niyet, meaning: `Kıbleye dönülür ve kılınacak namaza kalben niyet edilir.`, audio: NIYET_AUDIO, duration: 6000 });
         steps.push({ pose: `tekbir`, rekatLabel: `Başlangıç`, banner: `İftitah Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: TEXTS.tekbir.meaning, audio: TEKBIR_GIRIS, duration: 5000 });
 
         for (let r = 1; r <= total; r += 1) {
@@ -2036,10 +2037,6 @@
 
           playNextFile();
           return true;
-        }
-
-        if (step.pose === `niyet`) {
-          return false;
         }
 
         try {
