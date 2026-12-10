@@ -1854,8 +1854,8 @@
         const TEKBIR_TAHIYYAT = [`ses/tekbir_tahiyyat.mp3`];
         const TEKBIR_GENEL = [`ses/tekbir_genel.mp3`];
 
-        steps.push({ pose: `niyet`, rekatLabel: `Hazırlık`, banner: `Niyet`, arabic: ``, trans: rekatObj.niyet, meaning: `Kıbleye dönülür ve kılınacak namaza kalben niyet edilir.`, audio: NIYET_AUDIO, duration: 6000 });
-        steps.push({ pose: `tekbir`, rekatLabel: `Başlangıç`, banner: `İftitah Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: TEXTS.tekbir.meaning, audio: TEKBIR_GIRIS, duration: 5000 });
+        steps.push({ pose: `niyet`, rekatLabel: `Hazırlık`, banner: `Niyet`, arabic: ``, trans: rekatObj.niyet, meaning: `Kıbleye dönülür ve kılınacak namaza kalben niyet edilir.`, audio: NIYET_AUDIO, duration: 8100 });
+        steps.push({ pose: `tekbir`, rekatLabel: `Başlangıç`, banner: `İftitah Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: TEXTS.tekbir.meaning, audio: TEKBIR_GIRIS, duration: 5500 });
 
         for (let r = 1; r <= total; r += 1) {
           const rLabel = `${r}. Rekât`;
@@ -1876,31 +1876,31 @@
             pushSentenceSteps(steps, `kiyam`, rLabel, `İhlas Suresi`, TEXTS.ihlasParts);
           }
 
-          steps.push({ pose: `ruku`, rekatLabel: rLabel, banner: `Rükûya Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek rükûya eğilinir.`, audio: TEKBIR_GENEL, duration: 5000 });
+          steps.push({ pose: `ruku`, rekatLabel: rLabel, banner: `Rükûya Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek rükûya eğilinir.`, audio: TEKBIR_GENEL, duration: 4400 });
           steps.push({ pose: `ruku`, rekatLabel: rLabel, banner: `Rükû`, trans: TEXTS.ruku.trans, meaning: TEXTS.ruku.meaning, audio: TEXTS.ruku.audio, duration: 7500 });
-          steps.push({ pose: `kavme`, rekatLabel: rLabel, banner: `Rükûdan Doğrulma (Kavme)`, trans: TEXTS.kavme.trans, meaning: TEXTS.kavme.meaning, audio: TEXTS.kavme.audio, duration: 8000 });
-          steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `1. Secdeye Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek secdeye gidilir.`, audio: TEKBIR_GENEL, duration: 5000 });
+          steps.push({ pose: `kavme`, rekatLabel: rLabel, banner: `Rükûdan Doğrulma (Kavme)`, trans: TEXTS.kavme.trans, meaning: TEXTS.kavme.meaning, audio: TEXTS.kavme.audio, duration: 7000 });
+          steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `1. Secdeye Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek secdeye gidilir.`, audio: TEKBIR_GENEL, duration: 4400 });
           steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `1. Secde`, trans: TEXTS.secde.trans, meaning: TEXTS.secde.meaning, audio: TEXTS.secde.audio, duration: 7500 });
-          steps.push({ pose: `celse`, rekatLabel: rLabel, banner: `İki Secde Arası Oturuş Tekbiri (Celse)`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek secdeden doğrulup iki secde arasında kısa süre oturulur.`, audio: TEKBIR_GENEL, duration: 5000 });
-          steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `2. Secdeye Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek ikinci secdeye gidilir.`, audio: TEKBIR_GENEL, duration: 5000 });
+          steps.push({ pose: `celse`, rekatLabel: rLabel, banner: `İki Secde Arası Oturuş Tekbiri (Celse)`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek secdeden doğrulup iki secde arasında kısa süre oturulur.`, audio: TEKBIR_GENEL, duration: 4400 });
+          steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `2. Secdeye Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek ikinci secdeye gidilir.`, audio: TEKBIR_GENEL, duration: 4400 });
           steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `2. Secde`, trans: TEXTS.secde.trans, meaning: TEXTS.secde.meaning, audio: TEXTS.secde.audio, duration: 7500 });
 
           if (r === 2 && total > 2) {
-            steps.push({ pose: `oturus`, rekatLabel: `2. Rekât Sonu`, banner: `İlk Oturuş Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: `Oturuş vaziyetine geçerken “Allâhü Ekber” (Allah en büyüktür) denir.`, audio: TEKBIR_TAHIYYAT, duration: 5000 });
+            steps.push({ pose: `oturus`, rekatLabel: `2. Rekât Sonu`, banner: `İlk Oturuş Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: `Oturuş vaziyetine geçerken “Allâhü Ekber” (Allah en büyüktür) denir.`, audio: TEKBIR_TAHIYYAT, duration: 3800 });
             pushSentenceSteps(steps, `oturus`, `2. Rekât Sonu`, `İlk Oturuş · Ettehiyyâtü`, TEXTS.tahiyyatParts);
           }
 
           if (r === total) {
-            steps.push({ pose: `oturus`, rekatLabel: `Son Oturuş`, banner: `Son Oturuş Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: `Oturuş vaziyetine geçerken “Allâhü Ekber” (Allah en büyüktür) denir.`, audio: TEKBIR_TAHIYYAT, duration: 5000 });
+            steps.push({ pose: `oturus`, rekatLabel: `Son Oturuş`, banner: `Son Oturuş Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: `Oturuş vaziyetine geçerken “Allâhü Ekber” (Allah en büyüktür) denir.`, audio: TEKBIR_TAHIYYAT, duration: 3800 });
             pushSentenceSteps(steps, `oturus`, `Son Oturuş`, `Son Oturuş · Ettehiyyâtü`, TEXTS.tahiyyatParts);
             pushSentenceSteps(steps, `oturus`, `Son Oturuş`, `Allâhümme Salli`, TEXTS.salliParts);
             pushSentenceSteps(steps, `oturus`, `Son Oturuş`, `Allâhümme Bârik`, TEXTS.barikParts);
             steps.push({ pose: `selam_sag`, rekatLabel: `Tamamlanış`, banner: `Sağa Selam`, trans: TEXTS.selamSag.trans, meaning: TEXTS.selamSag.meaning, audio: TEXTS.selamSag.audio, duration: TEXTS.selamSag.duration });
             steps.push({ pose: `selam_sol`, rekatLabel: `Tamamlanış`, banner: `Sola Selam`, trans: TEXTS.selamSol.trans, meaning: TEXTS.selamSol.meaning, audio: TEXTS.selamSol.audio, duration: TEXTS.selamSol.duration });
           } else if (!(r === 2 && total > 2)) {
-            steps.push({ pose: `kiyam`, rekatLabel: `${r + 1}. Rekâta Kalkış`, banner: `${r + 1}. Rekâta Kalkış Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Secdeden “Allâhü Ekber” (Allah en büyüktür) diyerek ${r + 1}. rekât için ayağa kalkılır.`, audio: TEKBIR_GENEL, duration: 5000 });
+            steps.push({ pose: `kiyam`, rekatLabel: `${r + 1}. Rekâta Kalkış`, banner: `${r + 1}. Rekâta Kalkış Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Secdeden “Allâhü Ekber” (Allah en büyüktür) diyerek ${r + 1}. rekât için ayağa kalkılır.`, audio: TEKBIR_GENEL, duration: 4400 });
           } else {
-            steps.push({ pose: `kiyam`, rekatLabel: `3. Rekâta Kalkış`, banner: `3. Rekâta Kalkış Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `İlk oturuştan “Allâhü Ekber” (Allah en büyüktür) diyerek 3. rekât için ayağa kalkılır.`, audio: TEKBIR_GENEL, duration: 5000 });
+            steps.push({ pose: `kiyam`, rekatLabel: `3. Rekâta Kalkış`, banner: `3. Rekâta Kalkış Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `İlk oturuştan “Allâhü Ekber” (Allah en büyüktür) diyerek 3. rekât için ayağa kalkılır.`, audio: TEKBIR_GENEL, duration: 4400 });
           }
         }
         return steps;
