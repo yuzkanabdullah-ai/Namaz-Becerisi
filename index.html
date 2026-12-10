@@ -1,0 +1,2802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Namaz Becerisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #fbfbfd;
+      --surface-container-low: #f5f5f7;
+      --surface-container: #e8e8ed;
+      --surface-container-high: #dcdce1;
+      --on-surface: #1d1d1f;
+      --on-surface-variant: #6e6e73;
+      --outline: #d2d2d7;
+      --outline-variant: #e5e5ea;
+      --primary: #006bd6;
+      --primary-hover: #0058b0;
+      --on-primary: #ffffff;
+      --primary-container: #e8f1fd;
+      --on-primary-container: #0058b0;
+      --secondary: #bf4800;
+      --tertiary: #1d1d1f;
+      --error: #d70015;
+      --on-error: #ffffff;
+      --data-3: #248a3d;
+      --positive: #248a3d;
+      --positive-container: #e6f4ea;
+      --warning: #b25000;
+      --warning-container: #fef1e6;
+      --focus: #006bd6;
+      --font-headline: 'Inter Tight', sans-serif;
+      --font-body: 'Inter', sans-serif;
+      --font-label: 'Inter', sans-serif;
+      --font-arabic: 'Amiri', serif;
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+      --font-scale: 1;
+      --rounded-md: 0.75rem;
+      --rounded-lg: 1.25rem;
+      --rounded-xl: 1.75rem;
+      --rounded-full: 9999px;
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --headline-tracking: -0.035em;
+      --heading-tracking: -0.02em;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+    }
+
+    :root.theme-female {
+      --primary: #dc2626;
+      --primary-hover: #b91c1c;
+      --on-primary: #ffffff;
+      --primary-container: #fee2e2;
+      --on-primary-container: #991b1b;
+      --secondary: #ef4444;
+      --focus: #dc2626;
+    }
+
+    :root.theme-dark {
+      color-scheme: dark;
+      --background: #121214;
+      --surface-container-low: #1c1c1e;
+      --surface-container: #2c2c2e;
+      --surface-container-high: #3a3a3c;
+      --on-surface: #f2f2f7;
+      --on-surface-variant: #98989d;
+      --outline: #38383a;
+      --outline-variant: #2c2c2e;
+      --primary: #0a84ff;
+      --primary-hover: #409cff;
+      --on-primary: #ffffff;
+      --primary-container: #003260;
+      --on-primary-container: #b0d4ff;
+      --secondary: #ff9f0a;
+      --tertiary: #f2f2f7;
+      --error: #ff453a;
+      --on-error: #ffffff;
+      --data-3: #30d158;
+      --positive: #30d158;
+      --positive-container: #0c3315;
+      --warning: #ff9f0a;
+      --warning-container: #3a2608;
+      --focus: #0a84ff;
+    }
+
+    :root.theme-female.theme-dark {
+      --primary: #ff453a;
+      --primary-hover: #ff6961;
+      --on-primary: #ffffff;
+      --primary-container: #4a1515;
+      --on-primary-container: #ffb4ab;
+      --secondary: #ff6961;
+      --focus: #ff453a;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100dvh;
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.5;
+      color: var(--on-surface);
+      background-color: var(--background);
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+
+    button, input, select, textarea { font-family: inherit; }
+
+    .page-shell {
+      width: 100%;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--background);
+    }
+
+    .app {
+      width: 100%;
+      height: 100dvh;
+      background-color: var(--background);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* TOPBAR */
+    .topbar {
+      min-height: 60px;
+      flex-shrink: 0;
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--background);
+      border-bottom: 1px solid var(--outline-variant);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .topbar-left {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-width: 0;
+      flex: 1;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+      flex-shrink: 0;
+    }
+
+    .icon-btn-img {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+    }
+
+    .topbar-title-group {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar-eyebrow {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--secondary);
+      line-height: 1.2;
+    }
+
+    .topbar-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    .icon-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--rounded-full);
+      border: 0;
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .icon-btn:active {
+      transform: scale(0.95);
+      background-color: var(--surface-container-high);
+    }
+
+    .icon-btn.is-active {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    /* MAIN CONTENT */
+    .content {
+      flex: 1;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      scrollbar-width: none;
+    }
+
+    .content::-webkit-scrollbar { display: none; }
+
+    .view {
+      width: 100%;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      animation: viewEnter var(--dur-short) var(--ease-out);
+    }
+
+    @keyframes viewEnter {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* HOME VIEW */
+    .home-intro {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding-top: var(--space-xs);
+    }
+
+    .home-heading {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 700;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.1;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .home-lede {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: var(--space-xs) 0 0;
+    }
+
+    .progress-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: var(--label-size);
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .resume-banner {
+      background-color: var(--primary-container);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      border: 0;
+      cursor: pointer;
+      text-align: left;
+      width: 100%;
+      min-height: 48px;
+    }
+
+    .resume-label {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-primary-container);
+      display: block;
+    }
+
+    .resume-title {
+      font-family: var(--font-headline);
+      font-size: var(--body-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .resume-cta {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--primary);
+      white-space: nowrap;
+    }
+
+    .vakit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .vakit-card {
+      background-color: var(--surface-container-low);
+      border: 0;
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      min-height: 132px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .vakit-card:active {
+      transform: scale(0.98);
+      background-color: var(--surface-container);
+    }
+
+    .vakit-card.yatsi {
+      grid-column: span 2;
+      min-height: 132px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .vakit-yatsi-inner {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      text-align: left;
+    }
+
+    .vakit-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .vakit-icon-wrap {
+      width: 72px;
+      height: 72px;
+      border-radius: var(--rounded-md);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .vakit-icon-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .vakit-card.is-done {
+      box-shadow: inset 0 0 0 2px var(--positive);
+    }
+
+    .chevron {
+      color: var(--on-surface-variant);
+      font-size: 1.15rem;
+      line-height: 1;
+      font-weight: 500;
+    }
+
+    .vakit-name {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      margin-top: var(--space-xs);
+    }
+
+    .vakit-sub {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .vakit-yatsi-right {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .extra-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      margin-top: auto;
+    }
+
+    .extra-card {
+      background-color: var(--surface-container-low);
+      border: 0;
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .extra-card:active { background-color: var(--surface-container); }
+
+    .extra-left {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      min-width: 0;
+    }
+
+    .extra-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--rounded-full);
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    /* REKAT SELECTION VIEW */
+    .rekat-panel {
+      flex: 1;
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg) var(--space-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: var(--space-sm);
+    }
+
+    .rekat-icon-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: var(--rounded-full);
+      background-color: var(--primary-container);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      margin-bottom: var(--space-xs);
+    }
+
+    .rekat-heading {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 700;
+      letter-spacing: var(--headline-tracking);
+      line-height: 1.05;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .rekat-summary {
+      font-size: var(--body-size);
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-sm);
+      max-width: 34ch;
+    }
+
+    .rekat-list {
+      width: 100%;
+      max-width: 340px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .rekat-btn {
+      width: 100%;
+      min-height: 52px;
+      padding: var(--space-sm) var(--space-lg);
+      border: 0;
+      border-radius: var(--rounded-full);
+      background-color: var(--primary);
+      color: var(--on-primary);
+      font-size: var(--body-size);
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .rekat-btn:active { transform: scale(0.98); background-color: var(--primary-hover); }
+
+    .rekat-btn-meta {
+      font-size: var(--label-size);
+      font-weight: 500;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      background-color: var(--background);
+      color: var(--primary);
+    }
+
+    .rekat-btn.is-completed {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+    }
+
+    .rekat-btn.is-completed .rekat-btn-meta {
+      background-color: var(--positive-container);
+      color: var(--positive);
+    }
+
+    /* PRAYER STEP PLAYER VIEW */
+    .prayer-top-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .prayer-context-chip {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-primary-container);
+      background-color: var(--primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .prayer-quick-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .chip-action-btn {
+      min-height: 32px;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      border: 0;
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .chip-action-btn.is-on {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .progress-strip {
+      width: 100%;
+      height: 6px;
+      background-color: var(--surface-container);
+      border-radius: var(--rounded-full);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--primary);
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-short) var(--ease-out);
+    }
+
+    .pose-stage {
+      min-height: 244px;
+      height: auto;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pose-svg-wrap {
+      width: 224px;
+      height: 224px;
+      max-width: 56vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .pose-img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+      border-radius: var(--rounded-md);
+    }
+
+    .pose-img.pose-img-compact {
+      transform: translateY(0%) scale(0.85);
+      transform-origin: center;
+    }
+
+    .pose-info-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: var(--space-xs);
+      padding-left: var(--space-xs);
+      min-width: 0;
+    }
+
+    .pose-rekat-tag {
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+    }
+
+    .pose-title {
+      font-family: var(--font-headline);
+      font-size: clamp(1.0625rem, 1rem + 0.4vw, 1.35rem);
+      font-weight: 700;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      line-height: 1.15;
+    }
+
+    .pose-cue {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      line-height: 1.35;
+    }
+
+    .step-timer-track {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      background-color: var(--surface-container);
+    }
+
+    .step-timer-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--primary);
+    }
+
+    .step-banner {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: calc(var(--body-size) * var(--font-scale));
+      text-align: center;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      flex-shrink: 0;
+    }
+
+    .reading-stage {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: var(--space-md);
+      padding: var(--space-sm) var(--space-xs);
+    }
+
+    .trans-text {
+      font-size: calc(1.45rem * var(--font-scale));
+      font-weight: 700;
+      color: var(--on-surface);
+      line-height: 1.4;
+      max-width: 44ch;
+    }
+
+    .meaning-text {
+      font-size: calc(1.15rem * var(--font-scale));
+      color: var(--on-surface-variant);
+      line-height: 1.5;
+      max-width: 48ch;
+    }
+
+    .arabic-text {
+      font-family: var(--font-arabic);
+      font-size: calc(1.35rem * var(--font-scale));
+      color: var(--on-surface-variant);
+      line-height: 1.5;
+      max-width: 48ch;
+      direction: rtl;
+    }
+
+    .step-meta {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+      padding-top: var(--space-xs);
+    }
+
+    .complete-card {
+      background-color: var(--positive-container);
+      color: var(--on-surface);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: var(--space-sm);
+    }
+
+    .complete-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      color: var(--positive);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border-radius: var(--rounded-full);
+      border: 0;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      font-size: var(--body-size);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+      border-radius: var(--rounded-full);
+      border: 0;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      font-size: var(--body-size);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .step-drawer {
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      max-height: 280px;
+      overflow-y: auto;
+    }
+
+    .step-drawer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: var(--space-xs);
+    }
+
+    .step-drawer-title {
+      font-family: var(--font-headline);
+      font-size: var(--body-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .step-jump-item {
+      border: 0;
+      background-color: var(--background);
+      border-radius: var(--rounded-md);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      text-align: left;
+      cursor: pointer;
+      min-height: 44px;
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      font-weight: 500;
+    }
+
+    .step-jump-item.is-current {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      font-weight: 700;
+    }
+
+    /* PLAYER BAR */
+    .player-bar {
+      min-height: 72px;
+      flex-shrink: 0;
+      border-top: 1px solid var(--outline-variant);
+      background-color: var(--background);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .player-mini-btn {
+      border: 0;
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: var(--label-size);
+      min-width: 48px;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded-full);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .player-mini-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    .play-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--rounded-full);
+      border: 0;
+      background-color: var(--primary);
+      color: var(--on-primary);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .play-circle:active { transform: scale(0.95); background-color: var(--primary-hover); }
+
+    /* INFO, ABDEST, SARTLAR, SETTINGS CARDS */
+    .info-box {
+      background-color: var(--surface-container-low);
+      border: 0;
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      font-size: var(--body-size);
+      line-height: 1.55;
+    }
+
+    .info-box h3 {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      margin: 0 0 var(--space-xs);
+    }
+
+    .info-box p { margin: 0; color: var(--on-surface-variant); }
+
+    .eyebrow-tag {
+      display: inline-block;
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+    }
+
+    .checklist-stack { display: flex; flex-direction: column; gap: var(--space-sm); }
+
+    .abdest-item {
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+      border: 0;
+      width: 100%;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .abdest-item.is-checked { background-color: var(--primary-container); }
+
+    .abdest-num {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--rounded-full);
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--label-size);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .abdest-item.is-checked .abdest-num {
+      background-color: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .abdest-body { flex: 1; min-width: 0; }
+
+    .abdest-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      color: var(--on-surface);
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+
+    .farz-badge {
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded-full);
+      background-color: var(--warning-container);
+      color: var(--warning);
+    }
+
+    .abdest-desc {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-top: var(--space-xs);
+      line-height: 1.45;
+    }
+
+    .segmented-row {
+      display: flex;
+      background-color: var(--surface-container);
+      border-radius: var(--rounded-full);
+      padding: var(--space-xs);
+      gap: var(--space-xs);
+      margin-top: var(--space-sm);
+    }
+
+    .seg-btn {
+      flex: 1;
+      min-height: 40px;
+      border-radius: var(--rounded-full);
+      border: 0;
+      background-color: transparent;
+      color: var(--on-surface-variant);
+      font-weight: 600;
+      font-size: var(--label-size);
+      cursor: pointer;
+    }
+
+    .seg-btn.active { background-color: var(--background); color: var(--on-surface); }
+
+    .sart-card {
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .sart-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      color: var(--on-surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .sart-index { font-size: var(--label-size); color: var(--primary); font-weight: 600; }
+    .sart-desc { font-size: var(--label-size); color: var(--on-surface-variant); line-height: 1.45; }
+
+    .setting-label {
+      display: block;
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      margin-bottom: var(--space-xs);
+    }
+
+    .pill-row { display: flex; gap: var(--space-sm); margin-top: var(--space-sm); flex-wrap: wrap; }
+
+    .pill-btn {
+      flex: 1;
+      min-width: 84px;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: var(--label-size);
+      cursor: pointer;
+    }
+
+    .pill-btn.active { background-color: var(--primary); color: var(--on-primary); }
+
+    .toggle-list { display: flex; flex-direction: column; gap: var(--space-sm); margin-top: var(--space-sm); }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      background-color: var(--background);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-md);
+      min-height: 48px;
+    }
+
+    .toggle-text { font-size: var(--body-size); font-weight: 500; color: var(--on-surface); }
+
+    .switch-btn {
+      width: 50px;
+      height: 30px;
+      border-radius: var(--rounded-full);
+      border: 0;
+      background-color: var(--surface-container-high);
+      padding: 3px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .switch-btn[aria-checked="true"] { background-color: var(--primary); }
+
+    .switch-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: var(--rounded-full);
+      background-color: var(--background);
+      transition: transform var(--dur-micro) var(--ease-out);
+    }
+
+    .switch-btn[aria-checked="true"] .switch-thumb { transform: translateX(20px); }
+
+    .danger-btn {
+      width: 100%;
+      min-height: 44px;
+      border-radius: var(--rounded-full);
+      border: 0;
+      background-color: var(--surface-container);
+      color: var(--error);
+      font-weight: 600;
+      font-size: var(--body-size);
+      cursor: pointer;
+      margin-top: var(--space-sm);
+    }
+
+    .danger-btn.is-armed { background-color: var(--error); color: var(--on-error); }
+
+    .status-toast {
+      font-size: var(--label-size);
+      color: var(--positive);
+      font-weight: 600;
+      margin-top: var(--space-xs);
+      min-height: 18px;
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="app" id="appRoot">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="backBtn" class="icon-btn hidden" type="button" aria-label="Geri dön">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <span id="topbarEyebrow" class="topbar-eyebrow">Adım adım kılavuz</span>
+            <h1 id="topbarTitle" class="topbar-title">Namaz Becerisi</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="topAbdestBtn" class="icon-btn" type="button" aria-label="Abdest Rehberi" title="Abdest Rehberi">
+            <img class="icon-btn-img" src="ikon/abdest_simgesi.png" alt="Abdest">
+          </button>
+          <button id="topSartlarBtn" class="icon-btn" type="button" aria-label="Namazın Şartları" title="Namazın Şartları">
+            <img class="icon-btn-img" src="ikon/bilgi_simgesi.png" alt="Şartlar">
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="Ayarlar" title="Ayarlar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <section id="homeView" class="view" aria-label="Vakit seçimi">
+          <div class="home-intro">
+            <div>
+              <h2 class="home-heading">Vakit Seçin</h2>
+              <p class="home-lede">Beş vakit farz namaz, abdest ve temel şartlar</p>
+            </div>
+            <span id="homeProgressPill" class="progress-pill">0 / 5 farz</span>
+          </div>
+
+          <button id="resumeBanner" class="resume-banner hidden" type="button">
+            <div>
+              <span class="resume-label">Kaldığınız yer</span>
+              <span id="resumeTitle" class="resume-title"></span>
+            </div>
+            <span class="resume-cta">Devam et ›</span>
+          </button>
+
+          <div class="vakit-grid">
+            <button class="vakit-card" type="button" data-vakit="sabah">
+              <div class="vakit-top">
+                <span class="vakit-icon-wrap" aria-hidden="true">
+                  <img class="vakit-icon-img" src="ikon/sabah.png" alt="">
+                </span>
+                <span class="chevron" aria-hidden="true">›</span>
+              </div>
+              <div>
+                <div class="vakit-name">Sabah</div>
+                <div class="vakit-sub">2 Rekât Farz · Fecir</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ogle">
+              <div class="vakit-top">
+                <span class="vakit-icon-wrap" aria-hidden="true">
+                  <img class="vakit-icon-img" src="ikon/ogle.png" alt="">
+                </span>
+                <span class="chevron" aria-hidden="true">›</span>
+              </div>
+              <div>
+                <div class="vakit-name">Öğle</div>
+                <div class="vakit-sub">4 Rekât Farz · Zuhur</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ikindi">
+              <div class="vakit-top">
+                <span class="vakit-icon-wrap" aria-hidden="true">
+                  <img class="vakit-icon-img" src="ikon/ikindi.png" alt="">
+                </span>
+                <span class="chevron" aria-hidden="true">›</span>
+              </div>
+              <div>
+                <div class="vakit-name">İkindi</div>
+                <div class="vakit-sub">4 Rekât Farz · Asr</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="aksam">
+              <div class="vakit-top">
+                <span class="vakit-icon-wrap" aria-hidden="true">
+                  <img class="vakit-icon-img" src="ikon/aksam.png" alt="">
+                </span>
+                <span class="chevron" aria-hidden="true">›</span>
+              </div>
+              <div>
+                <div class="vakit-name">Akşam</div>
+                <div class="vakit-sub">3 Rekât Farz · Mağrib</div>
+              </div>
+            </button>
+
+            <button class="vakit-card yatsi" type="button" data-vakit="yatsi">
+              <div class="vakit-yatsi-inner">
+                <span class="vakit-icon-wrap" aria-hidden="true">
+                  <img class="vakit-icon-img" src="ikon/yatsi.png" alt="">
+                </span>
+                <div>
+                  <div class="vakit-name" style="margin-top:0;">Yatsı</div>
+                  <div class="vakit-sub">4 Rekât Farz · İşâ</div>
+                </div>
+              </div>
+            </button>
+          </div>
+
+
+        </section>
+
+        <section id="rekatView" class="view hidden" aria-label="Rekât seçimi">
+          <div class="rekat-panel">
+            <div id="rekatIcon" class="rekat-icon-circle" aria-hidden="true"></div>
+            <h2 id="rekatHeading" class="rekat-heading">Sabah</h2>
+            <p id="rekatSubheading" class="rekat-summary">2 rekât sünnet ve 2 rekât farzdan oluşur.</p>
+            <div id="rekatList" class="rekat-list"></div>
+          </div>
+        </section>
+
+        <section id="prayerView" class="view hidden" aria-label="Namaz becerisi">
+          <div class="prayer-top-strip">
+            <span id="prayerContextChip" class="prayer-context-chip">Sabah · 2 Rekât Sünnet</span>
+            <div class="prayer-quick-actions">
+              <button id="stepListToggleBtn" class="chip-action-btn" type="button" aria-expanded="false">Adımlar</button>
+              <span id="stepMeta" class="chip-action-btn" style="cursor:default;pointer-events:none;">Adım 1 / 1</span>
+            </div>
+          </div>
+
+          <div class="progress-strip" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <div id="stepDrawer" class="step-drawer hidden" aria-label="Adım listesi">
+            <div class="step-drawer-header">
+              <span class="step-drawer-title">Namaz Adımları</span>
+              <button id="closeDrawerBtn" class="chip-action-btn" type="button">Kapat</button>
+            </div>
+            <div id="stepDrawerList" style="display:flex;flex-direction:column;gap:var(--space-xs);"></div>
+          </div>
+
+          <div id="poseStage" class="pose-stage">
+            <div id="poseSvgWrap" class="pose-svg-wrap" aria-hidden="true"></div>
+            <div class="pose-info-col">
+              <span id="poseRekatTag" class="pose-rekat-tag">Başlangıç</span>
+              <div id="poseTitle" class="pose-title">Niyet</div>
+              <div id="poseCue" class="pose-cue">Kıbleye yönelip kalben niyet edilir.</div>
+            </div>
+            <div class="step-timer-track">
+              <div id="stepTimerFill" class="step-timer-fill"></div>
+            </div>
+          </div>
+
+          <div id="stepBanner" class="step-banner">Niyet</div>
+
+          <div class="reading-stage">
+            <div id="arabicLine" class="arabic-text"></div>
+            <div id="transLine" class="trans-text"></div>
+            <div id="meaningLine" class="meaning-text"></div>
+          </div>
+
+          <div id="completeCard" class="complete-card hidden">
+            <div class="complete-title">Bu bölüm tamamlandı</div>
+            <p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">
+              Dilerseniz baştan tekrar edebilir veya vakit ekranına dönebilirsiniz.
+            </p>
+            <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;justify-content:center;">
+              <button id="restartPrayerBtn" class="btn-secondary" type="button">Baştan Tekrarla</button>
+              <button id="backToRekatBtn" class="btn-primary" type="button">Vakitlere Dön</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="abdestView" class="view hidden" aria-label="Abdest alma rehberi">
+          <div class="info-box">
+            <span class="eyebrow-tag">Namaz öncesi hazırlık</span>
+            <h3>Abdest Nasıl Alınır?</h3>
+            <p>Abdeste başlamadan önce niyet edilir ve “Bismillâhirrahmânirrahîm” denir. Organlar sağdan başlanarak sırasıyla yıkanır; suyu israf etmemeye özen gösterilir.</p>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:var(--space-sm);">
+            <span id="abdestProgressText" class="progress-pill">0 / 8 adım tamamlandı</span>
+            <button id="resetAbdestBtn" class="chip-action-btn" type="button">İşaretleri Temizle</button>
+          </div>
+          <div id="abdestChecklist" class="checklist-stack"></div>
+        </section>
+
+        <section id="sartlarView" class="view hidden" aria-label="Namazın şartları">
+          <div class="info-box">
+            <span class="eyebrow-tag">12 temel rükün ve hazırlık</span>
+            <h3>Namazın Şartları</h3>
+            <p>Namazın geçerli olması için yerine getirilmesi gereken altı hazırlık (dışındaki) ve altı uygulama (içindeki) şartı vardır.</p>
+          </div>
+          <div class="segmented-row" role="tablist" aria-label="Şart kategorisi">
+            <button id="tabDis" class="seg-btn active" type="button" role="tab" aria-selected="true">Dışındaki 6 Şart</button>
+            <button id="tabIc" class="seg-btn" type="button" role="tab" aria-selected="false">İçindeki 6 Şart</button>
+          </div>
+          <div id="sartlarList" class="checklist-stack"></div>
+        </section>
+
+        <section id="settingsView" class="view hidden" aria-label="Ayarlar">
+          <div class="info-box">
+            <span class="setting-label">TEMA (GÖRÜNÜM)</span>
+            <p>Açık tema veya karanlık (gece) modu tercihini seçin.</p>
+            <div class="pill-row" id="themeRow">
+              <button class="pill-btn active" type="button" data-theme="light">Açık Mod</button>
+              <button class="pill-btn" type="button" data-theme="dark">Gece Modu</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">CİNSİYET SEÇ</span>
+            <p>Namaz pozisyonu görselleri seçtiğiniz cinsiyete göre gösterilir.</p>
+            <div class="pill-row" id="genderRow">
+              <button class="pill-btn active" type="button" data-gender="e">Erkek</button>
+              <button class="pill-btn" type="button" data-gender="k">Bayan</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Yazı Boyutu</span>
+            <p>Okunuş ve Türkçe anlam satırlarının boyutunu ayarlayın.</p>
+            <div class="pill-row" id="fontScaleRow">
+              <button class="pill-btn" type="button" data-scale="0.9">Küçük</button>
+              <button class="pill-btn active" type="button" data-scale="1">Normal</button>
+              <button class="pill-btn" type="button" data-scale="1.2">Büyük</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Sesli Rehber</span>
+            <p>Adım geçişlerinde sesli okuma veya yumuşak uyarı sesi tercihini seçin.</p>
+            <div class="pill-row" id="audioModeRow">
+              <button class="pill-btn active" type="button" data-audio="voice">Sesli Okuma</button>
+              <button class="pill-btn" type="button" data-audio="chime">Geçiş Sesi</button>
+              <button class="pill-btn" type="button" data-audio="silent">Sessiz</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Otomatik Akış Hızı</span>
+            <p>Oynat (▶) tuşu aktifken bir sonraki adıma geçiş hızını belirleyin.</p>
+            <div class="pill-row" id="speedSettingRow">
+              <button class="pill-btn" type="button" data-speed="0.75">0.75x</button>
+              <button class="pill-btn active" type="button" data-speed="1">1.0x</button>
+              <button class="pill-btn" type="button" data-speed="1.25">1.25x</button>
+              <button class="pill-btn" type="button" data-speed="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Görünüm Katmanları</span>
+            <p>Namaz adım ekranında hangi metinlerin gösterileceğini seçin.</p>
+            <div class="toggle-list">
+              <div class="toggle-row">
+                <span class="toggle-text">Arapça Okunuş</span>
+                <button id="toggleArabicBtn" class="switch-btn" type="button" role="switch" aria-checked="false" aria-label="Arapça okunuşu göster"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">Türkçe Okunuş</span>
+                <button id="toggleTransBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="Türkçe okunuşu göster"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">Türkçe Anlamı (Meal)</span>
+                <button id="toggleMeaningBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="Türkçe anlamını göster"><span class="switch-thumb"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Kayıtlı İlerleme</span>
+            <p>Tamamlanan rekât işaretlerini ve abdest kontrol listesini sıfırlayabilirsiniz.</p>
+            <button id="resetProgressBtn" class="danger-btn" type="button">İlerlemeyi Sıfırla</button>
+            <div id="resetStatus" class="status-toast" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="playerBar" class="player-bar hidden">
+        <button id="speedBtn" class="player-mini-btn" type="button" aria-label="Oynatma hızı">1.0x</button>
+        <button id="prevStepBtn" class="player-mini-btn" type="button" aria-label="Önceki adım">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+        </button>
+        <button id="playToggleBtn" class="play-circle" type="button" aria-label="Oynat veya Duraklat">
+          <svg id="playIconSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <button id="nextStepBtn" class="player-mini-btn" type="button" aria-label="Sonraki adım">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        </button>
+        <button id="fontCycleBtn" class="player-mini-btn" type="button" aria-label="Yazı boyutu değiştir">Aa</button>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const TEXTS = {
+        tekbir: {
+          arabic: `اَللّٰهُ اَكْبَرُ`,
+          trans: `Allâhü Ekber`,
+          meaning: `Allah en büyüktür.`,
+          audio: [`ses/tekbir_giris.mp3`]
+        },
+        subhanekeParts: [
+          {
+            arabic: `سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ`,
+            trans: `Sübhânekellâhümme ve bi hamdik`,
+            meaning: `Allah'ım! Sen eksik sıfatlardan münezzehsin, seni hamdinle tesbih ederim.`,
+            audio: [`ses/subhaneke_1.mp3`],
+            duration: 3500
+          },
+          {
+            arabic: `وَتَبَارَكَ اسْمُكَ`,
+            trans: `Ve tebârakesmük`,
+            meaning: `Senin adın mübarektir.`,
+            audio: [`ses/subhaneke_2.mp3`],
+            duration: 2000
+          },
+          {
+            arabic: `وَتَعَالٰى جَدُّكَ`,
+            trans: `Ve teâlâ ceddük`,
+            meaning: `Senin şanın yücedir.`,
+            audio: [`ses/subhaneke_3.mp3`],
+            duration: 2000
+          },
+          {
+            arabic: `وَلَا اِلٰهَ غَيْرُكَ`,
+            trans: `Ve lâ ilâhe ğayrük`,
+            meaning: `Senden başka ilâh yoktur.`,
+            audio: [`ses/subhaneke_4.mp3`],
+            duration: 2500
+          }
+        ],
+        euzu: {
+          arabic: `أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ`,
+          trans: `Eûzü billâhi mineş-şeytânirracîm`,
+          meaning: `Kovulmuş şeytandan Allah'a sığınırım.`,
+          audio: [`ses/euzu.mp3`],
+          duration: 4500
+        },
+        besmele: {
+          arabic: `بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ`,
+          trans: `Bismillâhirrahmânirrahîm`,
+          meaning: `Rahmân ve Rahîm olan Allah'ın adıyla.`,
+          audio: [`ses/besmele.mp3`],
+          duration: 3500
+        },
+        fatihaParts: [
+          {
+            arabic: `اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ`,
+            trans: `Elhamdü lillâhi rabbil-âlemîn`,
+            meaning: `Hamd, âlemlerin Rabbi Allah'a mahsustur.`,
+            audio: [`ses/fatiha_1.mp3`],
+            duration: 3500
+          },
+          {
+            arabic: `اَلرَّحْمٰنِ الرَّحِيمِ`,
+            trans: `Errahmânirrahîm`,
+            meaning: `O, Rahmân ve Rahîm'dir.`,
+            audio: [`ses/fatiha_2.mp3`],
+            duration: 2500
+          },
+          {
+            arabic: `مَالِكِ يَوْمِ الدِّينِ`,
+            trans: `Mâliki yevmiddîn`,
+            meaning: `Hesap ve ceza gününün sahibidir.`,
+            audio: [`ses/fatiha_3.mp3`],
+            duration: 3500
+          },
+          {
+            arabic: `اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِينُ`,
+            trans: `İyyâke na'büdü ve iyyâke nestaîn`,
+            meaning: `Yalnız sana ibadet eder ve yalnız senden yardım dileriz.`,
+            audio: [`ses/fatiha_4.mp3`],
+            duration: 4500
+          },
+          {
+            arabic: `اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ`,
+            trans: `İhdinessırâtal-müstakîm`,
+            meaning: `Bizi dosdoğru yola ilet;`,
+            audio: [`ses/fatiha_5.mp3`],
+            duration: 3500
+          },
+          {
+            arabic: `صِرَاطَ الَّذِينَ اَنْعَمْتَ عَلَيْهِمْ`,
+            trans: `Sırâtallezîne en'amte aleyhim`,
+            meaning: `Kendilerine nimet verdiklerinin yoluna;`,
+            audio: [`ses/fatiha_6.mp3`],
+            duration: 4500
+          },
+          {
+            arabic: `غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ`,
+            trans: `Ğayril-mağdûbi aleyhim ve leddâllîn`,
+            meaning: `Gazaba uğrayanların ve sapıtanların yoluna değil.`,
+            audio: [`ses/fatiha_7.mp3`],
+            duration: 10500
+          },
+          {
+            arabic: `اٰمِينَ`,
+            trans: `Âmîn`,
+            meaning: `Rabbimiz, duamızı kabul buyur.`,
+            audio: [`ses/fatiha_8.mp3`],
+            duration: 1800
+          }
+        ],
+        kevserParts: [
+          {
+            arabic: `اِنَّا اَعْطَيْنَاكَ الْكَوْثَرَ`,
+            trans: `İnnâ a'taynâkel-kevser`,
+            meaning: `Şüphesiz biz sana Kevser'i verdik.`,
+            audio: [`ses/kevser_1.mp3`],
+            duration: 4500
+          },
+          {
+            arabic: `فَصَلِّ لِرَبِّكَ وَانْحَرْ`,
+            trans: `Fesalli lirabbike venhar`,
+            meaning: `Öyleyse Rabbin için namaz kıl ve kurban kes.`,
+            audio: [`ses/kevser_2.mp3`],
+            duration: 2500
+          },
+          {
+            arabic: `اِنَّ شَانِئَكَ هُوَ الْاَبْتَرُ`,
+            trans: `İnne şânieke hüvel-ebter`,
+            meaning: `Asıl sonu kesik olan, sana kin besleyendir.`,
+            audio: [`ses/kevser_3.mp3`],
+            duration: 4500
+          }
+        ],
+        ihlasParts: [
+          {
+            arabic: `قُلْ هُوَ اللّٰهُ اَحَدٌ`,
+            trans: `Kul hüvellâhü ehad`,
+            meaning: `De ki: O, Allah'tır, tektir.`,
+            audio: [`ses/ihlas_1.mp3`],
+            duration: 2500
+          },
+          {
+            arabic: `اَللّٰهُ الصَّمَدُ`,
+            trans: `Allâhüssamed`,
+            meaning: `Allah Samed'dir (her şey O'na muhtaçtır).`,
+            audio: [`ses/ihlas_2.mp3`],
+            duration: 2500
+          },
+          {
+            arabic: `لَمْ يَلِدْ وَلَمْ يُولَدْ`,
+            trans: `Lem yelid ve lem yûled`,
+            meaning: `Doğurmamış ve doğrulmamıştır.`,
+            audio: [`ses/ihlas_3.mp3`],
+            duration: 3500
+          },
+          {
+            arabic: `وَلَمْ يَكُنْ لَهُ كُفُوًا اَحَدٌ`,
+            trans: `Ve lem yekün lehû küfüven ehad`,
+            meaning: `Hiçbir şey O'na denk değildir.`,
+            audio: [`ses/ihlas_4.mp3`],
+            duration: 3500
+          }
+        ],
+        ruku: {
+          arabic: `سُبْحَانَ رَبِّيَ الْعَظِيمِ`,
+          trans: `Sübhâne Rabbiye'l-Azîm (3 kez)`,
+          meaning: `Yüce Rabbim her türlü eksiklikten münezzehtir.`,
+          audio: [`ses/ruku_1.mp3`, `ses/ruku_2.mp3`, `ses/ruku_3.mp3`]
+        },
+        kavme: {
+          arabic: `سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ ۝ رَبَّنَا لَكَ الْحَمْدُ`,
+          trans: `Semiallâhü limen hamideh. Rabbenâ lekel-hamd.`,
+          meaning: `Allah, kendisine hamd edeni işitir. Rabbimiz, hamd sanadır.`,
+          audio: [`ses/semiallahu.mp3`, `ses/rabbenalekelhamd.mp3`]
+        },
+        secde: {
+          arabic: `سُبْحَانَ رَبِّيَ الْاَعْلٰى`,
+          trans: `Sübhâne Rabbiye'l-A'lâ (3 kez)`,
+          meaning: `En yüce olan Rabbim her türlü eksiklikten münezzehtir.`,
+          audio: [`ses/subhanerabbiyelala_1.mp3`, `ses/subhanerabbiyelala_2.mp3`, `ses/subhanerabbiyelala_3.mp3`]
+        },
+        celse: {
+          arabic: `اَللّٰهُ اَكْبَرُ`,
+          trans: `Allâhü Ekber (İki secde arası kısa oturuş)`,
+          meaning: `Secdeden doğrulup bir tesbih miktarı oturulur, ardından ikinci secdeye gidilir.`,
+          audio: [`ses/tekbir.mp3`]
+        },
+        tahiyyatParts: [
+          {
+            arabic: `اَلتَّحِيَّاتُ لِلّٰهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ`,
+            trans: `Ettehiyyâtü lillâhi vessalevâtü vettayyibât`,
+            meaning: `Bütün sözlü, bedensel ve malî ibadetler Allah'a mahsustur.`,
+            audio: [`ses/tahiyyat_1.mp3`],
+            duration: 4500
+          },
+          {
+            arabic: `اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ`,
+            trans: `Esselâmü aleyke eyyühen-nebiyyü ve rahmetullâhi ve berekâtüh`,
+            meaning: `Ey Peygamber, Allah'ın selamı, rahmeti ve bereketi üzerine olsun.`,
+            audio: [`ses/tahiyyat_2.mp3`],
+            duration: 5500
+          },
+          {
+            arabic: `اَلسَّلَامُ عَلَيْنَا وَعَلٰى عِبَادِ اللّٰهِ الصَّالِحِينَ`,
+            trans: `Esselâmü aleynâ ve alâ ibâdillâhis-sâlihîn`,
+            meaning: `Selam bizim ve Allah'ın salih kullarının üzerine olsun.`,
+            audio: [`ses/tahiyyat_3.mp3`],
+            duration: 5500
+          },
+          {
+            arabic: `اَشْهَدُ اَنْ لَا اِلٰهَ اِلَّا اللّٰهُ`,
+            trans: `Eşhedü en lâ ilâhe illallâh`,
+            meaning: `Şahitlik ederim ki Allah'tan başka ilâh yoktur.`,
+            audio: [`ses/tahiyyat_4.mp3`],
+            duration: 3500
+          },
+          {
+            arabic: `وَاَشْهَدُ اَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ`,
+            trans: `Ve eşhedü enne Muhammeden abdühû ve rasûlüh`,
+            meaning: `Ve yine şahitlik ederim ki Muhammed O'nun kulu ve elçisidir.`,
+            audio: [`ses/tahiyyat_5.mp3`],
+            duration: 4500
+          }
+        ],
+        salliParts: [
+          {
+            arabic: `اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ`,
+            trans: `Allâhümme salli alâ Muhammedin ve alâ âli Muhammed`,
+            meaning: `Allah'ım! Muhammed'e ve Muhammed'in ümmetine rahmet eyle.`,
+            audio: [`ses/salli_1.mp3`],
+            duration: 6500
+          },
+          {
+            arabic: `كَمَا صَلَّيْتَ عَلٰى اِبْرَاهِيمَ وَعَلٰى اٰلِ اِبْرَاهِيمَ`,
+            trans: `Kemâ salleyte alâ İbrâhîme ve alâ âli İbrâhîm`,
+            meaning: `İbrahim'e ve İbrahim'in ümmetine rahmet ettiğin gibi.`,
+            audio: [`ses/salli_2.mp3`],
+            duration: 5500
+          },
+          {
+            arabic: `اِنَّكَ حَمِيدٌ مَجِيدٌ`,
+            trans: `İnneke hamîdün mecîd`,
+            meaning: `Şüphesiz sen övülmeye layık ve şanı yücesin.`,
+            audio: [`ses/salli_3.mp3`],
+            duration: 3500
+          }
+        ],
+        barikParts: [
+          {
+            arabic: `اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ`,
+            trans: `Allâhümme bârik alâ Muhammedin ve alâ âli Muhammed`,
+            meaning: `Allah'ım! Muhammed'i ve Muhammed'in ümmetini mübarek kıl.`,
+            audio: [`ses/barik_1.mp3`],
+            duration: 6500
+          },
+          {
+            arabic: `كَمَا بَارَكْتَ عَلٰى اِبْرَاهِيمَ وَعَلٰى اٰلِ اِبْرَاهِيمَ`,
+            trans: `Kemâ bârekte alâ İbrâhîme ve alâ âli İbrâhîm`,
+            meaning: `İbrahim'i ve İbrahim'in ümmetini mübarek kıldığın gibi.`,
+            audio: [`ses/barik_2.mp3`],
+            duration: 6500
+          },
+          {
+            arabic: `اِنَّكَ حَمِيدٌ مَجِيدٌ`,
+            trans: `İnneke hamîdün mecîd`,
+            meaning: `Şüphesiz sen övülmeye layık ve şanı yücesin.`,
+            audio: [`ses/barik_3.mp3`],
+            duration: 3500
+          }
+        ],
+        selamSag: {
+          arabic: `اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ`,
+          trans: `Esselâmü aleyküm ve rahmetullâh (Sağa)`,
+          meaning: `Baş sağ omuza çevrilerek selam verilir: Allah'ın selamı ve rahmeti üzerinize olsun.`,
+          audio: [`ses/salam_1.mp3`],
+          duration: 3500
+        },
+        selamSol: {
+          arabic: `اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ`,
+          trans: `Esselâmü aleyküm ve rahmetullâh (Sola)`,
+          meaning: `Baş sol omuza çevrilerek selam verilir: Allah'ın selamı ve rahmeti üzerinize olsun.`,
+          audio: [`ses/salam_2.mp3`],
+          duration: 4500
+        }
+      };
+
+      const VAKITLER = {
+        sabah: {
+          name: `Sabah`, sub: `Fecir`, summary: `2 rekât farz namazı.`,
+          iconSvg: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10V2"></path><path d="m4.93 10.93 1.41 1.41"></path><path d="M2 18h2"></path><path d="M20 18h2"></path><path d="m19.07 10.93-1.41 1.41"></path><path d="M22 22H2"></path><path d="m8 6 4-4 4 4"></path><path d="M16 18a4 4 0 0 0-8 0"></path></svg>`,
+          rekats: [
+            { id: `farz`, label: `2 Rekât Farz`, count: 2, kind: `farz`, niyet: `Niyet ettim Allah rızası için bugünkü sabah namazının farzını kılmaya.` }
+          ]
+        },
+        ogle: {
+          name: `Öğle`, sub: `Zuhur`, summary: `4 rekât farz namazı.`,
+          iconSvg: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>`,
+          rekats: [
+            { id: `farz`, label: `4 Rekât Farz`, count: 4, kind: `farz`, niyet: `Niyet ettim Allah rızası için bugünkü öğle namazının farzını kılmaya.` }
+          ]
+        },
+        ikindi: {
+          name: `İkindi`, sub: `Asr`, summary: `4 rekât farz namazı.`,
+          iconSvg: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="M20 12h2"></path><path d="m19.07 4.93-1.41 1.41"></path><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"></path><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"></path></svg>`,
+          rekats: [
+            { id: `farz`, label: `4 Rekât Farz`, count: 4, kind: `farz`, niyet: `Niyet ettim Allah rızası için bugünkü ikindi namazının farzını kılmaya.` }
+          ]
+        },
+        aksam: {
+          name: `Akşam`, sub: `Mağrib`, summary: `3 rekât farz namazı.`,
+          iconSvg: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10V2"></path><path d="m4.93 10.93 1.41 1.41"></path><path d="M2 18h2"></path><path d="M20 18h2"></path><path d="m19.07 10.93-1.41 1.41"></path><path d="M22 22H2"></path><path d="m16 6-4 4-4-4"></path><path d="M16 18a4 4 0 0 0-8 0"></path></svg>`,
+          rekats: [
+            { id: `farz`, label: `3 Rekât Farz`, count: 3, kind: `farz`, niyet: `Niyet ettim Allah rızası için bugünkü akşam namazının farzını kılmaya.` }
+          ]
+        },
+        yatsi: {
+          name: `Yatsı`, sub: `İşâ`, summary: `4 rekât farz namazı.`,
+          iconSvg: `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>`,
+          rekats: [
+            { id: `farz`, label: `4 Rekât Farz`, count: 4, kind: `farz`, niyet: `Niyet ettim Allah rızası için bugünkü yatsı namazının farzını kılmaya.` }
+          ]
+        }
+      };
+
+      const ABDEST_STEPS = [
+        { title: `Niyet ve Besmele`, farz: false, desc: `“Niyet ettim Allah rızası için abdest almaya” diye niyet edilir ve “Bismillâhirrahmânirrahîm” denir.` },
+        { title: `Elleri Bileklere Kadar Yıkamak`, farz: false, desc: `Parmak araları ovularak her iki el bileklere kadar üç kez yıkanır.` },
+        { title: `Ağıza Su Vermek (Mazmaza)`, farz: false, desc: `Sağ avuçla ağıza üç kez su alınıp çalkalanır.` },
+        { title: `Buruna Su Vermek (İstinşak)`, farz: false, desc: `Sağ avuçla buruna üç kez su çekilip sol elle temizlenir.` },
+        { title: `Yüzü Yıkamak`, farz: true, desc: `Alnın üstünden çene altına, bir kulak yumuşağından diğerine kadar yüz üç kez yıkanır.` },
+        { title: `Kolları Dirseklerle Yıkamak`, farz: true, desc: `Önce sağ, sonra sol kol dirseklerle birlikte kuru yer kalmayacak şekilde üçer kez yıkanır.` },
+        { title: `Başı, Kulakları ve Boynu Mesh Etmek`, farz: true, desc: `Islak ellerle başın en az dörtte biri mesh edilir; serçe parmaklarla kulak içi, başparmaklarla kulak arkası ve elin dışıyla boyun mesh edilir.` },
+        { title: `Ayakları Topuklarla Yıkamak`, farz: true, desc: `Önce sağ, sonra sol ayak parmak aralarından başlanarak topuklarla birlikte üçer kez yıkanır.` }
+      ];
+
+      const SARTLAR_DATA = {
+        dis: [
+          { name: `Hadesten Taharet`, desc: `Abdestsizlik veya cünüplük gibi hükmî kirlilikten abdest ya da gusül ile temizlenmektir.` },
+          { name: `Necasetten Taharet`, desc: `Namaz kılınacak yerin, bedenin ve elbisenin görünür kir ve necasetten temiz olmasıdır.` },
+          { name: `Setr-i Avret`, desc: `Namazda örtülmesi dinen zorunlu olan beden bölgelerinin örtülmesidir.` },
+          { name: `İstikbal-i Kıble`, desc: `Namaz kılarken Mekke'deki Kâbe yönüne (Kıbleye) dönmektir.` },
+          { name: `Vakit`, desc: `Her namazı kendi belirlenmiş vakti girdikten sonra kılmaktır.` },
+          { name: `Niyet`, desc: `Hangi namazın kılınacağını kalben bilmek ve Allah rızası için yönelmektir.` }
+        ],
+        ic: [
+          { name: `İftitah Tekbiri`, desc: `Namaza “Allâhü Ekber” diyerek başlangıç tekbiriyle girmektir.` },
+          { name: `Kıyam`, desc: `Gücü yeten kimsenin namazda ayakta durmasıdır.` },
+          { name: `Kıraat`, desc: `Kıyamda iken Kur'an-ı Kerim'den Fatiha ve zamm-ı sure okumaktır.` },
+          { name: `Rükû`, desc: `Eller dizlere ulaşacak şekilde belden eğilip kısa süre beklemektir.` },
+          { name: `Secde`, desc: `Alın, burun, eller, dizler ve ayak uçlarını yere koyarak tam teslimiyetle eğilmektir.` },
+          { name: `Ka'de-i Âhire`, desc: `Namazın sonunda Ettehiyyâtü okuyacak kadar son oturuşta bulunmaktır.` }
+        ]
+      };
+
+      const POSE_IMAGES = {
+        niyet:     { e: `namaz/01.niyet_e.png`,    k: `namaz/01.niyet_k.png` },
+        tekbir:    { e: `namaz/02.tekbir_e.png`,   k: `namaz/02.tekbir_k.png` },
+        kiyam:     { e: `namaz/03.kiyam_e.png`,    k: `namaz/03.kiyam_k.png` },
+        ruku:      { e: `namaz/04.ruku_e.png`,     k: `namaz/04.ruku_k.png` },
+        kavme:     { e: `namaz/05.kiyam_e.png`,    k: `namaz/05.kiyam_k.png` },
+        secde:     { e: `namaz/06.secde_e.png`,    k: `namaz/06.secde_k.png` },
+        celse:     { e: `namaz/07.secdeara_e.png`, k: `namaz/07.secdeara_k.png` },
+        oturus:    { e: `namaz/08.oturus_e.png`,   k: `namaz/08.oturus_k.png` },
+        selam_sag: { e: `namaz/09.selam1_e.png`,   k: `namaz/09.selam1_k.png` },
+        selam_sol: { e: `namaz/10.selam1_e.png`,   k: `namaz/10.selam1_k.png` }
+      };
+
+      function getPoseHtml(pose) {
+        const gender = appState.gender === `k` ? `k` : `e`;
+        const entry = POSE_IMAGES[pose] || POSE_IMAGES.kiyam;
+        const src = entry[gender] || entry.e;
+        const meta = POSE_META[pose] || POSE_META.kiyam;
+        const extraClass = (pose === `celse` || pose === `oturus`) ? ` pose-img-compact` : ``;
+        return `<img class="pose-img${extraClass}" src="${src}" alt="${meta.title}">`;
+      }
+
+      const POSE_META = {
+        niyet:     { title: `Niyet`, cue: `Kıbleye yönelip kalben niyet edilir.` },
+        tekbir:    { title: `İftitah Tekbiri`, cue: `Eller kaldırılarak tekbir getirilir.` },
+        kiyam:     { title: `Kıyam`, cue: `Ayakta eller bağlanarak kıraat okunur.` },
+        ruku:      { title: `Rükû`, cue: `Sırt düz olacak şekilde eğilinir, eller dizlere konur.` },
+        kavme:     { title: `Kavme`, cue: `Rükûdan tam dik duruma doğrulunur.` },
+        secde:     { title: `Secde`, cue: `Alın, burun, eller, dizler ve ayaklar yere konur.` },
+        celse:     { title: `Celse (Secde Arası)`, cue: `İki secde arasında kısa süre oturulur.` },
+        oturus:    { title: `Oturuş (Ka'de)`, cue: `Dizler üzerinde oturulur, eller dizlere konur.` },
+        selam_sag: { title: `Sağa Selam`, cue: `Baş sağ omuza çevrilerek selam verilir.` },
+        selam_sol: { title: `Sola Selam`, cue: `Baş sol omuza çevrilerek selam verilir.` }
+      };
+
+      function pushSentenceSteps(steps, pose, rekatLabel, bannerPrefix, parts) {
+        parts.forEach(function (part, idx) {
+          steps.push({
+            pose: pose,
+            rekatLabel: rekatLabel,
+            banner: `${bannerPrefix} (${idx + 1}/${parts.length})`,
+            arabic: part.arabic,
+            trans: part.trans,
+            meaning: part.meaning,
+            audio: part.audio,
+            duration: part.duration || 4000
+          });
+        });
+      }
+
+      function buildPrayerSteps(vakitKey, rekatObj) {
+        const steps = [];
+        const total = rekatObj.count;
+        const TEKBIR_GIRIS = [`ses/tekbir_giris.mp3`];
+        const TEKBIR_TAHIYYAT = [`ses/tekbir_tahiyyat.mp3`];
+        const TEKBIR_GENEL = [`ses/tekbir_genel.mp3`];
+
+        steps.push({ pose: `niyet`, rekatLabel: `Hazırlık`, banner: `Niyet`, arabic: ``, trans: rekatObj.niyet, meaning: `Kıbleye dönülür ve kılınacak namaza kalben niyet edilir.`, duration: 5000 });
+        steps.push({ pose: `tekbir`, rekatLabel: `Başlangıç`, banner: `İftitah Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: TEXTS.tekbir.meaning, audio: TEKBIR_GIRIS, duration: 5000 });
+
+        for (let r = 1; r <= total; r += 1) {
+          const rLabel = `${r}. Rekât`;
+
+          if (r === 1) {
+            pushSentenceSteps(steps, `kiyam`, rLabel, `Sübhaneke Duası`, TEXTS.subhanekeParts);
+            steps.push({ pose: `kiyam`, rekatLabel: rLabel, banner: `Eûzü`, arabic: TEXTS.euzu.arabic, trans: TEXTS.euzu.trans, meaning: TEXTS.euzu.meaning, audio: TEXTS.euzu.audio, duration: TEXTS.euzu.duration });
+            steps.push({ pose: `kiyam`, rekatLabel: rLabel, banner: `Besmele`, arabic: TEXTS.besmele.arabic, trans: TEXTS.besmele.trans, meaning: TEXTS.besmele.meaning, audio: TEXTS.besmele.audio, duration: TEXTS.besmele.duration });
+          } else {
+            steps.push({ pose: `kiyam`, rekatLabel: rLabel, banner: `Besmele`, arabic: TEXTS.besmele.arabic, trans: TEXTS.besmele.trans, meaning: TEXTS.besmele.meaning, audio: TEXTS.besmele.audio, duration: TEXTS.besmele.duration });
+          }
+
+          pushSentenceSteps(steps, `kiyam`, rLabel, `Fatiha Suresi`, TEXTS.fatihaParts);
+
+          if (r === 1) {
+            pushSentenceSteps(steps, `kiyam`, rLabel, `Kevser Suresi`, TEXTS.kevserParts);
+          } else if (r === 2) {
+            pushSentenceSteps(steps, `kiyam`, rLabel, `İhlas Suresi`, TEXTS.ihlasParts);
+          }
+
+          steps.push({ pose: `ruku`, rekatLabel: rLabel, banner: `Rükûya Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek rükûya eğilinir.`, audio: TEKBIR_GENEL, duration: 5000 });
+          steps.push({ pose: `ruku`, rekatLabel: rLabel, banner: `Rükû`, trans: TEXTS.ruku.trans, meaning: TEXTS.ruku.meaning, audio: TEXTS.ruku.audio, duration: 7500 });
+          steps.push({ pose: `kavme`, rekatLabel: rLabel, banner: `Rükûdan Doğrulma (Kavme)`, trans: TEXTS.kavme.trans, meaning: TEXTS.kavme.meaning, audio: TEXTS.kavme.audio, duration: 8000 });
+          steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `1. Secdeye Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek secdeye gidilir.`, audio: TEKBIR_GENEL, duration: 5000 });
+          steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `1. Secde`, trans: TEXTS.secde.trans, meaning: TEXTS.secde.meaning, audio: TEXTS.secde.audio, duration: 7500 });
+          steps.push({ pose: `celse`, rekatLabel: rLabel, banner: `İki Secde Arası Oturuş Tekbiri (Celse)`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek secdeden doğrulup iki secde arasında kısa süre oturulur.`, audio: TEKBIR_GENEL, duration: 5000 });
+          steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `2. Secdeye Gidiş Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Allâhü Ekber (Allah en büyüktür) diyerek ikinci secdeye gidilir.`, audio: TEKBIR_GENEL, duration: 5000 });
+          steps.push({ pose: `secde`, rekatLabel: rLabel, banner: `2. Secde`, trans: TEXTS.secde.trans, meaning: TEXTS.secde.meaning, audio: TEXTS.secde.audio, duration: 7500 });
+
+          if (r === 2 && total > 2) {
+            steps.push({ pose: `oturus`, rekatLabel: `2. Rekât Sonu`, banner: `İlk Oturuş Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: `Oturuş vaziyetine geçerken “Allâhü Ekber” (Allah en büyüktür) denir.`, audio: TEKBIR_TAHIYYAT, duration: 5000 });
+            pushSentenceSteps(steps, `oturus`, `2. Rekât Sonu`, `İlk Oturuş · Ettehiyyâtü`, TEXTS.tahiyyatParts);
+          }
+
+          if (r === total) {
+            steps.push({ pose: `oturus`, rekatLabel: `Son Oturuş`, banner: `Son Oturuş Tekbiri`, arabic: TEXTS.tekbir.arabic, trans: TEXTS.tekbir.trans, meaning: `Oturuş vaziyetine geçerken “Allâhü Ekber” (Allah en büyüktür) denir.`, audio: TEKBIR_TAHIYYAT, duration: 5000 });
+            pushSentenceSteps(steps, `oturus`, `Son Oturuş`, `Son Oturuş · Ettehiyyâtü`, TEXTS.tahiyyatParts);
+            pushSentenceSteps(steps, `oturus`, `Son Oturuş`, `Allâhümme Salli`, TEXTS.salliParts);
+            pushSentenceSteps(steps, `oturus`, `Son Oturuş`, `Allâhümme Bârik`, TEXTS.barikParts);
+            steps.push({ pose: `selam_sag`, rekatLabel: `Tamamlanış`, banner: `Sağa Selam`, trans: TEXTS.selamSag.trans, meaning: TEXTS.selamSag.meaning, audio: TEXTS.selamSag.audio, duration: TEXTS.selamSag.duration });
+            steps.push({ pose: `selam_sol`, rekatLabel: `Tamamlanış`, banner: `Sola Selam`, trans: TEXTS.selamSol.trans, meaning: TEXTS.selamSol.meaning, audio: TEXTS.selamSol.audio, duration: TEXTS.selamSol.duration });
+          } else if (!(r === 2 && total > 2)) {
+            steps.push({ pose: `kiyam`, rekatLabel: `${r + 1}. Rekâta Kalkış`, banner: `${r + 1}. Rekâta Kalkış Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `Secdeden “Allâhü Ekber” (Allah en büyüktür) diyerek ${r + 1}. rekât için ayağa kalkılır.`, audio: TEKBIR_GENEL, duration: 5000 });
+          } else {
+            steps.push({ pose: `kiyam`, rekatLabel: `3. Rekâta Kalkış`, banner: `3. Rekâta Kalkış Tekbiri`, trans: TEXTS.tekbir.trans, meaning: `İlk oturuştan “Allâhü Ekber” (Allah en büyüktür) diyerek 3. rekât için ayağa kalkılır.`, audio: TEKBIR_GENEL, duration: 5000 });
+          }
+        }
+        return steps;
+      }
+
+      const appState = {
+        currentView: `homeView`,
+        prevView: `homeView`,
+        selectedVakit: null,
+        selectedRekat: null,
+        steps: [],
+        stepIndex: 0,
+        isPlaying: false,
+        gender: `e`,
+        fontScale: 1,
+        speed: 1,
+        audioMode: `voice`,
+        showTrans: true,
+        showMeaning: true,
+        showArabic: false,
+        darkMode: false,
+        completedRekats: [],
+        abdestChecked: [],
+        sartTab: `dis`,
+        lastPrayer: null,
+        drawerOpen: false
+      };
+
+      let autoPlayTimer = null;
+      let timerAnimFrame = null;
+      let stepStartTime = 0;
+      let audioCtx = null;
+      let activeAudio = null;
+      let audioQueueToken = 0;
+      const STORAGE_KEY = 'namaz_becerisi_state_v1';
+
+      function playChime(pose) {
+        if (appState.audioMode !== `chime`) return;
+        try {
+          const AudioCtor = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtor) return;
+          if (!audioCtx) audioCtx = new AudioCtor();
+          if (audioCtx.state === `suspended`) audioCtx.resume();
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          const freqMap = { niyet: 440, tekbir: 523.25, kiyam: 493.88, ruku: 392.0, kavme: 440, secde: 349.23, celse: 370.0, oturus: 392.0, selam_sag: 587.33, selam_sol: 659.25 };
+          osc.type = `sine`;
+          osc.frequency.setValueAtTime(freqMap[pose] || 440, now);
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(0.08, now + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.45);
+        } catch (err) {}
+      }
+
+      function stopSpeech() {
+        audioQueueToken += 1;
+        if (activeAudio) {
+          try {
+            activeAudio.onended = null;
+            activeAudio.onerror = null;
+            activeAudio.ontimeupdate = null;
+            activeAudio.pause();
+            activeAudio.src = ``;
+          } catch (err) {}
+          activeAudio = null;
+        }
+        try {
+          if (`speechSynthesis` in window && window.speechSynthesis) {
+            window.speechSynthesis.cancel();
+          }
+        } catch (err) {}
+      }
+
+      function speakStep(step, onComplete) {
+        stopSpeech();
+        if (appState.audioMode !== `voice`) return false;
+
+        if (step.audio && step.audio.length > 0) {
+          const token = audioQueueToken;
+          const files = step.audio.slice();
+          let fileIdx = 0;
+
+          function playNextFile() {
+            if (token !== audioQueueToken || appState.audioMode !== `voice`) return;
+            if (fileIdx >= files.length) {
+              if (typeof onComplete === `function`) onComplete();
+              return;
+            }
+            const src = encodeURI(files[fileIdx]);
+            fileIdx += 1;
+
+            try {
+              const audio = new Audio(src);
+              activeAudio = audio;
+              audio.playbackRate = appState.speed;
+
+              audio.ontimeupdate = function () {
+                if (token !== audioQueueToken || !appState.isPlaying) return;
+                const timerFill = el(`stepTimerFill`);
+                if (timerFill && audio.duration > 0) {
+                  const fileProgress = audio.currentTime / audio.duration;
+                  const overall = ((fileIdx - 1 + fileProgress) / files.length) * 100;
+                  timerFill.style.width = `${Math.min(100, overall)}%`;
+                }
+              };
+
+              audio.onended = function () {
+                if (token !== audioQueueToken) return;
+                playNextFile();
+              };
+
+              audio.onerror = function () {
+                if (token !== audioQueueToken) return;
+                playNextFile();
+              };
+
+              const playPromise = audio.play();
+              if (playPromise && typeof playPromise.catch === `function`) {
+                playPromise.catch(function () {
+                  if (token === audioQueueToken && typeof onComplete === `function`) {
+                    onComplete();
+                  }
+                });
+              }
+            } catch (err) {
+              playNextFile();
+            }
+          }
+
+          playNextFile();
+          return true;
+        }
+
+        if (step.pose === `niyet`) {
+          return false;
+        }
+
+        try {
+          if (`speechSynthesis` in window && window.speechSynthesis) {
+            const textToSpeak = step.trans ? `${step.banner}. ${step.trans}` : step.banner;
+            const utter = new SpeechSynthesisUtterance(textToSpeak);
+            utter.lang = `tr-TR`;
+            utter.rate = Math.min(1.5, Math.max(0.7, appState.speed));
+            window.speechSynthesis.speak(utter);
+          }
+        } catch (err) {}
+        return false;
+      }
+
+      function persistState() {
+        try {
+          const data = {
+            gender: appState.gender,
+            fontScale: appState.fontScale,
+            speed: appState.speed,
+            audioMode: appState.audioMode,
+            showTrans: appState.showTrans,
+            showMeaning: appState.showMeaning,
+            showArabic: appState.showArabic,
+            darkMode: appState.darkMode,
+            completedRekats: appState.completedRekats,
+            abdestChecked: appState.abdestChecked,
+            lastPrayer: appState.lastPrayer
+          };
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        } catch (err) {}
+      }
+
+      function restoreState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const saved = JSON.parse(raw);
+          if (!saved || typeof saved !== `object`) return;
+          if (saved.gender === `e` || saved.gender === `k`) appState.gender = saved.gender;
+          if (typeof saved.fontScale === `number`) {
+            appState.fontScale = Math.abs(saved.fontScale - 1.15) < 0.01 ? 1.2 : saved.fontScale;
+          }
+          if (typeof saved.speed === `number`) appState.speed = saved.speed;
+          if (typeof saved.audioMode === `string`) appState.audioMode = saved.audioMode;
+          if (typeof saved.showTrans === `boolean`) appState.showTrans = saved.showTrans;
+          if (typeof saved.showMeaning === `boolean`) appState.showMeaning = saved.showMeaning;
+          if (typeof saved.showArabic === `boolean`) appState.showArabic = saved.showArabic;
+          if (typeof saved.darkMode === `boolean`) appState.darkMode = saved.darkMode;
+          if (Array.isArray(saved.completedRekats)) appState.completedRekats = saved.completedRekats;
+          if (Array.isArray(saved.abdestChecked)) appState.abdestChecked = saved.abdestChecked;
+          if (saved.lastPrayer && saved.lastPrayer.vakit && saved.lastPrayer.rekatId) {
+            appState.lastPrayer = saved.lastPrayer;
+          }
+        } catch (err) {}
+      }
+
+      function applyTheme(isDark) {
+        appState.darkMode = !!isDark;
+        document.documentElement.classList.toggle(`theme-dark`, appState.darkMode);
+        document.querySelectorAll(`#themeRow .pill-btn`).forEach(function (btn) {
+          const dt = btn.getAttribute(`data-theme`);
+          const isActive = (dt === `dark`) === appState.darkMode;
+          btn.classList.toggle(`active`, isActive);
+        });
+      }
+
+      function applyGender(gender) {
+        appState.gender = gender === `k` ? `k` : `e`;
+        document.documentElement.classList.toggle(`theme-female`, appState.gender === `k`);
+        document.querySelectorAll(`#themeRow .pill-btn`).forEach(function (btn) {
+          btn.addEventListener(`click`, function () {
+            const dt = btn.getAttribute(`data-theme`) === `dark`;
+            applyTheme(dt);
+            persistState();
+          });
+        });
+
+        document.querySelectorAll(`#genderRow .pill-btn`).forEach(function (btn) {
+          btn.classList.toggle(`active`, btn.getAttribute(`data-gender`) === appState.gender);
+        });
+      }
+
+      function el(id) { return document.getElementById(id); }
+
+      function applyFontScale(scale) {
+        appState.fontScale = scale;
+        document.documentElement.style.setProperty(`--font-scale`, String(scale));
+        document.querySelectorAll(`#fontScaleRow .pill-btn`).forEach(function (btn) {
+          const val = parseFloat(btn.getAttribute(`data-scale`) || `1`);
+          btn.classList.toggle(`active`, Math.abs(val - scale) < 0.01);
+        });
+        const cycleBtn = el(`fontCycleBtn`);
+        if (cycleBtn) cycleBtn.textContent = scale < 1 ? `A-` : (scale > 1 ? `A+` : `Aa`);
+      }
+
+      function applyAudioMode(mode) {
+        appState.audioMode = mode;
+        document.querySelectorAll(`#audioModeRow .pill-btn`).forEach(function (btn) {
+          btn.classList.toggle(`active`, btn.getAttribute(`data-audio`) === mode);
+        });
+        const quickLabel = el(`audioQuickLabel`);
+        const quickBtn = el(`audioModeQuickBtn`);
+        if (quickLabel) quickLabel.textContent = mode === `voice` ? `Sesli` : (mode === `chime` ? `Uyarı` : `Sessiz`);
+        if (quickBtn) quickBtn.classList.toggle(`is-on`, mode !== `silent`);
+        if (mode !== `voice`) stopSpeech();
+      }
+
+      function applySpeed(speed) {
+        appState.speed = speed;
+        const speedBtn = el(`speedBtn`);
+        if (speedBtn) speedBtn.textContent = `${speed.toFixed(speed === 0.75 || speed === 1.25 ? 2 : 1)}x`;
+        document.querySelectorAll(`#speedSettingRow .pill-btn`).forEach(function (btn) {
+          const val = parseFloat(btn.getAttribute(`data-speed`) || `1`);
+          btn.classList.toggle(`active`, Math.abs(val - speed) < 0.01);
+        });
+      }
+
+      function applyLayerToggles() {
+        const arabicBtn = el(`toggleArabicBtn`);
+        const transBtn = el(`toggleTransBtn`);
+        const meanBtn = el(`toggleMeaningBtn`);
+        if (arabicBtn) arabicBtn.setAttribute(`aria-checked`, String(appState.showArabic));
+        if (transBtn) transBtn.setAttribute(`aria-checked`, String(appState.showTrans));
+        if (meanBtn) meanBtn.setAttribute(`aria-checked`, String(appState.showMeaning));
+
+        const arabicLine = el(`arabicLine`);
+        const transLine = el(`transLine`);
+        const meanLine = el(`meaningLine`);
+        if (arabicLine) arabicLine.classList.toggle(`hidden`, !appState.showArabic);
+        if (transLine) transLine.classList.toggle(`hidden`, !appState.showTrans);
+        if (meanLine) meanLine.classList.toggle(`hidden`, !appState.showMeaning);
+      }
+
+      function updateTopbar(eyebrow, title, showBack) {
+        const eb = el(`topbarEyebrow`);
+        const tt = el(`topbarTitle`);
+        const bb = el(`backBtn`);
+        const tab = el(`topAbdestBtn`);
+        const ts = el(`topSartlarBtn`);
+        const sb = el(`settingsBtn`);
+        if (eb) eb.textContent = eyebrow;
+        if (tt) tt.textContent = title;
+        if (bb) bb.classList.toggle(`hidden`, !showBack);
+        if (tab) tab.classList.toggle(`is-active`, appState.currentView === `abdestView`);
+        if (ts) ts.classList.toggle(`is-active`, appState.currentView === `sartlarView`);
+        if (sb) sb.classList.toggle(`is-active`, appState.currentView === `settingsView`);
+      }
+
+      function showView(viewId) {
+        if (appState.currentView !== `settingsView` && viewId === `settingsView`) {
+          appState.prevView = appState.currentView;
+        }
+        if (appState.currentView === `prayerView` && viewId !== `prayerView`) {
+          pausePlayback();
+        }
+        appState.currentView = viewId;
+
+        [`homeView`, `rekatView`, `prayerView`, `abdestView`, `sartlarView`, `settingsView`].forEach(function (id) {
+          const node = el(id);
+          if (node) node.classList.toggle(`hidden`, id !== viewId);
+        });
+
+        const playerBar = el(`playerBar`);
+        if (playerBar) playerBar.classList.toggle(`hidden`, viewId !== `prayerView`);
+
+        const main = el(`mainContent`);
+        if (main) main.scrollTop = 0;
+
+        if (viewId === `homeView`) {
+          updateTopbar(`Adım adım kılavuz`, `Namaz Becerisi`, false);
+          renderHomeState();
+        } else if (viewId === `rekatView` && appState.selectedVakit) {
+          const v = VAKITLER[appState.selectedVakit];
+          updateTopbar(`${v.sub} vakti`, `${v.name} Namazı`, true);
+        } else if (viewId === `prayerView` && appState.selectedVakit && appState.selectedRekat) {
+          const v = VAKITLER[appState.selectedVakit];
+          updateTopbar(`${v.name} namazı`, appState.selectedRekat.label, true);
+          renderPrayerStep(false);
+        } else if (viewId === `abdestView`) {
+          updateTopbar(`Temizlik ve hazırlık`, `Abdest Rehberi`, true);
+          renderAbdest();
+        } else if (viewId === `sartlarView`) {
+          updateTopbar(`Temel esaslar`, `Namazın Şartları`, true);
+          renderSartlar();
+        } else if (viewId === `settingsView`) {
+          updateTopbar(`Tercihler`, `Görünüm ve Ses Ayarları`, true);
+        }
+      }
+
+      function renderHomeState() {
+        const vakitKeys = Object.keys(VAKITLER);
+        const totalRekatSections = vakitKeys.length;
+        const doneCount = vakitKeys.filter(function (key) {
+          return VAKITLER[key].rekats.every(function (r) {
+            return appState.completedRekats.indexOf(`${key}:${r.id}`) !== -1;
+          });
+        }).length;
+        const pill = el(`homeProgressPill`);
+        if (pill) pill.textContent = `${doneCount} / ${totalRekatSections} farz`;
+
+        vakitKeys.forEach(function (key) {
+          const v = VAKITLER[key];
+          const card = document.querySelector(`.vakit-card[data-vakit="${key}"]`);
+          if (!card) return;
+          const allDone = v.rekats.every(function (r) {
+            return appState.completedRekats.indexOf(`${key}:${r.id}`) !== -1;
+          });
+          card.classList.toggle(`is-done`, allDone);
+        });
+
+        const resumeBanner = el(`resumeBanner`);
+        const resumeTitle = el(`resumeTitle`);
+        if (resumeBanner && resumeTitle) {
+          if (appState.lastPrayer && VAKITLER[appState.lastPrayer.vakit]) {
+            const v = VAKITLER[appState.lastPrayer.vakit];
+            const rk = v.rekats.find(function (item) { return item.id === appState.lastPrayer.rekatId; });
+            if (rk) {
+              resumeTitle.textContent = `${v.name} · ${rk.label}`;
+              resumeBanner.classList.remove(`hidden`);
+            } else {
+              resumeBanner.classList.add(`hidden`);
+            }
+          } else {
+            resumeBanner.classList.add(`hidden`);
+          }
+        }
+      }
+
+      function openVakit(vakitKey) {
+        const v = VAKITLER[vakitKey];
+        if (!v || !v.rekats.length) return;
+        startPrayer(vakitKey, v.rekats[0]);
+      }
+
+      function startPrayer(vakitKey, rekatObj) {
+        appState.selectedVakit = vakitKey;
+        appState.selectedRekat = rekatObj;
+        appState.steps = buildPrayerSteps(vakitKey, rekatObj);
+        appState.stepIndex = 0;
+        appState.drawerOpen = false;
+        appState.lastPrayer = { vakit: vakitKey, rekatId: rekatObj.id };
+        persistState();
+
+        const drawer = el(`stepDrawer`);
+        if (drawer) drawer.classList.add(`hidden`);
+        const drawerBtn = el(`stepListToggleBtn`);
+        if (drawerBtn) drawerBtn.setAttribute(`aria-expanded`, `false`);
+
+        renderStepDrawer();
+        showView(`prayerView`);
+        renderPrayerStep(false);
+      }
+
+      function renderStepDrawer() {
+        const list = el(`stepDrawerList`);
+        if (!list) return;
+        list.innerHTML = ``;
+        appState.steps.forEach(function (st, idx) {
+          const btn = document.createElement(`button`);
+          btn.type = `button`;
+          btn.className = idx === appState.stepIndex ? `step-jump-item is-current` : `step-jump-item`;
+          btn.innerHTML = `<span>${idx + 1}. ${st.banner}</span><span style="color:var(--on-surface-variant);">${st.rekatLabel}</span>`;
+          btn.addEventListener(`click`, function () {
+            appState.stepIndex = idx;
+            toggleDrawer(false);
+            renderPrayerStep(appState.isPlaying);
+            if (appState.isPlaying) scheduleNextStep();
+          });
+          list.appendChild(btn);
+        });
+      }
+
+      function toggleDrawer(force) {
+        appState.drawerOpen = typeof force === `boolean` ? force : !appState.drawerOpen;
+        const drawer = el(`stepDrawer`);
+        const btn = el(`stepListToggleBtn`);
+        if (drawer) drawer.classList.toggle(`hidden`, !appState.drawerOpen);
+        if (btn) btn.setAttribute(`aria-expanded`, String(appState.drawerOpen));
+        if (appState.drawerOpen) renderStepDrawer();
+      }
+
+      function renderPrayerStep(triggerAudio) {
+        const steps = appState.steps;
+        if (!steps.length) return;
+
+        const idx = Math.max(0, Math.min(appState.stepIndex, steps.length - 1));
+        appState.stepIndex = idx;
+        const st = steps[idx];
+        const isLast = idx === steps.length - 1;
+
+        const vakitObj = VAKITLER[appState.selectedVakit];
+        const ctxChip = el(`prayerContextChip`);
+        if (ctxChip && vakitObj && appState.selectedRekat) {
+          ctxChip.textContent = `${vakitObj.name} · ${appState.selectedRekat.label}`;
+        }
+
+        const pct = Math.round(((idx + 1) / steps.length) * 100);
+        const fill = el(`progressFill`);
+        const bar = el(`progressBar`);
+        if (fill) fill.style.width = `${pct}%`;
+        if (bar) bar.setAttribute(`aria-valuenow`, String(pct));
+
+        const poseMeta = POSE_META[st.pose] || POSE_META.kiyam;
+        const poseWrap = el(`poseSvgWrap`);
+        const poseTag = el(`poseRekatTag`);
+        const poseTitle = el(`poseTitle`);
+        const poseCue = el(`poseCue`);
+        if (poseWrap) poseWrap.innerHTML = getPoseHtml(st.pose);
+        if (poseTag) poseTag.textContent = st.rekatLabel;
+        if (poseTitle) poseTitle.textContent = poseMeta.title;
+        if (poseCue) poseCue.textContent = poseMeta.cue;
+
+        const bannerEl = el(`stepBanner`);
+        const arabicEl = el(`arabicLine`);
+        const transEl = el(`transLine`);
+        const meanEl = el(`meaningLine`);
+        const metaEl = el(`stepMeta`);
+
+        if (bannerEl) bannerEl.textContent = st.banner;
+        if (arabicEl) {
+          arabicEl.textContent = st.arabic || ``;
+          arabicEl.classList.toggle(`hidden`, !appState.showArabic || !st.arabic);
+        }
+        if (transEl) {
+          transEl.textContent = st.trans || ``;
+          transEl.classList.toggle(`hidden`, !appState.showTrans || !st.trans);
+        }
+        if (meanEl) {
+          meanEl.textContent = st.meaning || ``;
+          meanEl.classList.toggle(`hidden`, !appState.showMeaning || !st.meaning);
+        }
+        if (metaEl) metaEl.textContent = `Adım ${idx + 1} / ${steps.length}`;
+
+        const prevBtn = el(`prevStepBtn`);
+        const nextBtn = el(`nextStepBtn`);
+        if (prevBtn) prevBtn.disabled = idx === 0;
+        if (nextBtn) nextBtn.disabled = isLast;
+
+        const completeCard = el(`completeCard`);
+        if (completeCard) completeCard.classList.toggle(`hidden`, !isLast);
+
+        if (isLast && appState.selectedVakit && appState.selectedRekat) {
+          const doneKey = `${appState.selectedVakit}:${appState.selectedRekat.id}`;
+          if (appState.completedRekats.indexOf(doneKey) === -1) {
+            appState.completedRekats.push(doneKey);
+            persistState();
+          }
+        }
+
+        if (appState.drawerOpen) renderStepDrawer();
+
+        const timerFill = el(`stepTimerFill`);
+        if (timerFill) timerFill.style.width = `0%`;
+
+        if (triggerAudio) {
+          playChime(st.pose);
+          const hasMp3 = speakStep(st, function () {
+            if (appState.isPlaying) advanceFromAudio();
+          });
+          if (appState.isPlaying && !hasMp3) {
+            scheduleTimerForStep(st);
+          }
+        } else if (appState.isPlaying) {
+          scheduleNextStep();
+        }
+      }
+
+      function clearPlaybackTimers() {
+        if (autoPlayTimer) { clearTimeout(autoPlayTimer); autoPlayTimer = null; }
+        if (timerAnimFrame) { cancelAnimationFrame(timerAnimFrame); timerAnimFrame = null; }
+      }
+
+      function updatePlayButtonVisual() {
+        const svg = el(`playIconSvg`);
+        const btn = el(`playToggleBtn`);
+        if (!svg || !btn) return;
+        if (appState.isPlaying) {
+          btn.setAttribute(`aria-label`, `Duraklat`);
+          svg.innerHTML = `<rect x="6" y="4" width="4" height="16" rx="1"></rect><rect x="14" y="4" width="4" height="16" rx="1"></rect>`;
+        } else {
+          btn.setAttribute(`aria-label`, `Oynat`);
+          svg.innerHTML = `<polygon points="6 4 20 12 6 20 6 4"></polygon>`;
+        }
+      }
+
+      function advanceFromAudio() {
+        clearPlaybackTimers();
+        if (!appState.isPlaying) return;
+        if (appState.stepIndex >= appState.steps.length - 1) {
+          pausePlayback();
+          return;
+        }
+        autoPlayTimer = setTimeout(function () {
+          if (!appState.isPlaying) return;
+          if (appState.stepIndex < appState.steps.length - 1) {
+            appState.stepIndex += 1;
+            renderPrayerStep(true);
+          } else {
+            pausePlayback();
+          }
+        }, 350);
+      }
+
+      function scheduleTimerForStep(currentStep) {
+        clearPlaybackTimers();
+        if (!appState.isPlaying || !currentStep) return;
+        if (appState.stepIndex >= appState.steps.length - 1) {
+          pausePlayback();
+          return;
+        }
+        const durationMs = Math.max(1500, Math.round((currentStep.duration || 6000) / appState.speed));
+        stepStartTime = performance.now();
+        const timerFill = el(`stepTimerFill`);
+
+        function animateBar(now) {
+          if (!appState.isPlaying) return;
+          const elapsed = now - stepStartTime;
+          const pct = Math.min(100, (elapsed / durationMs) * 100);
+          if (timerFill) timerFill.style.width = `${pct}%`;
+          if (elapsed < durationMs) timerAnimFrame = requestAnimationFrame(animateBar);
+        }
+        timerAnimFrame = requestAnimationFrame(animateBar);
+
+        autoPlayTimer = setTimeout(function () {
+          if (!appState.isPlaying) return;
+          if (appState.stepIndex < appState.steps.length - 1) {
+            appState.stepIndex += 1;
+            renderPrayerStep(true);
+          } else {
+            pausePlayback();
+          }
+        }, durationMs);
+      }
+
+      function scheduleNextStep() {
+        clearPlaybackTimers();
+        if (!appState.isPlaying) return;
+        const currentStep = appState.steps[appState.stepIndex];
+        if (!currentStep) {
+          pausePlayback();
+          return;
+        }
+        const hasMp3 = appState.audioMode === `voice` && currentStep.audio && currentStep.audio.length > 0;
+        if (!hasMp3) {
+          scheduleTimerForStep(currentStep);
+        }
+      }
+
+      function startPlayback() {
+        if (!appState.steps.length) return;
+        if (appState.stepIndex >= appState.steps.length - 1) {
+          appState.stepIndex = 0;
+          renderPrayerStep(false);
+        }
+        appState.isPlaying = true;
+        updatePlayButtonVisual();
+        const st = appState.steps[appState.stepIndex];
+        playChime(st.pose);
+        const hasMp3 = speakStep(st, function () {
+          if (appState.isPlaying) advanceFromAudio();
+        });
+        if (!hasMp3) {
+          scheduleTimerForStep(st);
+        }
+      }
+
+      function pausePlayback() {
+        appState.isPlaying = false;
+        clearPlaybackTimers();
+        stopSpeech();
+        const timerFill = el(`stepTimerFill`);
+        if (timerFill) timerFill.style.width = `0%`;
+        updatePlayButtonVisual();
+      }
+
+      function renderAbdest() {
+        const list = el(`abdestChecklist`);
+        const prog = el(`abdestProgressText`);
+        if (!list) return;
+        if (prog) prog.textContent = `${appState.abdestChecked.length} / ${ABDEST_STEPS.length} adım tamamlandı`;
+        list.innerHTML = ``;
+        ABDEST_STEPS.forEach(function (item, idx) {
+          const checked = appState.abdestChecked.indexOf(idx) !== -1;
+          const btn = document.createElement(`button`);
+          btn.type = `button`;
+          btn.className = checked ? `abdest-item is-checked` : `abdest-item`;
+          btn.setAttribute(`aria-pressed`, String(checked));
+          btn.innerHTML = `<span class="abdest-num">${checked ? `✓` : idx + 1}</span><div class="abdest-body"><div class="abdest-title"><span>${item.title}</span>${item.farz ? `<span class="farz-badge">Farz</span>` : ``}</div><div class="abdest-desc">${item.desc}</div></div>`;
+          btn.addEventListener(`click`, function () {
+            const pos = appState.abdestChecked.indexOf(idx);
+            if (pos === -1) appState.abdestChecked.push(idx);
+            else appState.abdestChecked.splice(pos, 1);
+            persistState();
+            renderAbdest();
+          });
+          list.appendChild(btn);
+        });
+      }
+
+      function renderSartlar() {
+        const tabDis = el(`tabDis`);
+        const tabIc = el(`tabIc`);
+        const list = el(`sartlarList`);
+        if (!list) return;
+        const isDis = appState.sartTab === `dis`;
+        if (tabDis) { tabDis.classList.toggle(`active`, isDis); tabDis.setAttribute(`aria-selected`, String(isDis)); }
+        if (tabIc) { tabIc.classList.toggle(`active`, !isDis); tabIc.setAttribute(`aria-selected`, String(!isDis)); }
+
+        const items = isDis ? SARTLAR_DATA.dis : SARTLAR_DATA.ic;
+        list.innerHTML = ``;
+        items.forEach(function (item, idx) {
+          const card = document.createElement(`div`);
+          card.className = `sart-card`;
+          card.innerHTML = `<div class="sart-title"><span>${item.name}</span><span class="sart-index">${idx + 1} / 6</span></div><div class="sart-desc">${item.desc}</div>`;
+          list.appendChild(card);
+        });
+      }
+
+      function handleBackNavigation() {
+        if (appState.currentView === `settingsView`) {
+          showView(appState.prevView || `homeView`);
+          return true;
+        } else if (appState.currentView === `prayerView`) {
+          if (appState.drawerOpen) {
+            toggleDrawer(false);
+            return true;
+          }
+          showView(`homeView`);
+          return true;
+        } else if (appState.currentView !== `homeView`) {
+          showView(`homeView`);
+          return true;
+        }
+        return false;
+      }
+
+      window.onAndroidBackPressed = handleBackNavigation;
+
+      function bindEvents() {
+        const backBtn = el(`backBtn`);
+        if (backBtn) backBtn.addEventListener(`click`, handleBackNavigation);
+
+        const settingsBtn = el(`settingsBtn`);
+        if (settingsBtn) {
+          settingsBtn.addEventListener(`click`, function () {
+            if (appState.currentView === `settingsView`) showView(appState.prevView || `homeView`);
+            else showView(`settingsView`);
+          });
+        }
+
+        document.querySelectorAll(`.vakit-card[data-vakit]`).forEach(function (card) {
+          card.addEventListener(`click`, function () {
+            const vk = card.getAttribute(`data-vakit`);
+            if (vk) openVakit(vk);
+          });
+        });
+
+        const resumeBtn = el(`resumeBanner`);
+        if (resumeBtn) {
+          resumeBtn.addEventListener(`click`, function () {
+            if (!appState.lastPrayer) return;
+            const v = VAKITLER[appState.lastPrayer.vakit];
+            if (!v) return;
+            const rk = v.rekats.find(function (item) { return item.id === appState.lastPrayer.rekatId; });
+            if (rk) startPrayer(appState.lastPrayer.vakit, rk);
+          });
+        }
+
+        const topAbdestBtn = el(`topAbdestBtn`);
+        if (topAbdestBtn) topAbdestBtn.addEventListener(`click`, function () { showView(`abdestView`); });
+
+        const topSartlarBtn = el(`topSartlarBtn`);
+        if (topSartlarBtn) topSartlarBtn.addEventListener(`click`, function () { showView(`sartlarView`); });
+
+        const resetAbdestBtn = el(`resetAbdestBtn`);
+        if (resetAbdestBtn) {
+          resetAbdestBtn.addEventListener(`click`, function () {
+            appState.abdestChecked = [];
+            persistState();
+            renderAbdest();
+          });
+        }
+
+        const tabDis = el(`tabDis`);
+        const tabIc = el(`tabIc`);
+        if (tabDis) tabDis.addEventListener(`click`, function () { appState.sartTab = `dis`; renderSartlar(); });
+        if (tabIc) tabIc.addEventListener(`click`, function () { appState.sartTab = `ic`; renderSartlar(); });
+
+        const playToggleBtn = el(`playToggleBtn`);
+        if (playToggleBtn) {
+          playToggleBtn.addEventListener(`click`, function () {
+            if (appState.isPlaying) pausePlayback();
+            else startPlayback();
+          });
+        }
+
+        const prevStepBtn = el(`prevStepBtn`);
+        if (prevStepBtn) {
+          prevStepBtn.addEventListener(`click`, function () {
+            if (appState.stepIndex > 0) {
+              clearPlaybackTimers();
+              appState.stepIndex -= 1;
+              renderPrayerStep(appState.isPlaying);
+            }
+          });
+        }
+
+        const nextStepBtn = el(`nextStepBtn`);
+        if (nextStepBtn) {
+          nextStepBtn.addEventListener(`click`, function () {
+            if (appState.stepIndex < appState.steps.length - 1) {
+              clearPlaybackTimers();
+              appState.stepIndex += 1;
+              renderPrayerStep(appState.isPlaying);
+            }
+          });
+        }
+
+        const speedBtn = el(`speedBtn`);
+        if (speedBtn) {
+          const speedOrder = [0.75, 1, 1.25, 1.5];
+          speedBtn.addEventListener(`click`, function () {
+            const idx = speedOrder.findIndex(function (s) { return Math.abs(s - appState.speed) < 0.01; });
+            const nextSpeed = speedOrder[(idx + 1) % speedOrder.length];
+            applySpeed(nextSpeed);
+            if (activeAudio) activeAudio.playbackRate = nextSpeed;
+            persistState();
+            if (appState.isPlaying) scheduleNextStep();
+          });
+        }
+
+        const fontCycleBtn = el(`fontCycleBtn`);
+        if (fontCycleBtn) {
+          const scales = [0.9, 1, 1.2];
+          fontCycleBtn.addEventListener(`click`, function () {
+            const idx = scales.findIndex(function (s) { return Math.abs(s - appState.fontScale) < 0.01; });
+            const nextScale = scales[(idx + 1) % scales.length];
+            applyFontScale(nextScale);
+            persistState();
+          });
+        }
+
+        const stepListToggleBtn = el(`stepListToggleBtn`);
+        if (stepListToggleBtn) stepListToggleBtn.addEventListener(`click`, function () { toggleDrawer(); });
+
+        const closeDrawerBtn = el(`closeDrawerBtn`);
+        if (closeDrawerBtn) closeDrawerBtn.addEventListener(`click`, function () { toggleDrawer(false); });
+
+        const restartPrayerBtn = el(`restartPrayerBtn`);
+        if (restartPrayerBtn) {
+          restartPrayerBtn.addEventListener(`click`, function () {
+            clearPlaybackTimers();
+            stopSpeech();
+            appState.stepIndex = 0;
+            renderPrayerStep(false);
+          });
+        }
+
+        const backToRekatBtn = el(`backToRekatBtn`);
+        if (backToRekatBtn) backToRekatBtn.addEventListener(`click`, function () { showView(`homeView`); });
+
+        document.querySelectorAll(`#themeRow .pill-btn`).forEach(function (btn) {
+          btn.addEventListener(`click`, function () {
+            const dt = btn.getAttribute(`data-theme`) === `dark`;
+            applyTheme(dt);
+            persistState();
+          });
+        });
+
+        document.querySelectorAll(`#genderRow .pill-btn`).forEach(function (btn) {
+          btn.addEventListener(`click`, function () {
+            applyGender(btn.getAttribute(`data-gender`) || `e`);
+            persistState();
+          });
+        });
+
+        document.querySelectorAll(`#fontScaleRow .pill-btn`).forEach(function (btn) {
+          btn.addEventListener(`click`, function () {
+            applyFontScale(parseFloat(btn.getAttribute(`data-scale`) || `1`));
+            persistState();
+          });
+        });
+
+        document.querySelectorAll(`#audioModeRow .pill-btn`).forEach(function (btn) {
+          btn.addEventListener(`click`, function () {
+            applyAudioMode(btn.getAttribute(`data-audio`) || `voice`);
+            persistState();
+          });
+        });
+
+        document.querySelectorAll(`#speedSettingRow .pill-btn`).forEach(function (btn) {
+          btn.addEventListener(`click`, function () {
+            applySpeed(parseFloat(btn.getAttribute(`data-speed`) || `1`));
+            if (activeAudio) activeAudio.playbackRate = appState.speed;
+            persistState();
+          });
+        });
+
+        const toggleArabicBtn = el(`toggleArabicBtn`);
+        if (toggleArabicBtn) {
+          toggleArabicBtn.addEventListener(`click`, function () {
+            appState.showArabic = !appState.showArabic;
+            applyLayerToggles();
+            persistState();
+          });
+        }
+
+        const toggleTransBtn = el(`toggleTransBtn`);
+        if (toggleTransBtn) {
+          toggleTransBtn.addEventListener(`click`, function () {
+            appState.showTrans = !appState.showTrans;
+            applyLayerToggles();
+            persistState();
+          });
+        }
+
+        const toggleMeaningBtn = el(`toggleMeaningBtn`);
+        if (toggleMeaningBtn) {
+          toggleMeaningBtn.addEventListener(`click`, function () {
+            appState.showMeaning = !appState.showMeaning;
+            applyLayerToggles();
+            persistState();
+          });
+        }
+
+        const resetProgressBtn = el(`resetProgressBtn`);
+        if (resetProgressBtn) {
+          resetProgressBtn.addEventListener(`click`, function () {
+            const statusEl = el(`resetStatus`);
+            if (resetProgressBtn.dataset.armed !== `true`) {
+              resetProgressBtn.dataset.armed = `true`;
+              resetProgressBtn.classList.add(`is-armed`);
+              resetProgressBtn.textContent = `Onaylamak için tekrar dokunun`;
+              if (statusEl) statusEl.textContent = ``;
+              return;
+            }
+            resetProgressBtn.dataset.armed = `false`;
+            resetProgressBtn.classList.remove(`is-armed`);
+            resetProgressBtn.textContent = `İlerlemeyi Sıfırla`;
+            appState.completedRekats = [];
+            appState.abdestChecked = [];
+            appState.lastPrayer = null;
+            persistState();
+            renderHomeState();
+            if (statusEl) statusEl.textContent = `Tüm kayıtlı ilerleme sıfırlandı.`;
+          });
+        }
+      }
+
+      function initApp() {
+        restoreState();
+        applyTheme(appState.darkMode);
+        applyGender(appState.gender);
+        applyFontScale(appState.fontScale);
+        applyAudioMode(appState.audioMode);
+        applySpeed(appState.speed);
+        applyLayerToggles();
+        bindEvents();
+        showView(`homeView`);
+      }
+
+      if (document.readyState === `loading`) {
+        document.addEventListener(`DOMContentLoaded`, initApp);
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
