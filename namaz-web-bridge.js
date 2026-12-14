@@ -2594,7 +2594,7 @@
       } else {
         for (var i = 0; i < report.records.length; i += 1) {
           var r = report.records[i];
-          var dFmt = r.prayerDate.split('-').reverse().join('.');
+          var dFmt = String(r.prayerDate || '').split('-').reverse().join('.');
           rowsHtml += '<tr>' +
             '<td>' + escapeHtml(dFmt) + '</td>' +
             '<td>' + escapeHtml(vakitMap[r.vakitKey] || r.vakitKey) + '</td>' +
@@ -2642,14 +2642,21 @@
         iframe.style.height = '0';
         iframe.style.border = '0';
         document.body.appendChild(iframe);
-        var doc = iframe.contentWindow.document;
+        var win = iframe.contentWindow;
+        var doc = win && win.document;
+        if (!doc) {
+          if (iframe.parentNode) iframe.parentNode.removeChild(iframe);
+          return { ok: false, error: 'PDF_PRINT_ERROR' };
+        }
         doc.open();
         doc.write(htmlDoc);
         doc.close();
         setTimeout(function () {
           try {
-            iframe.contentWindow.focus();
-            iframe.contentWindow.print();
+            if (iframe.contentWindow) {
+              iframe.contentWindow.focus();
+              iframe.contentWindow.print();
+            }
           } catch (err) {}
           setTimeout(function () {
             if (iframe.parentNode) iframe.parentNode.removeChild(iframe);
@@ -2667,7 +2674,7 @@
 
   if (typeof window !== 'undefined' && window.addEventListener) {
     window.addEventListener('online', function () {
-      runSyncPending(loadStore().preferredLanguage);
+      Promise.resolve(runSyncPending(loadStore().preferredLanguage)).catch(function () {});
     });
     window.addEventListener('offline', function () {
       notifySyncCompletedListeners({
@@ -2681,7 +2688,7 @@
   if (typeof document !== 'undefined' && document.addEventListener) {
     document.addEventListener('visibilitychange', function () {
       if (document.visibilityState === 'visible' && isBrowserOnline()) {
-        runSyncPending(loadStore().preferredLanguage);
+        Promise.resolve(runSyncPending(loadStore().preferredLanguage)).catch(function () {});
       }
     });
   }

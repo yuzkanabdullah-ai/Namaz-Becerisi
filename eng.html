@@ -2564,9 +2564,21 @@
       const CURRENT_LANG = `en`;
       // Additional languages can be added here easily (e.g. fr -> fr.html, de -> de.html, ru -> rus.html, zh -> zh.html)
       const SUPPORTED_LANGUAGES = [
-        { code: `tr`, label: `Türkçe`, file: `tr.html` },
+        { code: `tr`, label: `Turkish`, file: `tr.html` },
         { code: `en`, label: `English`, file: `eng.html` },
-        { code: `ru`, label: `Русский`, file: `rus.html` }
+        { code: `ru`, label: `Russian`, file: `langs/rus.html` },
+        { code: `ar`, label: `Arabic`, file: `langs/ara.html` },
+        { code: `de`, label: `German`, file: `langs/deu.html` },
+        { code: `fr`, label: `French`, file: `langs/fra.html` },
+        { code: `es`, label: `Spanish`, file: `langs/spa.html` },
+        { code: `pt`, label: `Portuguese`, file: `langs/por.html` },
+        { code: `zh`, label: `Chinese`, file: `langs/zho.html` },
+        { code: `ku`, label: `Kurdish (Kurmanji)`, file: `langs/kur.html` },
+        { code: `hi`, label: `Hindi`, file: `langs/hin.html` },
+        { code: `ur`, label: `Urdu`, file: `langs/urd.html` },
+        { code: `bn`, label: `Bengali`, file: `langs/ben.html` },
+        { code: `id`, label: `Indonesian`, file: `langs/ind.html` },
+        { code: `ko`, label: `Korean`, file: `langs/kor.html` }
       ];
 
       const TEXTS = {
@@ -2753,7 +2765,7 @@
           arabic: `اَللّٰهُ اَكْبَرُ`,
           trans: `Allahu Akbar (Brief sitting between the two prostrations)`,
           meaning: `Rise from prostration, sit calmly for a moment, then go into the second prostration.`,
-          audio: [`ses/tekbir.mp3`]
+          audio: [`ses/tekbir_genel.mp3`]
         },
         tahiyyatParts: [
           {
@@ -3093,16 +3105,28 @@
       let stepStartTime = 0;
       let audioCtx = null;
       let activeAudio = null;
+      let sharedAudioPlayer = null;
       let audioQueueToken = 0;
       const STORAGE_KEY = 'namaz_becerisi_state_v1';
+
+      function getSharedAudioPlayer() {
+        if (!sharedAudioPlayer) {
+          sharedAudioPlayer = new Audio();
+          sharedAudioPlayer.preload = `auto`;
+        }
+        return sharedAudioPlayer;
+      }
 
       function playChime(pose) {
         if (appState.audioMode !== `chime`) return;
         try {
           const AudioCtor = window.AudioContext || window.webkitAudioContext;
           if (!AudioCtor) return;
-          if (!audioCtx) audioCtx = new AudioCtor();
-          if (audioCtx.state === `suspended`) audioCtx.resume();
+          if (!audioCtx || audioCtx.state === `closed`) audioCtx = new AudioCtor();
+          if (audioCtx.state === `suspended`) {
+            const res = audioCtx.resume();
+            if (res && typeof res.catch === `function`) res.catch(function () {});
+          }
           const now = audioCtx.currentTime;
           const osc = audioCtx.createOscillator();
           const gain = audioCtx.createGain();
@@ -3114,6 +3138,9 @@
           gain.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
           osc.connect(gain);
           gain.connect(audioCtx.destination);
+          osc.onended = function () {
+            try { osc.disconnect(); gain.disconnect(); } catch (e) {}
+          };
           osc.start(now);
           osc.stop(now + 0.45);
         } catch (err) {}
@@ -3127,7 +3154,8 @@
             activeAudio.onerror = null;
             activeAudio.ontimeupdate = null;
             activeAudio.pause();
-            activeAudio.src = ``;
+            activeAudio.removeAttribute(`src`);
+            activeAudio.load();
           } catch (err) {}
           activeAudio = null;
         }
@@ -3157,8 +3185,13 @@
             fileIdx += 1;
 
             try {
-              const audio = new Audio(src);
+              const audio = getSharedAudioPlayer();
+              audio.onended = null;
+              audio.onerror = null;
+              audio.ontimeupdate = null;
+              try { audio.pause(); } catch (e) {}
               activeAudio = audio;
+              audio.src = src;
               audio.playbackRate = appState.speed;
 
               audio.ontimeupdate = function () {
@@ -4404,7 +4437,7 @@
           return l.file === normalized || l.code === normalized ||
             (normalized === `index.html` && l.code === `tr`) ||
             ((normalized === `indexeng.html` || normalized === `indexeng.htm`) && l.code === `en`) ||
-            ((normalized === `rus.html` || normalized === `ru.html`) && l.code === `ru`);
+            ((normalized === `rus.html` || normalized === `langs/rus.html` || normalized === `ru.html`) && l.code === `ru`);
         });
         if (entry) {
           switchLanguageByCode(entry.code);
@@ -6129,12 +6162,24 @@
             refreshKayitEligibility();
           }
         });
-        window.addEventListener(`beforeunload`, function () {
-          persistNavState(true);
+        function cleanupOnUnload() {
+          try { persistNavState(true); } catch (e) {}
+          try { clearPlaybackTimers(); } catch (e) {}
+          try { stopSpeech(); } catch (e) {}
+          if (__kayitEligibilityTimer) {
+            clearInterval(__kayitEligibilityTimer);
+            __kayitEligibilityTimer = null;
+          }
+          if (__syncBannerTimer) {
+            clearTimeout(__syncBannerTimer);
+            __syncBannerTimer = null;
+          }
+        }
+        window.addEventListener(`unhandledrejection`, function (ev) {
+          try { ev.preventDefault(); } catch (e) {}
         });
-        window.addEventListener(`pagehide`, function () {
-          persistNavState(true);
-        });
+        window.addEventListener(`beforeunload`, cleanupOnUnload);
+        window.addEventListener(`pagehide`, cleanupOnUnload);
         triggerBackgroundSync();
         if (!restoreNavState()) {
           showView(`homeView`);
