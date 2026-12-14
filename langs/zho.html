@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>礼拜技能 — 循序渐进指南</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="app" id="appRoot">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="backBtn" class="icon-btn hidden" type="button" aria-label="返回">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <span id="topbarEyebrow" class="topbar-eyebrow">循序渐进指南</span>
+            <h1 id="topbarTitle" class="topbar-title">礼拜技能</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="topVakitlerBtn" class="icon-btn" type="button" aria-label="礼拜时间" title="礼拜时间">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+          </button>
+          <button id="topEgitimciBtn" class="icon-btn" type="button" aria-label="教师与家长页面" title="教师与家长页面">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="12" rx="1.8" fill="#10b981" stroke="#065f46" stroke-width="1.6"/>
+              <path d="M7 10h6M7 13h4" stroke="#ecfdf5" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M8 16l-2 4M16 16l2 4M12 16v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button id="topSartlarBtn" class="icon-btn" type="button" aria-label="小净与礼拜条件" title="小净与礼拜条件">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7.5C4 6.7 4.7 6 5.5 6H12v9H5.5C4.7 15 4 14.3 4 13.5v-6z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M20 7.5C20 6.7 19.3 6 18.5 6H12v9h6.5c.8 0 1.5-.7 1.5-1.5v-6z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M7 19l5-4 5 4" stroke="#78350f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="设置" title="设置">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <section id="homeView" class="view" aria-label="选择礼拜时段">
+          <div class="home-intro">
+            <div>
+              <h2 class="home-heading">选择礼拜</h2>
+              <p class="home-lede">让各个年龄段的人都能轻松学会礼拜……</p>
+            </div>
+            <span id="homeProgressPill" class="progress-pill">0 / 5 项主命</span>
+          </div>
+
+          <button id="resumeBanner" class="resume-banner hidden" type="button">
+            <div>
+              <span class="resume-label">上次进度</span>
+              <span id="resumeTitle" class="resume-title"></span>
+            </div>
+            <span class="resume-cta">继续 ›</span>
+          </button>
+
+          <div class="vakit-grid">
+            <button class="vakit-card" type="button" data-vakit="sabah">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gSabah" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3b537d"/>
+                      <stop offset="50%" stop-color="#a291a8"/>
+                      <stop offset="82%" stop-color="#f2cba8"/>
+                      <stop offset="100%" stop-color="#fae4c4"/>
+                    </linearGradient>
+                    <radialGradient id="sSabah" cx="50%" cy="82%" r="36%">
+                      <stop offset="0%" stop-color="#fffef5"/>
+                      <stop offset="45%" stop-color="#fde39b" stop-opacity="0.85"/>
+                      <stop offset="100%" stop-color="#f5ba88" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gSabah)"/>
+                  <circle cx="60" cy="94" r="38" fill="url(#sSabah)"/>
+                  <circle cx="60" cy="96" r="14" fill="#fffdf0"/>
+                  <path d="M0 98 Q30 88 60 96 T120 94 L120 120 L0 120 Z" fill="#c7b8a8" opacity="0.55"/>
+                  <path d="M0 106 Q38 98 74 106 T120 104 L120 120 L0 120 Z" fill="#9d9087" opacity="0.65"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">晨礼</div>
+                <div class="vakit-sub">2拜主命</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ogle">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gOgle" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#b8d9eb"/>
+                      <stop offset="60%" stop-color="#e5f0ea"/>
+                      <stop offset="100%" stop-color="#f9edd2"/>
+                    </linearGradient>
+                    <radialGradient id="sOgle" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#fff6b8"/>
+                      <stop offset="55%" stop-color="#f6cc52"/>
+                      <stop offset="100%" stop-color="#f6cc52" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gOgle)"/>
+                  <circle cx="74" cy="36" r="24" fill="url(#sOgle)"/>
+                  <circle cx="74" cy="36" r="10.5" fill="#ffd95a"/>
+                  <path d="M12 48 Q26 40 42 46 Q52 42 60 48 L12 48 Z" fill="#ffffff" opacity="0.72"/>
+                  <path d="M72 68 Q86 60 100 66 Q110 62 118 68 L72 68 Z" fill="#ffffff" opacity="0.65"/>
+                  <path d="M0 90 Q28 70 58 88 T120 82 L120 120 L0 120 Z" fill="#e6cf9f"/>
+                  <path d="M0 102 Q44 86 82 104 T120 98 L120 120 L0 120 Z" fill="#d3b479"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">晌礼</div>
+                <div class="vakit-sub">4拜主命</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ikindi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gIkindi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#879da8"/>
+                      <stop offset="45%" stop-color="#e9b26a"/>
+                      <stop offset="100%" stop-color="#f7c873"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gIkindi)"/>
+                  <polygon points="78,34 14,92 38,98" fill="#ffe6a3" opacity="0.28"/>
+                  <polygon points="78,34 46,98 72,102" fill="#ffe6a3" opacity="0.22"/>
+                  <circle cx="78" cy="34" r="11" fill="#fff1b0"/>
+                  <path d="M8 52 Q24 42 42 50 Q56 44 68 54 L8 54 Z" fill="#f9d89c" opacity="0.6"/>
+                  <path d="M0 88 Q32 72 62 88 T120 82 L120 120 L0 120 Z" fill="#d48446"/>
+                  <path d="M0 100 Q40 84 78 100 T120 96 L120 120 L0 120 Z" fill="#9c4e2b"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">晡礼</div>
+                <div class="vakit-sub">4拜主命</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="aksam">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gAksam" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6b5c82"/>
+                      <stop offset="45%" stop-color="#d26c68"/>
+                      <stop offset="85%" stop-color="#f59e56"/>
+                      <stop offset="100%" stop-color="#f7b963"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gAksam)"/>
+                  <circle cx="60" cy="72" r="18" fill="#ffd27d" opacity="0.45"/>
+                  <circle cx="60" cy="72" r="11.5" fill="#ffb84d"/>
+                  <path d="M0 80 Q28 68 58 80 T120 76 L120 120 L0 120 Z" fill="#a85354" opacity="0.72"/>
+                  <path d="M0 94 Q38 82 74 96 T120 92 L120 120 L0 120 Z" fill="#63324b" opacity="0.88"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">昏礼</div>
+                <div class="vakit-sub">3拜主命</div>
+              </div>
+            </button>
+
+            <button class="vakit-card yatsi" type="button" data-vakit="yatsi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gYatsi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#111830"/>
+                      <stop offset="60%" stop-color="#1e294b"/>
+                      <stop offset="100%" stop-color="#2c3a63"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gYatsi)"/>
+                  <path d="M40 24 A13 13 0 1 0 54 44 A10.5 10.5 0 1 1 40 24 Z" fill="#fcd34d"/>
+                  <circle cx="76" cy="28" r="1.4" fill="#fde68a"/>
+                  <circle cx="90" cy="44" r="1.2" fill="#e2e8f0"/>
+                  <circle cx="66" cy="50" r="1.1" fill="#fde68a"/>
+                  <circle cx="28" cy="56" r="1.2" fill="#cbd5e1"/>
+                  <circle cx="96" cy="64" r="1.3" fill="#fde68a"/>
+                  <path d="M0 90 Q34 74 68 88 T120 84 L120 120 L0 120 Z" fill="#17223e"/>
+                  <path d="M0 102 Q42 88 82 102 T120 98 L120 120 L0 120 Z" fill="#0d1326"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">宵礼</div>
+                <div class="vakit-sub">4拜主命</div>
+              </div>
+            </button>
+          </div>
+
+
+        </section>
+
+        <section id="rekatView" class="view hidden" aria-label="选择拜数">
+          <div class="rekat-panel">
+            <div id="rekatIcon" class="rekat-icon-circle" aria-hidden="true"></div>
+            <h2 id="rekatHeading" class="rekat-heading">晨礼</h2>
+            <p id="rekatSubheading" class="rekat-summary">由2拜圣行和2拜主命组成。</p>
+            <div id="rekatList" class="rekat-list"></div>
+          </div>
+        </section>
+
+        <section id="prayerView" class="view hidden" aria-label="礼拜技能">
+          <div class="prayer-top-strip">
+            <span id="prayerContextChip" class="prayer-context-chip">晨礼 · 2拜圣行</span>
+            <div class="prayer-quick-actions">
+              <button id="stepListToggleBtn" class="chip-action-btn" type="button" aria-expanded="false">步骤</button>
+              <span id="stepMeta" class="chip-action-btn" style="cursor:default;pointer-events:none;">第 1 / 1 步</span>
+            </div>
+          </div>
+
+          <div class="progress-strip" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <div id="stepDrawer" class="step-drawer hidden" aria-label="步骤列表">
+            <div class="step-drawer-header">
+              <span class="step-drawer-title">礼拜步骤</span>
+              <button id="closeDrawerBtn" class="chip-action-btn" type="button">关闭</button>
+            </div>
+            <div id="stepDrawerList" style="display:flex;flex-direction:column;gap:var(--space-xs);"></div>
+          </div>
+
+          <div id="poseStage" class="pose-stage">
+            <div id="poseSvgWrap" class="pose-svg-wrap" aria-hidden="true"></div>
+            <div class="pose-info-col">
+              <span id="poseRekatTag" class="pose-rekat-tag">开始</span>
+              <div id="poseTitle" class="pose-title">举意</div>
+              <div id="poseCue" class="pose-cue">面向克尔白方向，在心中虔诚举意。</div>
+            </div>
+            <div class="step-timer-track">
+              <div id="stepTimerFill" class="step-timer-fill"></div>
+            </div>
+          </div>
+
+          <div id="stepBanner" class="step-banner">心中举意</div>
+
+          <div class="reading-stage">
+            <div id="arabicLine" class="arabic-text"></div>
+            <div id="transLine" class="trans-text"></div>
+            <div id="meaningLine" class="meaning-text"></div>
+          </div>
+
+          <div id="completeCard" class="complete-card hidden">
+            <div class="complete-title">本部分已完成</div>
+            <p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">
+              您可以使用 10 位个人编号在应用内记录所礼之拜，也可以从头重学或返回礼拜选择页面。
+            </p>
+            <div style="display:flex;flex-direction:column;gap:var(--space-sm);align-items:center;width:100%;">
+              <button id="openNamazKayitBtn" class="btn-primary" type="button" style="width:100%;">
+                记录本次礼拜
+              </button>
+              <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;justify-content:center;width:100%;">
+                <button id="restartPrayerBtn" class="btn-secondary" type="button" style="flex:1;">从头重学</button>
+                <button id="backToRekatBtn" class="btn-primary" type="button" style="flex:1;">返回礼拜列表</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sartlarView" class="view hidden" aria-label="小净与礼拜条件">
+          <div class="sartlar-tab-container">
+            <div class="sartlar-sub-tab-bar">
+              <button id="sartlarMainTabBilgiler" class="sartlar-main-tab-btn" type="button">
+                <span>重要须知</span>
+              </button>
+            </div>
+            <div class="sartlar-main-tab-bar">
+              <button id="sartlarMainTabAbdest" class="sartlar-main-tab-btn active" type="button">
+                <span>小净的步骤</span>
+              </button>
+              <button id="sartlarMainTabSartlar" class="sartlar-main-tab-btn" type="button">
+                <span>礼拜的条件</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="sartlarAbdestContent">
+            <div id="abdestHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">礼拜前准备</div>
+                <h2 class="abdest-header-title">如何做小净（乌都）？</h2>
+                <p class="abdest-header-desc">开始小净前先举意并诵念“比斯米俩希尔-赖哈马尼尔-赖希姆”。各部位依序从右侧开始清洗，并注意节约用水、切忌浪费。</p>
+              </div>
+            </div>
+            <div id="abdestStepsList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarNamazContent" class="hidden">
+            <div id="sartlarHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">十二项基本要素与条件</div>
+                <h2 class="abdest-header-title">礼拜的条件</h2>
+                <p class="abdest-header-desc">礼拜有效成立需要满足六项礼拜前的准备条件（拜外条件）以及六项礼拜过程中必须遵守的要素（拜内条件）。</p>
+              </div>
+            </div>
+            <div id="sartlarList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarBilgilerContent" class="hidden">
+            <div id="bilgilerHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">指导与提示</div>
+                <h2 class="abdest-header-title">重要须知</h2>
+                <p class="abdest-header-desc">本页面汇集了关于小净和礼拜的重要知识与注意事项，其中包括以下几点：</p>
+              </div>
+            </div>
+
+            <div class="abdest-steps-list">
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">1</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">叩头时，脚趾肚应紧贴地面，脚掌保持直立。</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">2</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">叩头时，额头应当敞开并直接接触叩头之处。</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">3</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">女性在鞠躬和叩头时与男性不同：双肘不应向两侧张开，而应贴近身体。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-warning-box">
+              <div class="warning-title-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <span>重要提示</span>
+              </div>
+              <p>本礼拜应用仅供教学和学习使用。如果您已经学会独立礼拜，请勿在正式礼拜时依赖本应用作为引导。</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="egitimciView" class="view hidden" aria-label="教师与家长指导">
+          <div class="abdest-header-card">
+            <div>
+              <div class="abdest-header-kicker">教师与家长跟进系统</div>
+              <h2 class="abdest-header-title">教师与家长页面</h2>
+              <p class="abdest-header-desc">本系统不设单独的页面密码。系统为用户生成的 10 位个人编号仅由用户本人及其分享的老师或家长知晓。在下方输入 10 位编号，即可查看学生/孩子所礼之拜、礼拜时间、各项积分和总分，并可生成 PDF 报告。</p>
+            </div>
+            <div class="egitimci-avatar-badge" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="info-box attention-box" style="border-left:4px solid var(--primary);">
+            <span class="setting-label" style="color:var(--primary);">注意</span>
+            <p style="margin:0;">不依赖本应用而独立礼拜的用户，为了累计积分，也可以在任意礼拜页面的<strong>步骤</strong>列表中直接跳至最后一步并填写记录表单。因此，填写了记录表单并不意味着该次礼拜是跟随应用逐步完成的。</p>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">通过 10 位编号查询</span>
+            <p>请输入您希望跟进人员的 10 位数字个人编号。</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="eduCodeInput">10 位个人编号</label>
+                <div class="code-input-row">
+                  <input id="eduCodeInput" class="form-input" type="text" inputmode="numeric" maxlength="10" placeholder="例如：4829103756">
+                  <button id="eduSearchBtn" class="btn-primary" type="button" style="flex-shrink:0;padding:0 18px;">查询</button>
+                </div>
+              </div>
+            </div>
+            <div id="eduError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div id="eduReportCard" class="info-box hidden">
+            <div class="edu-report-header">
+              <div id="eduProfileSummary" style="min-width:0;display:flex;flex-direction:column;gap:2px;"></div>
+              <button id="eduPdfBtn" class="pdf-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>导出 PDF</span>
+              </button>
+            </div>
+            <div id="eduPdfStatus" class="status-toast" aria-live="polite"></div>
+            <div id="eduFilterTabs" class="edu-tabs-row" role="tablist" aria-label="礼拜分类标签"></div>
+            <div id="eduPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="分页标签"></div>
+            <div id="eduRecordsList" class="record-list"></div>
+            <div id="eduTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="vakitlerView" class="view hidden" aria-label="礼拜时间">
+          <div class="info-box">
+            <span class="setting-label">位置选择（国家 / 省州 / 城市 / 全球）</span>
+            <p>您可以从土耳其全部 81 个省和 973 个区以及世界各地的国家与城市中进行选择，也可以使用搜索框即时查找任意地点。</p>
+            <div class="vakit-search-wrap">
+              <label class="form-label" for="vakitSearchInput">全球快速位置搜索（省 / 区 / 城市）</label>
+              <div class="vakit-search-row">
+                <input id="vakitSearchInput" class="form-input" type="search" placeholder="例如：北京、麦加、伊斯坦布尔、东京...">
+                <button id="vakitSearchOnlineBtn" class="btn-secondary" type="button" style="flex-shrink:0;padding:0 12px;">全球搜索</button>
+              </div>
+              <div id="vakitSearchStatus" class="vakit-search-status"></div>
+              <div id="vakitSearchResults" class="vakit-search-results hidden"></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="vakitCountrySelect">国家 / 地区</label>
+                <select id="vakitCountrySelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitProvinceSelect">省 / 地区</label>
+                <select id="vakitProvinceSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitDistrictSelect">城市 / 区县</label>
+                <select id="vakitDistrictSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitMethodSelect">礼拜时间计算标准</label>
+                <select id="vakitMethodSelect" class="form-select"></select>
+              </div>
+            </div>
+            <div id="vakitTzPill" class="tz-meta-pill">时区：Europe/Istanbul</div>
+          </div>
+
+          <div class="info-box">
+            <div class="vakit-times-header">
+              <div>
+                <span class="setting-label" style="margin-bottom:2px;" id="vakitLocationHeading">每日礼拜时间</span>
+                <p id="vakitDateSub" style="margin:0;font-size:var(--label-size);"></p>
+              </div>
+            </div>
+            <div id="vakitTimesList" class="vakit-times-list"></div>
+          </div>
+        </section>
+
+        <section id="namazKayitView" class="view hidden" aria-label="礼拜后记录">
+          <div class="info-box">
+            <span class="setting-label">礼拜记录页面（使用 10 位编号）</span>
+            <p>请从下拉菜单中选择您的 10 位个人编号以记录所礼之拜。积分将根据您所选地点的礼拜时间自动计算。</p>
+            <div id="kayitLocationBadge" class="tz-meta-pill">当前位置：-</div>
+            <div id="kayitRuleHint" class="tz-meta-pill" style="margin-top:6px;display:block;line-height:1.45;">正在加载记录规则...</div>
+            <div id="kayitSyncBadge" class="tz-meta-pill hidden" style="margin-top:6px;display:block;line-height:1.4;"></div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="kayitCodeSelect">10 位个人编号（下拉选择）</label>
+                <div class="code-input-row">
+                  <select id="kayitCodeSelect" class="form-select" aria-label="10 位个人编号" style="flex:1;min-width:0;">
+                    <option value="">请选择</option>
+                  </select>
+                  <button id="kayitUserDeleteBtn" class="btn-danger-outline" type="button" disabled aria-label="删除所选用户">删除用户</button>
+                </div>
+                <div id="kayitUserDeleteConfirmBox" class="delete-confirm-box hidden" role="alert">
+                  <div id="kayitUserDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+                  <div class="delete-confirm-actions">
+                    <button id="kayitUserDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">取消</button>
+                    <button id="kayitUserDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">确认删除</button>
+                  </div>
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="kayitVakitSelect">所礼拜功</label>
+                <select id="kayitVakitSelect" class="form-select">
+                  <option value="sabah">晨礼</option>
+                  <option value="ogle">晌礼</option>
+                  <option value="ikindi">晡礼</option>
+                  <option value="aksam">昏礼</option>
+                  <option value="yatsi">宵礼</option>
+                </select>
+              </div>
+              <div class="two-col-row">
+                <div class="form-field">
+                  <label class="form-label" for="kayitDateInput">日期（今天）</label>
+                  <input id="kayitDateInput" class="form-input" type="date" disabled aria-readonly="true" style="opacity:0.85;cursor:not-allowed;">
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="kayitTimeInput">时间</label>
+                  <input id="kayitTimeInput" class="form-input" type="time">
+                </div>
+              </div>
+              <button id="kayitSaveBtn" class="btn-primary" type="button" style="width:100%;">保存礼拜并计分</button>
+            </div>
+            <div id="kayitSaveStatus" class="status-toast" aria-live="polite"></div>
+            <div id="kayitSaveError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">还没有 10 位编号？（新建档案）</span>
+            <p>输入姓名和出生日期，即可生成一个专属于您的唯一 10 位数据录入与查询编号。</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="regFullNameInput">姓名</label>
+                <input id="regFullNameInput" class="form-input" type="text" placeholder="例如：马明">
+              </div>
+              <div class="form-field">
+                <label class="form-label">出生日期（日 - 月 - 年）</label>
+                <div class="birth-row">
+                  <input id="regBirthDay" class="form-input" type="text" inputmode="numeric" maxlength="2" placeholder="日" aria-label="出生日">
+                  <select id="regBirthMonth" class="form-select" aria-label="出生月">
+                    <option value="">月</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                  </select>
+                  <input id="regBirthYear" class="form-input" type="text" inputmode="numeric" maxlength="4" placeholder="年" aria-label="出生年">
+                </div>
+              </div>
+              <button id="regCreateBtn" class="btn-secondary" type="button" style="width:100%;">生成 10 位个人编号</button>
+            </div>
+            <div id="regError" class="error-toast" aria-live="polite"></div>
+            <div id="regResultBox" class="generated-code-box hidden">
+              <div style="font-size:var(--label-size);font-weight:600;color:var(--positive);">您的 10 位个人编号已生成</div>
+              <div id="regGeneratedCode" class="generated-code-value"></div>
+              <div style="font-size:var(--label-size);color:var(--on-surface-variant);">该编号是您的数据录入和查询凭证，请仅与您的老师或家长分享。</div>
+              <div id="regSyncHint" class="hidden" style="font-size:var(--label-size);color:#b45309;margin-top:4px;"></div>
+              <button id="regCopyCodeBtn" class="btn-secondary" type="button" style="margin-top:8px;min-height:36px;padding:4px 14px;font-size:var(--label-size);">复制编号</button>
+            </div>
+          </div>
+
+          <div id="kayitReportCard" class="info-box hidden">
+            <span class="setting-label">个人礼拜记录</span>
+            <div id="kayitProfileSummary" class="profile-summary-bar"></div>
+            <div id="kayitRecordsActionBar" class="records-action-bar">
+              <div id="kayitSelectHint" style="font-size:0.74rem;color:var(--on-surface-variant);flex:1;">点击选中您要删除的记录，然后按下“删除”按钮。</div>
+              <button id="kayitDeleteBtn" class="btn-danger-outline" type="button" style="min-height:36px;padding:0 14px;">删除</button>
+            </div>
+            <div id="kayitDeleteConfirmBox" class="delete-confirm-box hidden" role="alert" style="margin-top:0;margin-bottom:8px;">
+              <div id="kayitDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+              <div class="delete-confirm-actions">
+                <button id="kayitDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">取消</button>
+                <button id="kayitDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">确认删除</button>
+              </div>
+            </div>
+            <div id="kayitRecordStatus" class="status-toast" style="margin-top:0;margin-bottom:4px;" aria-live="polite"></div>
+            <div id="kayitRecordError" class="error-toast" style="margin-top:0;margin-bottom:4px;min-height:0;" aria-live="polite"></div>
+            <div id="kayitRecordsList" class="record-list"></div>
+            <div id="kayitPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="个人记录分页" style="margin-top:8px;margin-bottom:4px;flex-wrap:wrap;"></div>
+            <div id="kayitTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="settingsView" class="view hidden" aria-label="设置">
+          <div class="info-box">
+            <span class="setting-label">应用语言 / Language</span>
+            <p>选择应用界面语言。切换语言后，您将继续留在当前页面。</p>
+            <div class="pill-row" id="langRow"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">主题外观</span>
+            <p>选择浅色模式或深色（夜间）模式。</p>
+            <div class="pill-row" id="themeRow">
+              <button class="pill-btn active" type="button" data-theme="light">浅色模式</button>
+              <button class="pill-btn" type="button" data-theme="dark">夜间模式</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">选择性别</span>
+            <p>礼拜动作示意图将根据您选择的性别显示。</p>
+            <div class="pill-row" id="genderRow">
+              <button class="pill-btn active" type="button" data-gender="e">男性</button>
+              <button class="pill-btn" type="button" data-gender="k">女性</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">字体大小</span>
+            <p>调整注音与中文释义文字的大小。</p>
+            <div class="pill-row" id="fontScaleRow">
+              <button class="pill-btn" type="button" data-scale="0.9">小号</button>
+              <button class="pill-btn active" type="button" data-scale="1">标准</button>
+              <button class="pill-btn" type="button" data-scale="1.2">大号</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">语音引导</span>
+            <p>选择步骤切换时的语音朗读或柔和提示音偏好。</p>
+            <div class="pill-row" id="audioModeRow">
+              <button class="pill-btn active" type="button" data-audio="voice">语音朗读</button>
+              <button class="pill-btn" type="button" data-audio="chime">切换提示音</button>
+              <button class="pill-btn" type="button" data-audio="silent">静音</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">自动播放速度</span>
+            <p>设置播放（▶）开启时自动切换至下一步的速度。</p>
+            <div class="pill-row" id="speedSettingRow">
+              <button class="pill-btn" type="button" data-speed="0.75">0.75x</button>
+              <button class="pill-btn active" type="button" data-speed="1">1.0x</button>
+              <button class="pill-btn" type="button" data-speed="1.25">1.25x</button>
+              <button class="pill-btn" type="button" data-speed="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">显示内容</span>
+            <p>选择在礼拜步骤界面上显示的文本内容。</p>
+            <div class="toggle-list">
+              <div class="toggle-row">
+                <span class="toggle-text">阿拉伯文原文</span>
+                <button id="toggleArabicBtn" class="switch-btn" type="button" role="switch" aria-checked="false" aria-label="显示阿拉伯文原文"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">中文注音</span>
+                <button id="toggleTransBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="显示中文注音"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">中文释义</span>
+                <button id="toggleMeaningBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="显示中文释义"><span class="switch-thumb"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">已保存进度</span>
+            <p>每日每完成一番礼拜，主界面对应图标周围就会出现一条绿色边框，绿色边框的数量代表当天已完成的礼拜次数。您可以在此处重置已完成的礼拜记录和学习进度。</p>
+            <button id="resetProgressBtn" class="danger-btn" type="button">重置进度</button>
+            <div id="resetStatus" class="status-toast" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="playerBar" class="player-bar hidden">
+        <button id="speedBtn" class="player-mini-btn" type="button" aria-label="播放速度">1.0x</button>
+        <button id="prevStepBtn" class="player-mini-btn" type="button" aria-label="上一步">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+        </button>
+        <button id="playToggleBtn" class="play-circle" type="button" aria-label="播放或暂停">
+          <svg id="playIconSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <button id="nextStepBtn" class="player-mini-btn" type="button" aria-label="下一步">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        </button>
+        <button id="fontCycleBtn" class="player-mini-btn" type="button" aria-label="切换字体大小">Aa</button>
+      </footer>
+    </div>
+  </div>
+<script>
+window.NAMAZ_I18N = {
+  lang: "zh",
+  locale: "zh-CN",
+  speechLang: "zh-CN",
+  langSelectAria: "应用语言 / Language",
+  choosePlaceholder: "请选择",
+
+  topbar: {
+    homeEyebrow: "循序渐进指南",
+    homeTitle: "礼拜技能",
+    rekatEyebrowTpl: "{sub}时段",
+    rekatTitleTpl: "{name}",
+    prayerEyebrowTpl: "{name}引导",
+    sartlarEyebrow: "基本条件与小净",
+    sartlarTitle: "小净与礼拜条件",
+    egitimciEyebrow: "指导与跟进",
+    egitimciTitle: "教师与家长页面",
+    vakitlerEyebrow: "位置与时区",
+    vakitlerTitle: "礼拜时间",
+    kayitEyebrow: "积分记录",
+    kayitTitle: "礼拜记录页面",
+    settingsEyebrow: "偏好设置",
+    settingsTitle: "显示与语音设置"
+  },
+
+  texts: {
+    tekbir: {
+      trans: "安拉胡·艾克拜尔 (Allāhu Akbar)",
+      meaning: "安拉至大。"
+    },
+    subhanekeParts: [
+      { trans: "苏布哈奈凯·拉胡麦·沃比哈姆迪克 (Subḥānakallāhumma wa bi-ḥamdik)", meaning: "主啊！你超绝于一切缺陷，我以赞美你而清净赞颂你。" },
+      { trans: "沃·泰巴赖凯斯穆克 (Wa tabārakasmuk)", meaning: "你的尊名无比吉庆。" },
+      { trans: "沃·泰阿俩·杰杜克 (Wa taʿālā jadduk)", meaning: "你的尊严至高无上。" },
+      { trans: "沃·俩·伊俩海·艾伊鲁克 (Wa lā ilāha ghayruk)", meaning: "除你之外，绝无应受崇拜的主宰。" }
+    ],
+    euzu: {
+      trans: "艾欧祖·比俩希·米奈什-筛塔尼尔-赖吉姆 (Aʿūdhu billāhi minash-shayṭānir-rajīm)",
+      meaning: "我求安拉护佑，免遭被驱逐的恶魔的伤害。"
+    },
+    besmele: {
+      trans: "比斯米俩希尔-赖哈马尼尔-赖希姆 (Bismillāhir-raḥmānir-raḥīm)",
+      meaning: "奉至仁至慈的安拉之名。"
+    },
+    fatihaParts: [
+      { trans: "艾勒哈姆杜·利俩希·赖比勒-阿莱敏 (Al-ḥamdu lillāhi rabbil-ʿālamīn)", meaning: "一切赞颂，全归安拉——全世界的主宰。" },
+      { trans: "艾尔-赖哈马尼尔-赖希姆 (Ar-raḥmānir-raḥīm)", meaning: "至仁至慈的主。" },
+      { trans: "马利基·尧米丁 (Māliki yawmid-dīn)", meaning: "报应与清算日的主宰。" },
+      { trans: "伊亚凯·奈尔布杜·沃·伊亚凯·奈斯泰欧因 (Iyyāka naʿbudu wa iyyāka nastaʿīn)", meaning: "我们只崇拜你，只求你佑助。" },
+      { trans: "伊赫迪奈斯-绥拉泰勒-穆斯泰基姆 (Ihdināṣ-ṣirāṭal-mustaqīm)", meaning: "求你引导我们走上正路；" },
+      { trans: "绥拉泰莱齐奈·艾恩阿姆泰·阿莱希姆 (Ṣirāṭalladhīna anʿamta ʿalayhim)", meaning: "你所佑助者的道路；" },
+      { trans: "艾伊里勒-迈俄杜比·阿莱希姆·沃·莱达林 (Ghayril-maghḍūbi ʿalayhim wa laḍ-ḍāllīn)", meaning: "不是受谴怒者的，也不是迷误者的道路。" },
+      { trans: "阿敏 (Āmīn)", meaning: "我们的主啊，求你应答我们的祈祷。" }
+    ],
+    kevserParts: [
+      { trans: "因纳·艾尔泰伊纳凯勒-考塞尔 (Innā aʿṭaynākal-kawthar)", meaning: "我确已赐予你多福（考塞尔）。" },
+      { trans: "法赛利·利赖比凯·万哈勒 (Fa-ṣalli li-rabbika wanḥar)", meaning: "故你应当为你的主而礼拜，并宰牲献祭。" },
+      { trans: "因奈·沙尼艾凯·胡沃勒-艾布泰尔 (Inna shāniʾaka huwal-abtar)", meaning: "怨恨你者，确是绝后的。" }
+    ],
+    ihlasParts: [
+      { trans: "古勒·胡沃俩胡·艾哈德 (Qul huwallāhu aḥad)", meaning: "你说：他是安拉，是独一的主。" },
+      { trans: "安拉胡斯-赛迈德 (Allāhuṣ-ṣamad)", meaning: "安拉是万物所仰赖的（万物皆仰赖于他）。" },
+      { trans: "莱姆·耶利德·沃·莱姆·尤莱德 (Lam yalid wa lam yūlad)", meaning: "他没有生产，也没有被生产。" },
+      { trans: "沃·莱姆·耶昆·莱胡·库富万·艾哈德 (Wa lam yakun lahū kufuwan aḥad)", meaning: "没有任何物可以做他的匹敌。" }
+    ],
+    ruku: {
+      trans: "苏布哈奈·赖比耶勒-阿齐姆 (Subḥāna Rabbiyal-ʿAẓīm)（念3遍）",
+      meaning: "赞颂我伟大的主超绝于一切缺陷。"
+    },
+    kavme: {
+      trans: "赛米阿俩胡·利曼·哈米代赫。赖拜纳·莱凯勒-哈姆德。(Samiʿallāhu li-man ḥamidah. Rabbanā lakal-ḥamd.)",
+      meaning: "安拉确已听闻赞颂他者的声音。我们的主啊，一切赞颂全归于你。"
+    },
+    secde: {
+      trans: "苏布哈奈·赖比耶勒-艾尔俩 (Subḥāna Rabbiyal-Aʿlā)（念3遍）",
+      meaning: "赞颂我至高的主超绝于一切缺陷。"
+    },
+    celse: {
+      trans: "安拉胡·艾克拜尔 (Allāhu Akbar)（两次叩头间短坐）",
+      meaning: "从叩头起身，短暂跪坐片刻（约念一遍赞词的时间），随后进入第二次叩头。"
+    },
+    tahiyyatParts: [
+      { trans: "艾泰希亚图·利俩希·沃斯-赛莱瓦图·沃泰伊巴特 (At-taḥiyyātu lillāhi waṣ-ṣalawātu waṭ-ṭayyibāt)", meaning: "一切言语的、身体的和钱财的功修与礼敬，全归于安拉。" },
+      { trans: "艾斯-赛俩穆·阿莱凯·艾尤汉-奈比尤·沃·赖哈麦图俩希·沃·拜赖卡图胡 (As-salāmu ʿalayka ayyuhan-nabiyyu wa raḥmatullāhi wa barakātuh)", meaning: "先知啊！愿安拉的平安、慈悯与吉庆降临于你。" },
+      { trans: "艾斯-赛俩穆·阿莱纳·沃·阿俩·伊巴迪俩希斯-萨利欣 (As-salāmu ʿalaynā wa ʿalā ʿibādillāhiṣ-ṣāliḥīn)", meaning: "愿平安降临于我们及安拉一切清廉的仆人。" },
+      { trans: "艾什海杜·安·俩·伊俩海·伊勒俩拉胡 (Ashhadu an lā ilāha illallāh)", meaning: "我作证，除安拉外，绝无应受崇拜的主宰。" },
+      { trans: "沃·艾什海杜·安奈·穆罕默丹·阿卜杜胡·沃·赖苏鲁胡 (Wa ashhadu anna Muḥammadan ʿabduhū wa rasūluh)", meaning: "我又作证，穆罕默德确是他的仆人和使者。" }
+    ],
+    salliParts: [
+      { trans: "安拉胡麦·赛利·阿俩·穆罕默丁·沃·阿俩·阿利·穆罕默德 (Allāhumma ṣalli ʿalā Muḥammadin wa ʿalā āli Muḥammad)", meaning: "主啊！求你赐福慈悯穆罕默德及其族众。" },
+      { trans: "凯马·赛莱伊泰·阿俩·伊卜拉欣麦·沃·阿俩·阿利·伊卜拉欣姆 (Kamā ṣallayta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm)", meaning: "犹如你曾赐福慈悯易卜拉欣及其族众一样。" },
+      { trans: "因奈凯·哈米敦·麦吉德 (Innaka ḥamīdun majīd)", meaning: "你确是值得赞颂的、尊荣伟大的。" }
+    ],
+    barikParts: [
+      { trans: "安拉胡麦·巴里克·阿俩·穆罕默丁·沃·阿俩·阿利·穆罕默德 (Allāhumma bārik ʿalā Muḥammadin wa ʿalā āli Muḥammad)", meaning: "主啊！求你赐吉庆于穆罕默德及其族众。" },
+      { trans: "凯马·巴赖克泰·阿俩·伊卜拉欣麦·沃·阿俩·阿利·伊卜拉欣姆 (Kamā bārakta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm)", meaning: "犹如你曾赐吉庆于易卜拉欣及其族众一样。" },
+      { trans: "因奈凯·哈米敦·麦吉德 (Innaka ḥamīdun majīd)", meaning: "你确是值得赞颂的、尊荣伟大的。" }
+    ],
+    selamSag: {
+      trans: "艾斯-赛俩穆·阿莱库姆·沃·赖哈麦图俩 (As-salāmu ʿalaykum wa raḥmatullāh)（向右）",
+      meaning: "头向右肩转动并道色兰：愿安拉的平安与慈悯降临于你们。"
+    },
+    selamSol: {
+      trans: "艾斯-赛俩穆·阿莱库姆·沃·赖哈麦图俩 (As-salāmu ʿalaykum wa raḥmatullāh)（向左）",
+      meaning: "头向左肩转动并道色兰：愿安拉的平安与慈悯降临于你们。"
+    }
+  },
+
+  vakitler: {
+    sabah: { name: "晨礼", sub: "晨礼", summary: "2拜主命礼拜。", rekatLabel: "2拜主命", niyet: "我举意为求安拉的喜悦，礼今日的晨礼主命拜。" },
+    ogle: { name: "晌礼", sub: "晌礼", summary: "4拜主命礼拜。", rekatLabel: "4拜主命", niyet: "我举意为求安拉的喜悦，礼今日的晌礼主命拜。" },
+    ikindi: { name: "晡礼", sub: "晡礼", summary: "4拜主命礼拜。", rekatLabel: "4拜主命", niyet: "我举意为求安拉的喜悦，礼今日的晡礼主命拜。" },
+    aksam: { name: "昏礼", sub: "昏礼", summary: "3拜主命礼拜。", rekatLabel: "3拜主命", niyet: "我举意为求安拉的喜悦，礼今日的昏礼主命拜。" },
+    yatsi: { name: "宵礼", sub: "宵礼", summary: "4拜主命礼拜。", rekatLabel: "4拜主命", niyet: "我举意为求安拉的喜悦，礼今日的宵礼主命拜。" }
+  },
+
+  abdestSteps: [
+    { title: "举意与诵念太斯米", farz: false, badge: "圣行", desc: "心中举意“我为求安拉的喜悦而做小净”，并诵念“比斯米俩希尔-赖哈马尼尔-赖希姆”（奉至仁至慈的安拉之名）。" },
+    { title: "洗手至腕部", farz: false, badge: "圣行", desc: "揉洗指缝，将双手洗至手腕处，共洗三遍。" },
+    { title: "漱口（迈兹迈宰）", farz: false, badge: "圣行", desc: "用右手掬水送入口中漱洗，共做三遍。" },
+    { title: "呛鼻（伊斯廷沙格）", farz: false, badge: "圣行", desc: "用右手掬水吸入鼻腔，再用左手清理，共做三遍。" },
+    { title: "洗脸", farz: true, badge: "主命", desc: "从额头上方至下巴底部，从一侧耳垂至另一侧耳垂，将整个脸部洗三遍。（根据沙斐仪学派，洗脸的同时也需心存小净之举意。）" },
+    { title: "洗双臂连同手肘", farz: true, badge: "主命", desc: "先洗右臂，后洗左臂，连同手肘一并彻底洗净，不留干处，各洗三遍。" },
+    { title: "抹头（麦斯哈）", farz: true, badge: "主命", desc: "用湿手轻抹头部，至少抹及头部的四分之一。" },
+    { title: "抹双耳与颈部", farz: false, badge: "圣行", desc: "用小指抹洗耳内，用拇指抹耳后，再以手背轻抹颈部。" },
+    { title: "洗双脚连同踝骨", farz: true, badge: "主命", desc: "先洗右脚，后洗左脚，从趾缝洗起，连同双脚踝骨一并洗净，各洗三遍。" }
+  ],
+
+  sartlar: {
+    disTitle: "拜外六条件（礼拜准备条件）",
+    icTitle: "拜内六条件（礼拜的要素）",
+    dis: [
+      { name: "洁净无大小垢（哈代斯洁净）", desc: "通过做小净（乌都）或大净（古斯勒），清除无小净或无大净的教法上的不洁状态。" },
+      { name: "清除有形污秽（奈扎赛特洁净）", desc: "礼拜地点、身体与衣着须洁净，无可见的污秽和不洁物。" },
+      { name: "遮盖羞体（赛特尔·奥莱特）", desc: "按照教法规定，礼拜时必须遮盖身体应当遮蔽的部位。" },
+      { name: "面向朝向（克尔白方向）", desc: "礼拜时面向麦加克尔白的方向（吉卜莱）。" },
+      { name: "守时（礼拜时间）", desc: "每一番礼拜必须在各自规定的时间进入后再履行。" },
+      { name: "举意（尼耶特）", desc: "心中明确所礼之拜，纯粹为求安拉的喜悦而面向安拉。" }
+    ],
+    ic: [
+      { name: "入拜大赞（伊夫提塔哈大赞）", desc: "诵念“安拉胡·艾克拜尔”（安拉至大）的开拜大赞进入礼拜。" },
+      { name: "站立（基亚姆）", desc: "有能力站立者在礼拜中保持端正站立。" },
+      { name: "诵读古兰经（基拉阿特）", desc: "站立期间诵读《古兰经》开端章及附加篇章。" },
+      { name: "鞠躬（鲁库尔）", desc: "弯腰鞠躬使双手置于膝盖上，并平稳停留片刻。" },
+      { name: "叩头（赛吉代）", desc: "额头、鼻尖、双手、双膝与双脚趾着地，怀着完全的顺服向主叩头。" },
+      { name: "末坐（卡阿代·阿希赖）", desc: "在礼拜结束前跪坐，时长足够诵读一遍泰沙胡德（塔希亚特）。" }
+    ]
+  },
+
+  poseMeta: {
+    niyet: { title: "举意", cue: "面向克尔白方向，在心中虔诚举意。" },
+    tekbir: { title: "入拜大赞", cue: "抬起双手，诵念入拜大赞。" },
+    kiyam: { title: "站立", cue: "端正站立，双手相握，诵读经文。" },
+    ruku: { title: "鞠躬", cue: "弯腰保持背部平直，双手置于双膝上。" },
+    kavme: { title: "鞠躬后起身", cue: "从鞠躬状态完全直起身来站定。" },
+    secde: { title: "叩头", cue: "额头、鼻尖、双手、双膝及双脚着地叩头。" },
+    celse: { title: "两次叩头间短坐", cue: "在两次叩头之间平稳跪坐片刻。" },
+    oturus: { title: "跪坐", cue: "双膝跪地而坐，双手平放于双膝上。" },
+    selam_sag: { title: "向右道安", cue: "头向右肩转动并道色兰。" },
+    selam_sol: { title: "向左道安", cue: "头向左肩转动并道色兰。" }
+  },
+
+  steps: {
+    prepLabel: "准备",
+    niyetBanner: "心中举意",
+    niyetMeaning: "面向克尔白方向，在心中为即将履行的礼拜举意。",
+    startLabel: "开始",
+    iftitahBanner: "入拜大赞",
+    rekatLabelTpl: "第 {r} 拜",
+    subhaneke: "苏布哈奈开赞颂词",
+    euzu: "求护词（艾欧祖）",
+    besmele: "太斯米（奉安拉之名）",
+    fatiha: "开端章（法提哈章）",
+    kevser: "多福章（考塞尔章）",
+    ihlas: "忠诚章（伊赫拉斯章）",
+    rukuTekbir: "鞠躬大赞",
+    rukuTekbirMeaning: "诵念“安拉胡·艾克拜尔”（安拉至大）并弯腰鞠躬。",
+    ruku: "鞠躬",
+    kavme: "鞠躬后起身站直",
+    secde1Tekbir: "第一次叩头大赞",
+    secde1TekbirMeaning: "诵念“安拉胡·艾克拜尔”（安拉至大）并俯身叩头。",
+    secde1: "第一次叩头",
+    celseTekbir: "两次叩头间起身短坐大赞",
+    celseTekbirMeaning: "诵念“安拉胡·艾克拜尔”（安拉至大），从叩头起身并在两次叩头间短坐片刻。",
+    secde2Tekbir: "第二次叩头大赞",
+    secde2TekbirMeaning: "诵念“安拉胡·艾克拜尔”（安拉至大）并进入第二次叩头。",
+    secde2: "第二次叩头",
+    rekat2End: "第 2 拜结束",
+    firstSitTekbir: "中坐大赞",
+    sitTekbirMeaning: "进入跪坐姿势时诵念“安拉胡·艾克拜尔”（安拉至大）。",
+    firstSitTahiyyat: "中坐 · 泰沙胡德（塔希亚特）",
+    lastSitLabel: "末坐",
+    lastSitTekbir: "末坐大赞",
+    lastSitTahiyyat: "末坐 · 泰沙胡德（塔希亚特）",
+    salli: "赞圣词（赛利）",
+    barik: "赞圣词（巴里克）",
+    finishLabel: "礼拜结束",
+    selamSag: "向右道安",
+    selamSol: "向左道安",
+    standNextLabelTpl: "起立进入第 {r} 拜",
+    standNextTekbirTpl: "起立进入第 {r} 拜大赞",
+    standNextMeaningTpl: "从叩头诵念“安拉胡·艾克拜尔”（安拉至大）起立，开始第 {r} 拜。",
+    stand3Label: "起立进入第 3 拜",
+    stand3Tekbir: "起立进入第 3 拜大赞",
+    stand3Meaning: "从中坐诵念“安拉胡·艾克拜尔”（安拉至大）起立，开始第 3 拜。"
+  },
+
+  methodShort: {
+    DIYANET: "土耳其宗教事务局",
+    MWL: "世界伊斯兰联盟 (MWL)",
+    ISNA: "北美伊斯兰协会 (ISNA)",
+    UMM_AL_QURA: "乌姆古拉",
+    EGYPTIAN: "埃及",
+    KARACHI: "卡拉奇",
+    SINGAPORE: "新加坡",
+    DUBAI: "迪拜",
+    KUWAIT: "科威特",
+    QATAR: "卡塔尔",
+    TEHRAN: "德黑兰"
+  },
+
+  methodFull: {
+    AUTO: "自动（按所在地区）",
+    DIYANET: "土耳其宗教事务局 (Diyanet)",
+    MWL: "世界伊斯兰联盟 (MWL)",
+    ISNA: "北美伊斯兰协会 (ISNA)",
+    UMM_AL_QURA: "乌姆古拉大学（麦加）",
+    EGYPTIAN: "埃及总测量局",
+    KARACHI: "卡拉奇伊斯兰科学大学",
+    SINGAPORE: "新加坡 / 马来西亚 (MUIS)",
+    DUBAI: "迪拜 / 阿联酋",
+    KUWAIT: "科威特",
+    QATAR: "卡塔尔",
+    TEHRAN: "德黑兰"
+  },
+
+  timeRows: {
+    imsak: "晨礼（拂晓）",
+    gunes: "日出",
+    ogle: "晌礼",
+    ikindi: "晡礼",
+    aksam: "昏礼",
+    yatsi: "宵礼",
+    nextBadge: "下一个"
+  },
+
+  vakitLabels: {
+    sabah: "晨礼",
+    ogle: "晌礼",
+    ikindi: "晡礼",
+    aksam: "昏礼",
+    yatsi: "宵礼"
+  },
+
+  statusLabels: {
+    on_time_30: "准时",
+    in_time: "30分钟+",
+    qada: "补拜"
+  },
+
+  ui: {
+    progressPillTpl: "{done} / {total} 项主命",
+    stepMetaTpl: "第 {idx} / {total} 步",
+    playAria: "播放",
+    pauseAria: "暂停",
+    audioVoice: "语音",
+    audioChime: "提示音",
+    audioSilent: "静音",
+    genderMalePill: "男性适用",
+    genderFemalePill: "女性适用",
+    copiedBtn: "已复制 ✓",
+    copyBtn: "复制编号",
+    resetConfirmBtn: "再次点击以确认",
+    resetBtn: "重置进度",
+    resetDone: "所有已保存的进度均已重置。",
+    offlineFoundTpl: "找到 {n} 个地点（离线目录）。如需查找较小城镇，请点击“全球搜索”。",
+    offlineNotFound: "离线目录中未找到匹配项。您可点击“全球搜索”进行在线查找。",
+    searchMinChars: "请至少输入 2 个字符进行搜索。",
+    searchingOnline: "正在全球范围内搜索...",
+    onlineFoundTpl: "全球范围内找到 {n} 条结果：",
+    onlineNotFound: "未能获取在线结果或未找到匹配项，请检查网络连接。",
+    searchError: "搜索时发生错误。",
+    selectedLocTpl: "已选位置：{prov} / {dist}",
+    selectedCustomLocTpl: "已从全球位置选择：{prov} / {dist}",
+    tzPillTpl: "时区：{tz} · 计算标准：{method}",
+    localTimeTpl: "当地时间：{hm}",
+    syncOfflineTpl: "离线模式：本地缓存中有 {n} 条记录待同步。恢复网络连接后将自动上传至云端。",
+    syncPendingTpl: "等待云端同步（{n} 条记录）。建立网络连接后将自动上传。",
+    syncSuccess: "所有待同步的本地记录已成功同步至云端 ✓",
+    optLoggedTpl: "{base}（今日已记录）",
+    optActiveTpl: "{base}（当前时段）",
+    optQadaTpl: "{base}（补拜 · 上一时段）",
+    optClosedTpl: "{base}（已关闭）",
+    eligBeforeFajr: "晨礼时间尚未到来，今日礼拜还未开始；无法记录过去日期或后续时段的礼拜。",
+    eligActivePartTpl: "当前时段：{vakit}",
+    eligQadaPartTpl: "补拜（仅限上一时段）：{vakit}",
+    eligRuleSuffixTpl: "{parts}。不接受过去/未来日期及更早/后续时段的记录；同一时段不可重复提交。",
+    eligLoggedTodayTpl: " 今日已记录：{list}。",
+    kayitLocBadgeTpl: "当前位置：{prov} / {dist}（{tz}）",
+    errInvalidName: "请输入有效的姓名。",
+    errBirthFormat: "请以日（2位）、月（2位）、年（4位）的数字格式输入出生日期。",
+    errBridgeUnavailable: "无法连接到应用数据桥接接口。",
+    errInvalidBirth: "请输入有效的出生日期。",
+    errProfileCreate: "无法创建个人档案，请检查输入信息。",
+    regOfflineHint: "已离线保存；恢复网络连接后将自动上传至云端。",
+    errRegisterGeneric: "注册过程中发生错误。",
+    errSelectCode: "请从下拉菜单中选择您的 10 位个人编号。",
+    errSelectCodeFirst: "请先从下拉菜单中选择您的 10 位个人编号。",
+    errCloudUnavailable: "无法连接到云端数据库，请检查您的网络连接。",
+    errCodeRecordsNotFound: "未找到该 10 位编号对应的记录。",
+    errDateTimeRequired: "请选择日期和时间信息。",
+    savingStatus: "正在保存...",
+    errCodeNotFound: "未找到该 10 位编号。您可以先在下方生成新的个人编号。",
+    errDuplicatePrayer: "今日已记录过该时段的礼拜，同一时段不可重复提交。",
+    errPastDate: "无法记录昨日及过去日期的礼拜。",
+    errFutureDate: "无法记录未来日期的礼拜。",
+    errFutureTime: "无法记录晚于当前时间的礼拜。",
+    errFuturePrayer: "无法记录尚未进入时间的后续礼拜。",
+    errOldQada: "补拜仅适用于紧邻当前时段的前一番礼拜，更早时段的礼拜不予受理。",
+    errBeforeStart: "所选时间不能早于该礼拜的开始时间。",
+    errInvalidDateTime: "请输入有效的日期和时间。",
+    errCloudConnect: "无法连接到云端数据库，请检查网络连接后重试。",
+    errSaveGeneric: "礼拜记录保存失败，请检查输入信息。",
+    savedCloudTpl: "{vakit}已保存并同步至云端（{status}：+{score} 分）。总分：{total}",
+    savedLocalTpl: "{vakit}已保存至本地缓存（{status}：+{score} 分）。总分：{total}。恢复网络连接后将自动上传至云端。",
+    errSaveException: "保存过程中发生错误。",
+    errPickUserToDelete: "请先从“请选择”列表中选择要删除的用户。",
+    errNoUsersToDelete: "系统中没有可删除的已注册用户。",
+    confirmDeleteUserTpl: "您即将仅从此设备的本地列表中移除用户 {label}（云端服务器记录将被保留）。确定要继续吗？",
+    deletingUserStatus: "正在从本地列表移除用户...",
+    errDeleteUserFailed: "删除用户失败。",
+    deletedUserDoneTpl: "用户 {label} 已从本地列表移除。服务器中的数据仍被保留；若您创建新用户，将获得一个新的 10 位个人编号。",
+    errDeleteUserException: "删除用户时发生错误。",
+    errPickRecordToDelete: "请先在下方点击选中要删除的礼拜记录。",
+    confirmDeleteRecordTpl: "确定要永久删除 {date} · {vakit} · {time}（{score} 分）这条记录吗？",
+    deletingRecordStatus: "正在删除记录...",
+    errCloudPermDenied: "云端删除权限被拒绝，请检查 Firestore 安全规则。",
+    errDeleteRecordFailed: "删除记录失败。",
+    deletedRecordCloudTpl: "{date} · {vakit} 的记录已从本地和云端删除。",
+    deletedRecordLocalTpl: "{date} · {vakit} 的记录已从本地删除。恢复网络连接后也将从云端删除。",
+    errDeleteRecordException: "删除记录时发生错误。",
+    profileMetaTpl: "出生日期：{birth} · 编号：{code}",
+    noRecordsYet: "暂无礼拜记录。",
+    localPendingBadge: "⏳ 本地",
+    ptsShortTpl: "{score} 分",
+    pageAriaTpl: "第 {n} 页",
+    totalScoreLeftTpl: "总分（共 {n} 次礼拜）",
+    totalScoreRightTpl: "{score} 分",
+    errEnterFullCode: "请完整输入 10 位个人编号。",
+    errUserNotFound: "未找到该 10 位编号对应的用户。",
+    errQueryException: "查询过程中发生错误。",
+    tabAllTpl: "全部（{n}）",
+    tabPageTpl: "分组 {n}",
+    noRecordsInTab: "此标签页中暂无礼拜记录。",
+    tabScoreLeftTpl: "本页：{tabScore} 分 · 总计",
+    pdfNotReady: "PDF 生成器尚未就绪。",
+    pdfPreparing: "正在生成 PDF...",
+    pdfCreated: "PDF 报告已生成。",
+    errCloudUserNotFound: "云端未找到该 10 位编号对应的用户。",
+    errPdfCreate: "无法生成 PDF。",
+    errPdfException: "生成 PDF 时发生错误。"
+  }
+};
+</script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore-compat.js"></script>
+<script src="../locations_data.js"></script>
+<script src="../namaz-web-bridge.js"></script>
+<script src="app-engine.js"></script>
+</body>
+</html>

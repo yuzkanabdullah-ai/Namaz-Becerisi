@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="pt" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Prática da Oração — Guia Passo a Passo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="app" id="appRoot">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="backBtn" class="icon-btn hidden" type="button" aria-label="Voltar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <span id="topbarEyebrow" class="topbar-eyebrow">Guia passo a passo</span>
+            <h1 id="topbarTitle" class="topbar-title">Prática da Oração</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="topVakitlerBtn" class="icon-btn" type="button" aria-label="Horários de Oração" title="Horários de Oração">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+          </button>
+          <button id="topEgitimciBtn" class="icon-btn" type="button" aria-label="Página do Educador" title="Página do Educador">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="12" rx="1.8" fill="#10b981" stroke="#065f46" stroke-width="1.6"/>
+              <path d="M7 10h6M7 13h4" stroke="#ecfdf5" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M8 16l-2 4M16 16l2 4M12 16v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button id="topSartlarBtn" class="icon-btn" type="button" aria-label="Ablução e Condições da Oração" title="Ablução e Condições da Oração">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7.5C4 6.7 4.7 6 5.5 6H12v9H5.5C4.7 15 4 14.3 4 13.5v-6z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M20 7.5C20 6.7 19.3 6 18.5 6H12v9h6.5c.8 0 1.5-.7 1.5-1.5v-6z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M7 19l5-4 5 4" stroke="#78350f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="Configurações" title="Configurações">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <section id="homeView" class="view" aria-label="Seleção de horário">
+          <div class="home-intro">
+            <div>
+              <h2 class="home-heading">Escolha a Oração</h2>
+              <p class="home-lede">Para que pessoas de todas as idades possam orar com facilidade...</p>
+            </div>
+            <span id="homeProgressPill" class="progress-pill">0 / 5 fard</span>
+          </div>
+
+          <button id="resumeBanner" class="resume-banner hidden" type="button">
+            <div>
+              <span class="resume-label">De onde você parou</span>
+              <span id="resumeTitle" class="resume-title"></span>
+            </div>
+            <span class="resume-cta">Continuar ›</span>
+          </button>
+
+          <div class="vakit-grid">
+            <button class="vakit-card" type="button" data-vakit="sabah">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gSabah" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3b537d"/>
+                      <stop offset="50%" stop-color="#a291a8"/>
+                      <stop offset="82%" stop-color="#f2cba8"/>
+                      <stop offset="100%" stop-color="#fae4c4"/>
+                    </linearGradient>
+                    <radialGradient id="sSabah" cx="50%" cy="82%" r="36%">
+                      <stop offset="0%" stop-color="#fffef5"/>
+                      <stop offset="45%" stop-color="#fde39b" stop-opacity="0.85"/>
+                      <stop offset="100%" stop-color="#f5ba88" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gSabah)"/>
+                  <circle cx="60" cy="94" r="38" fill="url(#sSabah)"/>
+                  <circle cx="60" cy="96" r="14" fill="#fffdf0"/>
+                  <path d="M0 98 Q30 88 60 96 T120 94 L120 120 L0 120 Z" fill="#c7b8a8" opacity="0.55"/>
+                  <path d="M0 106 Q38 98 74 106 T120 104 L120 120 L0 120 Z" fill="#9d9087" opacity="0.65"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Alvorada (Fajr)</div>
+                <div class="vakit-sub">2 Rakaat Fard</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ogle">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gOgle" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#b8d9eb"/>
+                      <stop offset="60%" stop-color="#e5f0ea"/>
+                      <stop offset="100%" stop-color="#f9edd2"/>
+                    </linearGradient>
+                    <radialGradient id="sOgle" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#fff6b8"/>
+                      <stop offset="55%" stop-color="#f6cc52"/>
+                      <stop offset="100%" stop-color="#f6cc52" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gOgle)"/>
+                  <circle cx="74" cy="36" r="24" fill="url(#sOgle)"/>
+                  <circle cx="74" cy="36" r="10.5" fill="#ffd95a"/>
+                  <path d="M12 48 Q26 40 42 46 Q52 42 60 48 L12 48 Z" fill="#ffffff" opacity="0.72"/>
+                  <path d="M72 68 Q86 60 100 66 Q110 62 118 68 L72 68 Z" fill="#ffffff" opacity="0.65"/>
+                  <path d="M0 90 Q28 70 58 88 T120 82 L120 120 L0 120 Z" fill="#e6cf9f"/>
+                  <path d="M0 102 Q44 86 82 104 T120 98 L120 120 L0 120 Z" fill="#d3b479"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Meio-dia (Dhuhr)</div>
+                <div class="vakit-sub">4 Rakaat Fard</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ikindi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gIkindi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#879da8"/>
+                      <stop offset="45%" stop-color="#e9b26a"/>
+                      <stop offset="100%" stop-color="#f7c873"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gIkindi)"/>
+                  <polygon points="78,34 14,92 38,98" fill="#ffe6a3" opacity="0.28"/>
+                  <polygon points="78,34 46,98 72,102" fill="#ffe6a3" opacity="0.22"/>
+                  <circle cx="78" cy="34" r="11" fill="#fff1b0"/>
+                  <path d="M8 52 Q24 42 42 50 Q56 44 68 54 L8 54 Z" fill="#f9d89c" opacity="0.6"/>
+                  <path d="M0 88 Q32 72 62 88 T120 82 L120 120 L0 120 Z" fill="#d48446"/>
+                  <path d="M0 100 Q40 84 78 100 T120 96 L120 120 L0 120 Z" fill="#9c4e2b"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Tarde (Asr)</div>
+                <div class="vakit-sub">4 Rakaat Fard</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="aksam">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gAksam" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6b5c82"/>
+                      <stop offset="45%" stop-color="#d26c68"/>
+                      <stop offset="85%" stop-color="#f59e56"/>
+                      <stop offset="100%" stop-color="#f7b963"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gAksam)"/>
+                  <circle cx="60" cy="72" r="18" fill="#ffd27d" opacity="0.45"/>
+                  <circle cx="60" cy="72" r="11.5" fill="#ffb84d"/>
+                  <path d="M0 80 Q28 68 58 80 T120 76 L120 120 L0 120 Z" fill="#a85354" opacity="0.72"/>
+                  <path d="M0 94 Q38 82 74 96 T120 92 L120 120 L0 120 Z" fill="#63324b" opacity="0.88"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Pôr do Sol (Maghrib)</div>
+                <div class="vakit-sub">3 Rakaat Fard</div>
+              </div>
+            </button>
+
+            <button class="vakit-card yatsi" type="button" data-vakit="yatsi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gYatsi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#111830"/>
+                      <stop offset="60%" stop-color="#1e294b"/>
+                      <stop offset="100%" stop-color="#2c3a63"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gYatsi)"/>
+                  <path d="M40 24 A13 13 0 1 0 54 44 A10.5 10.5 0 1 1 40 24 Z" fill="#fcd34d"/>
+                  <circle cx="76" cy="28" r="1.4" fill="#fde68a"/>
+                  <circle cx="90" cy="44" r="1.2" fill="#e2e8f0"/>
+                  <circle cx="66" cy="50" r="1.1" fill="#fde68a"/>
+                  <circle cx="28" cy="56" r="1.2" fill="#cbd5e1"/>
+                  <circle cx="96" cy="64" r="1.3" fill="#fde68a"/>
+                  <path d="M0 90 Q34 74 68 88 T120 84 L120 120 L0 120 Z" fill="#17223e"/>
+                  <path d="M0 102 Q42 88 82 102 T120 98 L120 120 L0 120 Z" fill="#0d1326"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Noite (Isha)</div>
+                <div class="vakit-sub">4 Rakaat Fard</div>
+              </div>
+            </button>
+          </div>
+
+
+        </section>
+
+        <section id="rekatView" class="view hidden" aria-label="Seleção de rakaat">
+          <div class="rekat-panel">
+            <div id="rekatIcon" class="rekat-icon-circle" aria-hidden="true"></div>
+            <h2 id="rekatHeading" class="rekat-heading">Alvorada (Fajr)</h2>
+            <p id="rekatSubheading" class="rekat-summary">Composta por 2 rakaat sunnah e 2 rakaat fard.</p>
+            <div id="rekatList" class="rekat-list"></div>
+          </div>
+        </section>
+
+        <section id="prayerView" class="view hidden" aria-label="Prática da oração">
+          <div class="prayer-top-strip">
+            <span id="prayerContextChip" class="prayer-context-chip">Alvorada (Fajr) · 2 Rakaat Sunnah</span>
+            <div class="prayer-quick-actions">
+              <button id="stepListToggleBtn" class="chip-action-btn" type="button" aria-expanded="false">Passos</button>
+              <span id="stepMeta" class="chip-action-btn" style="cursor:default;pointer-events:none;">Passo 1 / 1</span>
+            </div>
+          </div>
+
+          <div class="progress-strip" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <div id="stepDrawer" class="step-drawer hidden" aria-label="Lista de passos">
+            <div class="step-drawer-header">
+              <span class="step-drawer-title">Passos da Oração</span>
+              <button id="closeDrawerBtn" class="chip-action-btn" type="button">Fechar</button>
+            </div>
+            <div id="stepDrawerList" style="display:flex;flex-direction:column;gap:var(--space-xs);"></div>
+          </div>
+
+          <div id="poseStage" class="pose-stage">
+            <div id="poseSvgWrap" class="pose-svg-wrap" aria-hidden="true"></div>
+            <div class="pose-info-col">
+              <span id="poseRekatTag" class="pose-rekat-tag">Início</span>
+              <div id="poseTitle" class="pose-title">Intenção (Niyyah)</div>
+              <div id="poseCue" class="pose-cue">Volta-se para a Qibla e faz-se a intenção no coração.</div>
+            </div>
+            <div class="step-timer-track">
+              <div id="stepTimerFill" class="step-timer-fill"></div>
+            </div>
+          </div>
+
+          <div id="stepBanner" class="step-banner">Faz-se a Intenção</div>
+
+          <div class="reading-stage">
+            <div id="arabicLine" class="arabic-text"></div>
+            <div id="transLine" class="trans-text"></div>
+            <div id="meaningLine" class="meaning-text"></div>
+          </div>
+
+          <div id="completeCard" class="complete-card hidden">
+            <div class="complete-title">Esta seção foi concluída</div>
+            <p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">
+              Você pode registrar a oração realizada no aplicativo usando seu código pessoal de 10 dígitos, repetir desde o início ou voltar à tela de horários.
+            </p>
+            <div style="display:flex;flex-direction:column;gap:var(--space-sm);align-items:center;width:100%;">
+              <button id="openNamazKayitBtn" class="btn-primary" type="button" style="width:100%;">
+                Registrar Minha Oração
+              </button>
+              <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;justify-content:center;width:100%;">
+                <button id="restartPrayerBtn" class="btn-secondary" type="button" style="flex:1;">Repetir do Início</button>
+                <button id="backToRekatBtn" class="btn-primary" type="button" style="flex:1;">Voltar aos Horários</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sartlarView" class="view hidden" aria-label="Ablução e Condições da Oração">
+          <div class="sartlar-tab-container">
+            <div class="sartlar-sub-tab-bar">
+              <button id="sartlarMainTabBilgiler" class="sartlar-main-tab-btn" type="button">
+                <span>Informações Importantes</span>
+              </button>
+            </div>
+            <div class="sartlar-main-tab-bar">
+              <button id="sartlarMainTabAbdest" class="sartlar-main-tab-btn active" type="button">
+                <span>Condições da Ablução</span>
+              </button>
+              <button id="sartlarMainTabSartlar" class="sartlar-main-tab-btn" type="button">
+                <span>Condições da Oração</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="sartlarAbdestContent">
+            <div id="abdestHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">PREPARAÇÃO ANTES DA ORAÇÃO</div>
+                <h2 class="abdest-header-title">Como Fazer a Ablução (Wudu)?</h2>
+                <p class="abdest-header-desc">Antes de iniciar a ablução, faz-se a intenção e diz-se “Bismillahir-Rahmanir-Rahim”. Os membros são lavados em ordem, começando pelo lado direito, tomando cuidado para não desperdiçar água.</p>
+              </div>
+            </div>
+            <div id="abdestStepsList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarNamazContent" class="hidden">
+            <div id="sartlarHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">12 PILARES E CONDIÇÕES ESSENCIAIS</div>
+                <h2 class="abdest-header-title">Condições da Oração</h2>
+                <p class="abdest-header-desc">Para que a oração seja válida, existem seis condições preparatórias (externas) que devem ser cumpridas antes de iniciá-la e seis pilares práticos (internos) que devem ser observados durante a oração.</p>
+              </div>
+            </div>
+            <div id="sartlarList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarBilgilerContent" class="hidden">
+            <div id="bilgilerHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">GUIA E ORIENTAÇÕES</div>
+                <h2 class="abdest-header-title">Informações Importantes</h2>
+                <p class="abdest-header-desc">Nesta página encontram-se informações importantes e alguns pontos de atenção sobre a ablução e a oração. Entre eles estão:</p>
+              </div>
+            </div>
+
+            <div class="abdest-steps-list">
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">1</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Durante a prostração (Sujud), a parte inferior dos dedos dos pés deve tocar o chão e permanecer ereta.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">2</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Durante a prostração (Sujud), a testa deve estar descoberta e tocar diretamente o local da prostração.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">3</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Ao contrário dos homens, as mulheres não devem abrir os cotovelos para os lados durante a inclinação (Ruku) e a prostração (Sujud), mas sim mantê-los próximos ao corpo.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-warning-box">
+              <div class="warning-title-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <span>Nota Importante</span>
+              </div>
+              <p>Este aplicativo de oração pode ser utilizado para fins educacionais e de aprendizagem. Quando você já tiver aprendido a orar sozinho(a), não deve usar o aplicativo como guia durante a oração.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="egitimciView" class="view hidden" aria-label="Guia do Educador e dos Pais">
+          <div class="abdest-header-card">
+            <div>
+              <div class="abdest-header-kicker">SISTEMA DE ACOMPANHAMENTO PARA EDUCADORES E PAIS</div>
+              <h2 class="abdest-header-title">Página do Educador e dos Pais</h2>
+              <p class="abdest-header-desc">Este sistema não possui uma senha separada para a página. O número pessoal de 10 dígitos fornecido ao usuário pertence somente ao próprio usuário e ao professor ou responsável com quem ele o compartilhar. Inserindo o número de 10 dígitos abaixo, você pode visualizar as orações realizadas pelo seu aluno/filho, os horários, as pontuações e a pontuação total, além de gerar um relatório em PDF.</p>
+            </div>
+            <div class="egitimci-avatar-badge" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="info-box attention-box" style="border-left:4px solid var(--primary);">
+            <span class="setting-label" style="color:var(--primary);">Atenção</span>
+            <p style="margin:0;">Quem realiza a oração sem usar o aplicativo também pode acumular pontos acessando diretamente o último passo pela aba <strong>Passos</strong> em qualquer página de oração e preenchendo o formulário de registro. Portanto, o preenchimento do formulário não significa necessariamente que a oração foi realizada passo a passo com o aplicativo.</p>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Consulta por Número de 10 Dígitos</span>
+            <p>Insira o número pessoal de 10 dígitos da pessoa que deseja acompanhar.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="eduCodeInput">Número Pessoal de 10 Dígitos</label>
+                <div class="code-input-row">
+                  <input id="eduCodeInput" class="form-input" type="text" inputmode="numeric" maxlength="10" placeholder="Ex.: 4829103756">
+                  <button id="eduSearchBtn" class="btn-primary" type="button" style="flex-shrink:0;padding:0 18px;">Consultar</button>
+                </div>
+              </div>
+            </div>
+            <div id="eduError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div id="eduReportCard" class="info-box hidden">
+            <div class="edu-report-header">
+              <div id="eduProfileSummary" style="min-width:0;display:flex;flex-direction:column;gap:2px;"></div>
+              <button id="eduPdfBtn" class="pdf-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>Exportar para PDF</span>
+              </button>
+            </div>
+            <div id="eduPdfStatus" class="status-toast" aria-live="polite"></div>
+            <div id="eduFilterTabs" class="edu-tabs-row" role="tablist" aria-label="Abas de oração"></div>
+            <div id="eduPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="Abas de páginas"></div>
+            <div id="eduRecordsList" class="record-list"></div>
+            <div id="eduTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="vakitlerView" class="view hidden" aria-label="Horários de Oração">
+          <div class="info-box">
+            <span class="setting-label">Seleção de Localização (País / Estado / Cidade / Mundial)</span>
+            <p>Você pode escolher entre todos os 81 estados e 973 distritos da Turquia, bem como todos os países e cidades do mundo, ou encontrar instantaneamente qualquer localidade usando a caixa de busca.</p>
+            <div class="vakit-search-wrap">
+              <label class="form-label" for="vakitSearchInput">Busca Rápida Mundial de Localização (Estado / Distrito / Cidade)</label>
+              <div class="vakit-search-row">
+                <input id="vakitSearchInput" class="form-input" type="search" placeholder="Ex.: São Paulo, Lisboa, Meca, Istambul...">
+                <button id="vakitSearchOnlineBtn" class="btn-secondary" type="button" style="flex-shrink:0;padding:0 12px;">Buscar no Mundo</button>
+              </div>
+              <div id="vakitSearchStatus" class="vakit-search-status"></div>
+              <div id="vakitSearchResults" class="vakit-search-results hidden"></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="vakitCountrySelect">País</label>
+                <select id="vakitCountrySelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitProvinceSelect">Estado / Região</label>
+                <select id="vakitProvinceSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitDistrictSelect">Distrito / Cidade</label>
+                <select id="vakitDistrictSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitMethodSelect">Método de Cálculo dos Horários</label>
+                <select id="vakitMethodSelect" class="form-select"></select>
+              </div>
+            </div>
+            <div id="vakitTzPill" class="tz-meta-pill">Fuso Horário: Europe/Istanbul</div>
+          </div>
+
+          <div class="info-box">
+            <div class="vakit-times-header">
+              <div>
+                <span class="setting-label" style="margin-bottom:2px;" id="vakitLocationHeading">Horários Diários de Oração</span>
+                <p id="vakitDateSub" style="margin:0;font-size:var(--label-size);"></p>
+              </div>
+            </div>
+            <div id="vakitTimesList" class="vakit-times-list"></div>
+          </div>
+        </section>
+
+        <section id="namazKayitView" class="view hidden" aria-label="Registro ao Final da Oração">
+          <div class="info-box">
+            <span class="setting-label">Tela de Registro de Oração (com Código de 10 Dígitos)</span>
+            <p>Selecione seu número pessoal de 10 dígitos no menu suspenso para registrar a oração realizada. A pontuação é calculada conforme os horários de oração da sua localização selecionada.</p>
+            <div id="kayitLocationBadge" class="tz-meta-pill">Localização Selecionada: -</div>
+            <div id="kayitRuleHint" class="tz-meta-pill" style="margin-top:6px;display:block;line-height:1.45;">Carregando regras de registro...</div>
+            <div id="kayitSyncBadge" class="tz-meta-pill hidden" style="margin-top:6px;display:block;line-height:1.4;"></div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="kayitCodeSelect">Número Pessoal de 10 Dígitos (Menu Suspenso)</label>
+                <div class="code-input-row">
+                  <select id="kayitCodeSelect" class="form-select" aria-label="Número Pessoal de 10 Dígitos" style="flex:1;min-width:0;">
+                    <option value="">Selecione</option>
+                  </select>
+                  <button id="kayitUserDeleteBtn" class="btn-danger-outline" type="button" disabled aria-label="Excluir usuário selecionado">Excluir Usuário</button>
+                </div>
+                <div id="kayitUserDeleteConfirmBox" class="delete-confirm-box hidden" role="alert">
+                  <div id="kayitUserDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+                  <div class="delete-confirm-actions">
+                    <button id="kayitUserDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">Cancelar</button>
+                    <button id="kayitUserDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">Sim, Excluir</button>
+                  </div>
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="kayitVakitSelect">Oração Realizada</label>
+                <select id="kayitVakitSelect" class="form-select">
+                  <option value="sabah">Alvorada (Fajr)</option>
+                  <option value="ogle">Meio-dia (Dhuhr)</option>
+                  <option value="ikindi">Tarde (Asr)</option>
+                  <option value="aksam">Pôr do Sol (Maghrib)</option>
+                  <option value="yatsi">Noite (Isha)</option>
+                </select>
+              </div>
+              <div class="two-col-row">
+                <div class="form-field">
+                  <label class="form-label" for="kayitDateInput">Data (Hoje)</label>
+                  <input id="kayitDateInput" class="form-input" type="date" disabled aria-readonly="true" style="opacity:0.85;cursor:not-allowed;">
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="kayitTimeInput">Hora</label>
+                  <input id="kayitTimeInput" class="form-input" type="time">
+                </div>
+              </div>
+              <button id="kayitSaveBtn" class="btn-primary" type="button" style="width:100%;">Registrar Oração e Pontuar</button>
+            </div>
+            <div id="kayitSaveStatus" class="status-toast" aria-live="polite"></div>
+            <div id="kayitSaveError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Não tem um Número de 10 Dígitos? (Novo Perfil)</span>
+            <p>Informe seu Nome Completo e Data de Nascimento para receber um número pessoal exclusivo de 10 dígitos para registro e consulta.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="regFullNameInput">Nome Completo</label>
+                <input id="regFullNameInput" class="form-input" type="text" placeholder="Ex.: João Silva">
+              </div>
+              <div class="form-field">
+                <label class="form-label">Data de Nascimento (Dia - Mês - Ano)</label>
+                <div class="birth-row">
+                  <input id="regBirthDay" class="form-input" type="text" inputmode="numeric" maxlength="2" placeholder="Dia" aria-label="Dia de nascimento">
+                  <select id="regBirthMonth" class="form-select" aria-label="Mês de nascimento">
+                    <option value="">Mês</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                  </select>
+                  <input id="regBirthYear" class="form-input" type="text" inputmode="numeric" maxlength="4" placeholder="Ano" aria-label="Ano de nascimento">
+                </div>
+              </div>
+              <button id="regCreateBtn" class="btn-secondary" type="button" style="width:100%;">Gerar Número Pessoal de 10 Dígitos</button>
+            </div>
+            <div id="regError" class="error-toast" aria-live="polite"></div>
+            <div id="regResultBox" class="generated-code-box hidden">
+              <div style="font-size:var(--label-size);font-weight:600;color:var(--positive);">Seu Número Pessoal de 10 Dígitos foi Gerado</div>
+              <div id="regGeneratedCode" class="generated-code-value"></div>
+              <div style="font-size:var(--label-size);color:var(--on-surface-variant);">Este número é a sua senha de registro e consulta de dados; compartilhe-o apenas com seu professor ou responsável.</div>
+              <div id="regSyncHint" class="hidden" style="font-size:var(--label-size);color:#b45309;margin-top:4px;"></div>
+              <button id="regCopyCodeBtn" class="btn-secondary" type="button" style="margin-top:8px;min-height:36px;padding:4px 14px;font-size:var(--label-size);">Copiar Código</button>
+            </div>
+          </div>
+
+          <div id="kayitReportCard" class="info-box hidden">
+            <span class="setting-label">Registros Pessoais de Oração</span>
+            <div id="kayitProfileSummary" class="profile-summary-bar"></div>
+            <div id="kayitRecordsActionBar" class="records-action-bar">
+              <div id="kayitSelectHint" style="font-size:0.74rem;color:var(--on-surface-variant);flex:1;">Toque no registro que deseja excluir e depois pressione o botão "Excluir".</div>
+              <button id="kayitDeleteBtn" class="btn-danger-outline" type="button" style="min-height:36px;padding:0 14px;">Excluir</button>
+            </div>
+            <div id="kayitDeleteConfirmBox" class="delete-confirm-box hidden" role="alert" style="margin-top:0;margin-bottom:8px;">
+              <div id="kayitDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+              <div class="delete-confirm-actions">
+                <button id="kayitDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">Cancelar</button>
+                <button id="kayitDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">Sim, Excluir</button>
+              </div>
+            </div>
+            <div id="kayitRecordStatus" class="status-toast" style="margin-top:0;margin-bottom:4px;" aria-live="polite"></div>
+            <div id="kayitRecordError" class="error-toast" style="margin-top:0;margin-bottom:4px;min-height:0;" aria-live="polite"></div>
+            <div id="kayitRecordsList" class="record-list"></div>
+            <div id="kayitPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="Páginas de registros pessoais" style="margin-top:8px;margin-bottom:4px;flex-wrap:wrap;"></div>
+            <div id="kayitTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="settingsView" class="view hidden" aria-label="Configurações">
+          <div class="info-box">
+            <span class="setting-label">Idioma do Aplicativo / Language</span>
+            <p>Escolha o idioma do aplicativo. Ao mudar o idioma, você continuará na página em que está.</p>
+            <div class="pill-row" id="langRow"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">TEMA (APARÊNCIA)</span>
+            <p>Escolha entre o tema claro ou o modo escuro (noturno).</p>
+            <div class="pill-row" id="themeRow">
+              <button class="pill-btn active" type="button" data-theme="light">Modo Claro</button>
+              <button class="pill-btn" type="button" data-theme="dark">Modo Noturno</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">SELECIONAR GÊNERO</span>
+            <p>As ilustrações das posturas de oração são exibidas de acordo com o gênero escolhido.</p>
+            <div class="pill-row" id="genderRow">
+              <button class="pill-btn active" type="button" data-gender="e">Masculino</button>
+              <button class="pill-btn" type="button" data-gender="k">Feminino</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Tamanho da Fonte</span>
+            <p>Ajuste o tamanho das linhas de pronúncia e tradução.</p>
+            <div class="pill-row" id="fontScaleRow">
+              <button class="pill-btn" type="button" data-scale="0.9">Pequeno</button>
+              <button class="pill-btn active" type="button" data-scale="1">Normal</button>
+              <button class="pill-btn" type="button" data-scale="1.2">Grande</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Guia de Áudio</span>
+            <p>Escolha entre leitura em áudio ou som suave de aviso nas transições de passos.</p>
+            <div class="pill-row" id="audioModeRow">
+              <button class="pill-btn active" type="button" data-audio="voice">Leitura em Áudio</button>
+              <button class="pill-btn" type="button" data-audio="chime">Som de Transição</button>
+              <button class="pill-btn" type="button" data-audio="silent">Silencioso</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Velocidade do Fluxo Automático</span>
+            <p>Defina a velocidade de passagem para o próximo passo quando o botão Reproduzir (▶) estiver ativo.</p>
+            <div class="pill-row" id="speedSettingRow">
+              <button class="pill-btn" type="button" data-speed="0.75">0.75x</button>
+              <button class="pill-btn active" type="button" data-speed="1">1.0x</button>
+              <button class="pill-btn" type="button" data-speed="1.25">1.25x</button>
+              <button class="pill-btn" type="button" data-speed="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Camadas de Exibição</span>
+            <p>Escolha quais textos serão exibidos na tela de passos da oração.</p>
+            <div class="toggle-list">
+              <div class="toggle-row">
+                <span class="toggle-text">Texto em Árabe</span>
+                <button id="toggleArabicBtn" class="switch-btn" type="button" role="switch" aria-checked="false" aria-label="Mostrar texto em árabe"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">Pronúncia (Transliteração)</span>
+                <button id="toggleTransBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="Mostrar pronúncia"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">Tradução (Significado)</span>
+                <button id="toggleMeaningBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="Mostrar tradução"><span class="switch-thumb"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Progresso Salvo</span>
+            <p>Para cada oração diária realizada, uma borda verde aparece ao redor da imagem na tela inicial. Essas bordas verdes mostram o número de orações realizadas naquele dia. Aqui você pode redefinir seus registros de orações concluídas e seu progresso.</p>
+            <button id="resetProgressBtn" class="danger-btn" type="button">Redefinir Progresso</button>
+            <div id="resetStatus" class="status-toast" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="playerBar" class="player-bar hidden">
+        <button id="speedBtn" class="player-mini-btn" type="button" aria-label="Velocidade de reprodução">1.0x</button>
+        <button id="prevStepBtn" class="player-mini-btn" type="button" aria-label="Passo anterior">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+        </button>
+        <button id="playToggleBtn" class="play-circle" type="button" aria-label="Reproduzir ou Pausar">
+          <svg id="playIconSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <button id="nextStepBtn" class="player-mini-btn" type="button" aria-label="Próximo passo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        </button>
+        <button id="fontCycleBtn" class="player-mini-btn" type="button" aria-label="Alterar tamanho da fonte">Aa</button>
+      </footer>
+    </div>
+  </div>
+  <script>
+window.NAMAZ_I18N = {
+  lang: "pt",
+  locale: "pt-BR",
+  speechLang: "pt-BR",
+  langSelectAria: "Idioma do Aplicativo / Language",
+  choosePlaceholder: "Selecione",
+
+  topbar: {
+    homeEyebrow: "Guia passo a passo",
+    homeTitle: "Prática da Oração",
+    rekatEyebrowTpl: "Horário · {sub}",
+    rekatTitleTpl: "Oração · {name}",
+    prayerEyebrowTpl: "Oração · {name}",
+    sartlarEyebrow: "Condições Essenciais e Ablução",
+    sartlarTitle: "Ablução e Condições da Oração",
+    egitimciEyebrow: "Orientação e Acompanhamento",
+    egitimciTitle: "Página do Educador",
+    vakitlerEyebrow: "Localização e Fuso Horário",
+    vakitlerTitle: "Horários de Oração",
+    kayitEyebrow: "Acompanhamento por Pontos",
+    kayitTitle: "Tela de Registro de Oração",
+    settingsEyebrow: "Preferências",
+    settingsTitle: "Configurações de Exibição e Áudio"
+  },
+
+  texts: {
+    tekbir: {
+      trans: "Allahu Akbar",
+      meaning: "Allah é o Maior."
+    },
+    subhanekeParts: [
+      { trans: "Subhanakallahumma wa bi-hamdika", meaning: "Ó Allah! Tu és isento de toda imperfeição; eu Te glorifico com o Teu louvor." },
+      { trans: "Wa tabarakasmuka", meaning: "Bendito é o Teu nome." },
+      { trans: "Wa ta'ala jadduka", meaning: "Exaltada é a Tua majestade." },
+      { trans: "Wa la ilaha ghayruka", meaning: "E não há divindade digna de adoração além de Ti." }
+    ],
+    euzu: {
+      trans: "A'udhu billahi minash-shaytanir-rajim",
+      meaning: "Busco refúgio em Allah contra Satanás, o maldito."
+    },
+    besmele: {
+      trans: "Bismillahir-Rahmanir-Rahim",
+      meaning: "Em nome de Allah, o Clemente, o Misericordioso."
+    },
+    fatihaParts: [
+      { trans: "Al-hamdu lillahi Rabbil-'alamin", meaning: "Todos os louvores pertencem a Allah, Senhor dos mundos." },
+      { trans: "Ar-Rahmanir-Rahim", meaning: "Ele é o Clemente, o Misericordioso." },
+      { trans: "Maliki yawmid-din", meaning: "Soberano do Dia do Juízo e da Recompensa." },
+      { trans: "Iyyaka na'budu wa iyyaka nasta'in", meaning: "Somente a Ti adoramos e somente de Ti imploramos ajuda." },
+      { trans: "Ihdinas-siratal-mustaqim", meaning: "Guia-nos pela senda reta;" },
+      { trans: "Siratal-ladhina an'amta 'alayhim", meaning: "A senda daqueles a quem agraciaste;" },
+      { trans: "Ghayril-maghdubi 'alayhim wa lad-dallin", meaning: "Não a dos que incorreram na Tua ira nem a dos que se extraviaram." },
+      { trans: "Amin", meaning: "Ó nosso Senhor, aceita a nossa súplica." }
+    ],
+    kevserParts: [
+      { trans: "Inna a'taynakal-kawthar", meaning: "Em verdade, Nós te concedemos a abundância (Al-Kawthar)." },
+      { trans: "Fassalli li-Rabbika wanhar", meaning: "Portanto, reza para o teu Senhor e oferece o sacrifício." },
+      { trans: "Inna shani'aka huwal-abtar", meaning: "Em verdade, aquele que nutre ódio por ti é que terá a posteridade cortada." }
+    ],
+    ihlasParts: [
+      { trans: "Qul Huwallahu Ahad", meaning: "Dize: Ele é Allah, o Único." },
+      { trans: "Allahus-Samad", meaning: "Allah é o Absoluto (de Quem tudo depende)." },
+      { trans: "Lam yalid wa lam yulad", meaning: "Não gerou e não foi gerado." },
+      { trans: "Wa lam yakun lahu kufuwan ahad", meaning: "E não há nada nem ninguém comparável a Ele." }
+    ],
+    ruku: {
+      trans: "Subhana Rabbiyal-'Azim (3 vezes)",
+      meaning: "Glorificado seja meu Senhor, o Grandioso, livre de toda imperfeição."
+    },
+    kavme: {
+      trans: "Sami'allahu liman hamidah. Rabbana lakal-hamd.",
+      meaning: "Allah ouve quem O louva. Ó nosso Senhor, a Ti pertence todo o louvor."
+    },
+    secde: {
+      trans: "Subhana Rabbiyal-A'la (3 vezes)",
+      meaning: "Glorificado seja meu Senhor, o Altíssimo, livre de toda imperfeição."
+    },
+    celse: {
+      trans: "Allahu Akbar (Breve pausa sentado entre as duas prostrações)",
+      meaning: "Ergue-se da prostração, senta-se brevemente pelo tempo de uma glorificação e depois realiza-se a segunda prostração."
+    },
+    tahiyyatParts: [
+      { trans: "At-tahiyyatu lillahi was-salawatu wat-tayyibat", meaning: "Todas as saudações, orações e boas ações verbais, físicas e materiais pertencem a Allah." },
+      { trans: "As-salamu 'alayka ayyuhan-Nabiyyu wa rahmatullahi wa barakatuh", meaning: "Que a paz, a misericórdia e as bênçãos de Allah estejam sobre ti, ó Profeta." },
+      { trans: "As-salamu 'alayna wa 'ala 'ibadillahis-salihin", meaning: "Que a paz esteja sobre nós e sobre os servos virtuosos de Allah." },
+      { trans: "Ash-hadu an la ilaha illallah", meaning: "Testemunho que não há divindade digna de adoração além de Allah." },
+      { trans: "Wa ash-hadu anna Muhammadan 'abduhu wa rasuluh", meaning: "E testemunho ainda que Muhammad é Seu servo e Mensageiro." }
+    ],
+    salliParts: [
+      { trans: "Allahumma salli 'ala Muhammadin wa 'ala ali Muhammad", meaning: "Ó Allah! Concede Tua misericórdia e bênçãos a Muhammad e à comunidade de Muhammad." },
+      { trans: "Kama sallayta 'ala Ibrahima wa 'ala ali Ibrahim", meaning: "Assim como concedeste Tua misericórdia a Abraão (Ibrahim) e à comunidade de Abraão." },
+      { trans: "Innaka Hamidun Majid", meaning: "Em verdade, Tu és digno de todo louvor e pleno de glória." }
+    ],
+    barikParts: [
+      { trans: "Allahumma barik 'ala Muhammadin wa 'ala ali Muhammad", meaning: "Ó Allah! Abençoa Muhammad e a comunidade de Muhammad." },
+      { trans: "Kama barakta 'ala Ibrahima wa 'ala ali Ibrahim", meaning: "Assim como abençoaste Abraão (Ibrahim) e a comunidade de Abraão." },
+      { trans: "Innaka Hamidun Majid", meaning: "Em verdade, Tu és digno de todo louvor e pleno de glória." }
+    ],
+    selamSag: {
+      trans: "As-salamu 'alaykum wa rahmatullah (À direita)",
+      meaning: "Vira-se a cabeça para o ombro direito e dá-se o Salam: Que a paz e a misericórdia de Allah estejam convosco."
+    },
+    selamSol: {
+      trans: "As-salamu 'alaykum wa rahmatullah (À esquerda)",
+      meaning: "Vira-se a cabeça para o ombro esquerdo e dá-se o Salam: Que a paz e a misericórdia de Allah estejam convosco."
+    }
+  },
+
+  vakitler: {
+    sabah: { name: "Alvorada (Fajr)", sub: "Alvorada (Fajr)", summary: "Oração obrigatória (fard) de 2 rakaat.", rekatLabel: "2 Rakaat Fard", niyet: "Faço a intenção, pela satisfação de Allah, de realizar a oração obrigatória (fard) da Alvorada (Fajr) de hoje." },
+    ogle: { name: "Meio-dia (Dhuhr)", sub: "Meio-dia (Dhuhr)", summary: "Oração obrigatória (fard) de 4 rakaat.", rekatLabel: "4 Rakaat Fard", niyet: "Faço a intenção, pela satisfação de Allah, de realizar a oração obrigatória (fard) do Meio-dia (Dhuhr) de hoje." },
+    ikindi: { name: "Tarde (Asr)", sub: "Tarde (Asr)", summary: "Oração obrigatória (fard) de 4 rakaat.", rekatLabel: "4 Rakaat Fard", niyet: "Faço a intenção, pela satisfação de Allah, de realizar a oração obrigatória (fard) da Tarde (Asr) de hoje." },
+    aksam: { name: "Pôr do Sol (Maghrib)", sub: "Pôr do Sol (Maghrib)", summary: "Oração obrigatória (fard) de 3 rakaat.", rekatLabel: "3 Rakaat Fard", niyet: "Faço a intenção, pela satisfação de Allah, de realizar a oração obrigatória (fard) do Pôr do Sol (Maghrib) de hoje." },
+    yatsi: { name: "Noite (Isha)", sub: "Noite (Isha)", summary: "Oração obrigatória (fard) de 4 rakaat.", rekatLabel: "4 Rakaat Fard", niyet: "Faço a intenção, pela satisfação de Allah, de realizar a oração obrigatória (fard) da Noite (Isha) de hoje." }
+  },
+
+  abdestSteps: [
+    { title: "Intenção e Bismillah", farz: false, badge: "Sunnah", desc: "Faz-se a intenção dizendo “Faço a intenção de realizar a ablução pela satisfação de Allah” e pronuncia-se “Bismillahir-Rahmanir-Rahim”." },
+    { title: "Lavar as Mãos até os Pulsos", farz: false, badge: "Sunnah", desc: "Lavam-se ambas as mãos até os pulsos três vezes, esfregando bem entre os dedos." },
+    { title: "Enxaguar a Boca (Madmada)", farz: false, badge: "Sunnah", desc: "Leva-se água à boca com a mão direita três vezes e enxágua-se bem." },
+    { title: "Lavar o Nariz (Istinshaq)", farz: false, badge: "Sunnah", desc: "Aspira-se água pelo nariz três vezes com a mão direita e limpa-se com a mão esquerda." },
+    { title: "Lavar o Rosto", farz: true, badge: "Fard", desc: "Lava-se o rosto três vezes, desde a parte superior da testa até abaixo do queixo e de um lóbulo da orelha ao outro. (Segundo a escola Shafi'i, também é necessário formular a intenção da ablução ao lavar o rosto.)" },
+    { title: "Lavar os Braços até os Cotovelos", farz: true, badge: "Fard", desc: "Lava-se primeiro o braço direito e depois o esquerdo três vezes, incluindo os cotovelos, sem deixar nenhuma parte seca." },
+    { title: "Passar a Mão Molhada na Cabeça (Masah)", farz: true, badge: "Fard", desc: "Passa-se a mão molhada sobre pelo menos um quarto da cabeça." },
+    { title: "Passar a Mão Molhada nas Orelhas e no Pescoço", farz: false, badge: "Sunnah", desc: "Passa-se o dedo mínimo no interior das orelhas, o polegar atrás das orelhas e o dorso das mãos no pescoço." },
+    { title: "Lavar os Pés até os Tornozelos", farz: true, badge: "Fard", desc: "Lava-se primeiro o pé direito e depois o esquerdo três vezes, começando entre os dedos até incluir os tornozelos." }
+  ],
+
+  sartlar: {
+    disTitle: "As 6 Condições Externas (Preparatórias)",
+    icTitle: "As 6 Condições Internas (Pilares da Oração)",
+    dis: [
+      { name: "Purificação da Impureza Ritual (Taharah do Hadath)", desc: "Purificar-se de estados de impureza ritual (como ausência de ablução ou janabah) por meio da ablução (wudu) ou do banho ritual (ghusl)." },
+      { name: "Purificação de Impurezas Físicas (Taharah da Najasah)", desc: "Garantir que o local da oração, o corpo e as vestes estejam limpos de sujeiras e impurezas visíveis." },
+      { name: "Cobertura da Awrah (Satr al-Awrah)", desc: "Cobrir as partes do corpo cuja cobertura é religiosamente obrigatória durante a oração." },
+      { name: "Voltar-se para a Qibla (Istiqbal al-Qibla)", desc: "Voltar-se na direção da Caaba em Meca (Qibla) ao realizar a oração." },
+      { name: "Horário (Waqt)", desc: "Realizar cada oração após o início do seu respectivo horário estabelecido." },
+      { name: "Intenção (Niyyah)", desc: "Saber no coração qual oração será realizada e voltar-se para ela buscando a satisfação de Allah." }
+    ],
+    ic: [
+      { name: "Takbir Inicial (Takbirat al-Ihram)", desc: "Iniciar a oração pronunciando o takbir de abertura: “Allahu Akbar”." },
+      { name: "Posição de Pé (Qiyam)", desc: "Permanecer de pé durante a oração para quem tem condições físicas de fazê-lo." },
+      { name: "Recitação do Alcorão (Qira'ah)", desc: "Recitar a Surata Al-Fatiha e uma surata adicional do Sagrado Alcorão enquanto estiver de pé (Qiyam)." },
+      { name: "Inclinação (Ruku)", desc: "Inclinar o tronco para frente com as mãos apoiadas nos joelhos e permanecer brevemente nessa postura." },
+      { name: "Prostração (Sujud)", desc: "Prostrar-se em total submissão apoiando a testa, o nariz, as palmas das mãos, os joelhos e as pontas dos pés no chão." },
+      { name: "Último Assento (Qa'dah Akhirah)", desc: "Sentar-se ao final da oração pelo tempo suficiente para recitar o Tashahhud (At-Tahiyyat)." }
+    ]
+  },
+
+  poseMeta: {
+    niyet: { title: "Intenção (Niyyah)", cue: "Volta-se para a Qibla e faz-se a intenção no coração." },
+    tekbir: { title: "Takbir Inicial", cue: "Erguem-se as mãos e pronuncia-se o Takbir." },
+    kiyam: { title: "Qiyam (De Pé)", cue: "De pé, com as mãos unidas, faz-se a recitação (Qira'ah)." },
+    ruku: { title: "Ruku (Inclinação)", cue: "Inclina-se com as costas retas e apoiam-se as mãos nos joelhos." },
+    kavme: { title: "Qawmah (Erguer-se)", cue: "Ergue-se do Ruku até ficar completamente reto de pé." },
+    secde: { title: "Sujud (Prostração)", cue: "Apoiam-se a testa, o nariz, as mãos, os joelhos e os pés no chão." },
+    celse: { title: "Jalsah (Entre Prostrações)", cue: "Senta-se brevemente entre as duas prostrações." },
+    oturus: { title: "Assento (Qa'dah)", cue: "Senta-se sobre os joelhos com as mãos apoiadas sobre eles." },
+    selam_sag: { title: "Salam à Direita", cue: "Vira-se a cabeça para o ombro direito para dar o Salam." },
+    selam_sol: { title: "Salam à Esquerda", cue: "Vira-se a cabeça para o ombro esquerdo para dar o Salam." }
+  },
+
+  steps: {
+    prepLabel: "Preparação",
+    niyetBanner: "Faz-se a Intenção",
+    niyetMeaning: "Volta-se para a Qibla e faz-se no coração a intenção da oração que será realizada.",
+    startLabel: "Início",
+    iftitahBanner: "Takbir Inicial",
+    rekatLabelTpl: "{r}º Rakaat",
+    subhaneke: "Súplica Subhanaka",
+    euzu: "Isti'adhah (A'udhu)",
+    besmele: "Bismillah",
+    fatiha: "Surata Al-Fatiha",
+    kevser: "Surata Al-Kawthar",
+    ihlas: "Surata Al-Ikhlas",
+    rukuTekbir: "Takbir ao Inclinar-se para o Ruku",
+    rukuTekbirMeaning: "Inclina-se para o Ruku dizendo “Allahu Akbar” (Allah é o Maior).",
+    ruku: "Ruku (Inclinação)",
+    kavme: "Erguer-se do Ruku (Qawmah)",
+    secde1Tekbir: "Takbir para a 1ª Prostração (Sujud)",
+    secde1TekbirMeaning: "Desce-se para a prostração dizendo “Allahu Akbar” (Allah é o Maior).",
+    secde1: "1ª Prostração (Sujud)",
+    celseTekbir: "Takbir ao Sentar-se entre as Prostrações (Jalsah)",
+    celseTekbirMeaning: "Ergue-se da prostração dizendo “Allahu Akbar” (Allah é o Maior) e senta-se brevemente entre as duas prostrações.",
+    secde2Tekbir: "Takbir para a 2ª Prostração (Sujud)",
+    secde2TekbirMeaning: "Desce-se para a segunda prostração dizendo “Allahu Akbar” (Allah é o Maior).",
+    secde2: "2ª Prostração (Sujud)",
+    rekat2End: "Final do 2º Rakaat",
+    firstSitTekbir: "Takbir para o Primeiro Assento",
+    sitTekbirMeaning: "Ao passar para a posição sentada, diz-se “Allahu Akbar” (Allah é o Maior).",
+    firstSitTahiyyat: "Primeiro Assento · Tashahhud (At-Tahiyyat)",
+    lastSitLabel: "Último Assento",
+    lastSitTekbir: "Takbir para o Último Assento",
+    lastSitTahiyyat: "Último Assento · Tashahhud (At-Tahiyyat)",
+    salli: "Salawat · Allahumma Salli",
+    barik: "Salawat · Allahumma Barik",
+    finishLabel: "Conclusão",
+    selamSag: "Salam à Direita",
+    selamSol: "Salam à Esquerda",
+    standNextLabelTpl: "Levantar para o {r}º Rakaat",
+    standNextTekbirTpl: "Takbir ao Levantar para o {r}º Rakaat",
+    standNextMeaningTpl: "Levanta-se da prostração dizendo “Allahu Akbar” (Allah é o Maior) para iniciar o {r}º rakaat.",
+    stand3Label: "Levantar para o 3º Rakaat",
+    stand3Tekbir: "Takbir ao Levantar para o 3º Rakaat",
+    stand3Meaning: "Levanta-se do primeiro assento dizendo “Allahu Akbar” (Allah é o Maior) para iniciar o 3º rakaat."
+  },
+
+  methodShort: {
+    DIYANET: "Diyanet",
+    MWL: "MWL",
+    ISNA: "ISNA",
+    UMM_AL_QURA: "Umm al-Qura",
+    EGYPTIAN: "Egito",
+    KARACHI: "Karachi",
+    SINGAPORE: "Singapura",
+    DUBAI: "Dubai",
+    KUWAIT: "Kuwait",
+    QATAR: "Catar",
+    TEHRAN: "Teerã"
+  },
+
+  methodFull: {
+    AUTO: "Automático (Por Região)",
+    DIYANET: "Presidência de Assuntos Religiosos (Diyanet)",
+    MWL: "Liga Mundial Islâmica (MWL)",
+    ISNA: "ISNA (América do Norte)",
+    UMM_AL_QURA: "Umm al-Qura (Meca)",
+    EGYPTIAN: "Autoridade Geral Egípcia",
+    KARACHI: "Universidade de Ciências Islâmicas de Karachi",
+    SINGAPORE: "Singapura / Malásia (MUIS)",
+    DUBAI: "Dubai / EAU",
+    KUWAIT: "Kuwait",
+    QATAR: "Catar",
+    TEHRAN: "Teerã"
+  },
+
+  timeRows: {
+    imsak: "Alvorada (Fajr / Imsak)",
+    gunes: "Nascer do Sol",
+    ogle: "Meio-dia (Dhuhr)",
+    ikindi: "Tarde (Asr)",
+    aksam: "Pôr do Sol (Maghrib)",
+    yatsi: "Noite (Isha)",
+    nextBadge: "Próxima"
+  },
+
+  vakitLabels: {
+    sabah: "Alvorada (Fajr)",
+    ogle: "Meio-dia (Dhuhr)",
+    ikindi: "Tarde (Asr)",
+    aksam: "Pôr do Sol (Maghrib)",
+    yatsi: "Noite (Isha)"
+  },
+
+  statusLabels: {
+    on_time_30: "No horário",
+    in_time: "30min+",
+    qada: "Qada"
+  },
+
+  ui: {
+    progressPillTpl: "{done} / {total} fard",
+    stepMetaTpl: "Passo {idx} / {total}",
+    playAria: "Reproduzir",
+    pauseAria: "Pausar",
+    audioVoice: "Áudio",
+    audioChime: "Aviso",
+    audioSilent: "Silencioso",
+    genderMalePill: "Para Homens",
+    genderFemalePill: "Para Mulheres",
+    copiedBtn: "Copiado ✓",
+    copyBtn: "Copiar Código",
+    resetConfirmBtn: "Toque novamente para confirmar",
+    resetBtn: "Redefinir Progresso",
+    resetDone: "Todo o progresso salvo foi redefinido.",
+    offlineFoundTpl: "{n} localizações encontradas (catálogo offline). Para localidades menores, toque em \"Buscar no Mundo\".",
+    offlineNotFound: "Nenhuma correspondência encontrada no catálogo salvo. Você pode pesquisar online em \"Buscar no Mundo\".",
+    searchMinChars: "Digite pelo menos 2 caracteres para pesquisar.",
+    searchingOnline: "Pesquisando no mundo todo...",
+    onlineFoundTpl: "{n} resultados encontrados no mundo todo:",
+    onlineNotFound: "Não foi possível obter resultados online ou nenhuma correspondência foi encontrada. Verifique sua conexão com a internet.",
+    searchError: "Ocorreu um erro durante a pesquisa.",
+    selectedLocTpl: "Localização selecionada: {prov} / {dist}",
+    selectedCustomLocTpl: "Selecionado da busca mundial: {prov} / {dist}",
+    tzPillTpl: "Fuso Horário: {tz} · Padrão: {method}",
+    localTimeTpl: "Hora Local: {hm}",
+    syncOfflineTpl: "Modo offline: {n} registro(s) aguardando na memória local. Será(ão) enviado(s) automaticamente à nuvem quando houver internet.",
+    syncPendingTpl: "Aguardando sincronização na nuvem ({n} registro(s)). Será(ão) enviado(s) automaticamente ao estabelecer conexão com a internet.",
+    syncSuccess: "Todos os registros locais pendentes foram sincronizados com a nuvem com sucesso ✓",
+    optLoggedTpl: "{base} (Registrada hoje)",
+    optActiveTpl: "{base} (Horário ativo)",
+    optQadaTpl: "{base} (Qada · Horário anterior)",
+    optClosedTpl: "{base} (Fechado)",
+    eligBeforeFajr: "Antes do horário do Fajr (Imsak), as orações de hoje ainda não começaram; não é possível registrar dias passados nem horários futuros.",
+    eligActivePartTpl: "Horário ativo: {vakit}",
+    eligQadaPartTpl: "Qada / Reposição (somente o horário anterior): {vakit}",
+    eligRuleSuffixTpl: "{parts}. Dias passados/futuros e horários antigos/futuros não são aceitos; não é permitido um segundo registro para o mesmo horário.",
+    eligLoggedTodayTpl: " Registradas hoje: {list}.",
+    kayitLocBadgeTpl: "Localização Selecionada: {prov} / {dist} ({tz})",
+    errInvalidName: "Por favor, insira um Nome Completo válido.",
+    errBirthFormat: "Insira a data de nascimento com Dia (2), Mês (2) e Ano (4) dígitos.",
+    errBridgeUnavailable: "Não foi possível acessar a ponte de dados do aplicativo.",
+    errInvalidBirth: "Por favor, insira uma data de nascimento válida.",
+    errProfileCreate: "Não foi possível criar o perfil. Verifique as informações.",
+    regOfflineHint: "Salvo offline; será enviado automaticamente à nuvem quando houver conexão com a internet.",
+    errRegisterGeneric: "Ocorreu um erro durante o cadastro.",
+    errSelectCode: "Por favor, selecione seu número pessoal de 10 dígitos no menu suspenso.",
+    errSelectCodeFirst: "Por favor, selecione primeiro seu número pessoal de 10 dígitos no menu suspenso.",
+    errCloudUnavailable: "Não foi possível acessar o banco de dados na nuvem. Verifique sua conexão com a internet.",
+    errCodeRecordsNotFound: "Nenhum registro encontrado para este número de 10 dígitos.",
+    errDateTimeRequired: "Por favor, selecione a data e a hora.",
+    savingStatus: "Salvando...",
+    errCodeNotFound: "Número de 10 dígitos não encontrado. Você pode gerar um novo número abaixo primeiro.",
+    errDuplicatePrayer: "Já existe um registro hoje para este horário; não é aceito um segundo registro para o mesmo horário.",
+    errPastDate: "Orações de ontem e de dias anteriores não são aceitas.",
+    errFutureDate: "Não é possível registrar orações em datas futuras.",
+    errFutureTime: "Não é possível registrar uma oração para um horário futuro.",
+    errFuturePrayer: "Não é possível registrar orações cujo horário ainda não começou.",
+    errOldQada: "A reposição (Qada) é válida apenas para a oração imediatamente anterior ao horário atual; horários mais antigos não são aceitos.",
+    errBeforeStart: "A hora selecionada não pode ser anterior ao horário de início desta oração.",
+    errInvalidDateTime: "Por favor, insira uma data e hora válidas.",
+    errCloudConnect: "Não foi possível conectar ao banco de dados na nuvem. Verifique sua conexão com a internet e tente novamente.",
+    errSaveGeneric: "Não foi possível salvar a oração. Verifique as informações.",
+    savedCloudTpl: "Oração — {vakit} registrada e enviada à nuvem ({status}: +{score} pontos). Pontuação Total: {total}",
+    savedLocalTpl: "Oração — {vakit} salva na memória local ({status}: +{score} pontos). Pontuação Total: {total}. Será enviada automaticamente à nuvem quando houver internet.",
+    errSaveException: "Ocorreu um erro ao salvar o registro.",
+    errPickUserToDelete: "Por favor, selecione primeiro na lista \"Selecione\" o usuário que deseja excluir.",
+    errNoUsersToDelete: "Não há usuários cadastrados no sistema para excluir.",
+    confirmDeleteUserTpl: "Você está prestes a remover o usuário {label} apenas da lista local deste dispositivo (os registros no servidor serão mantidos). Tem certeza?",
+    deletingUserStatus: "Removendo usuário da lista local...",
+    errDeleteUserFailed: "Não foi possível excluir o usuário.",
+    deletedUserDoneTpl: "O usuário {label} foi removido da lista local. Os dados no servidor foram preservados; se criar um novo usuário, será atribuído um novo número de 10 dígitos.",
+    errDeleteUserException: "Ocorreu um erro ao excluir o usuário.",
+    errPickRecordToDelete: "Por favor, toque abaixo no registro de oração que deseja excluir para selecioná-lo.",
+    confirmDeleteRecordTpl: "Deseja excluir permanentemente o registro {date} · {vakit} · {time} ({score} pontos)?",
+    deletingRecordStatus: "Excluindo registro...",
+    errCloudPermDenied: "Permissão de exclusão na nuvem negada. Verifique as regras do Firestore.",
+    errDeleteRecordFailed: "Não foi possível excluir o registro.",
+    deletedRecordCloudTpl: "O registro {date} · {vakit} foi excluído localmente e da nuvem.",
+    deletedRecordLocalTpl: "O registro {date} · {vakit} foi excluído localmente. Também será excluído da nuvem quando houver internet.",
+    errDeleteRecordException: "Ocorreu um erro ao excluir o registro.",
+    profileMetaTpl: "Data de Nascimento: {birth} · Código: {code}",
+    noRecordsYet: "Ainda não há registros de oração.",
+    localPendingBadge: "⏳ Local",
+    ptsShortTpl: "{score} pts",
+    pageAriaTpl: "Página {n}",
+    totalScoreLeftTpl: "Pontuação Total ({n} Orações)",
+    totalScoreRightTpl: "{score} Pontos",
+    errEnterFullCode: "Por favor, insira completamente o número pessoal de 10 dígitos.",
+    errUserNotFound: "Nenhum usuário encontrado para este número de 10 dígitos.",
+    errQueryException: "Ocorreu um erro durante a consulta.",
+    tabAllTpl: "Todas ({n})",
+    tabPageTpl: "Aba {n}",
+    noRecordsInTab: "Não há registros de oração nesta aba.",
+    tabScoreLeftTpl: "Aba: {tabScore} Pontos · Total Geral",
+    pdfNotReady: "O gerador de PDF não está pronto.",
+    pdfPreparing: "Preparando PDF...",
+    pdfCreated: "Relatório em PDF criado.",
+    errCloudUserNotFound: "Nenhum usuário encontrado na nuvem para este número de 10 dígitos.",
+    errPdfCreate: "Não foi possível criar o PDF.",
+    errPdfException: "Ocorreu um erro ao criar o PDF."
+  }
+};
+  </script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore-compat.js"></script>
+  <script src="../locations_data.js"></script>
+  <script src="../namaz-web-bridge.js"></script>
+  <script src="app-engine.js"></script>
+</body>
+</html>

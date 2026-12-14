@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="ku" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Jêhatîbûna Nimêjê</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="app" id="appRoot">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="backBtn" class="icon-btn hidden" type="button" aria-label="Vegere">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <span id="topbarEyebrow" class="topbar-eyebrow">Rêbera gav bi gav</span>
+            <h1 id="topbarTitle" class="topbar-title">Jêhatîbûna Nimêjê</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="topVakitlerBtn" class="icon-btn" type="button" aria-label="Demên Nimêjê" title="Demên Nimêjê">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+          </button>
+          <button id="topEgitimciBtn" class="icon-btn" type="button" aria-label="Rûpela Perwerdekar" title="Rûpela Perwerdekar">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="12" rx="1.8" fill="#10b981" stroke="#065f46" stroke-width="1.6"/>
+              <path d="M7 10h6M7 13h4" stroke="#ecfdf5" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M8 16l-2 4M16 16l2 4M12 16v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button id="topSartlarBtn" class="icon-btn" type="button" aria-label="Şertên Destnimêj û Nimêjê" title="Şertên Destnimêj û Nimêjê">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7.5C4 6.7 4.7 6 5.5 6H12v9H5.5C4.7 15 4 14.3 4 13.5v-6z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M20 7.5C20 6.7 19.3 6 18.5 6H12v9h6.5c.8 0 1.5-.7 1.5-1.5v-6z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M7 19l5-4 5 4" stroke="#78350f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="Mîheng" title="Mîheng">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <section id="homeView" class="view" aria-label="Hilbijartina demê">
+          <div class="home-intro">
+            <div>
+              <h2 class="home-heading">Demekê Hilbijêre</h2>
+              <p class="home-lede">Ji bo ku her kes ji her temenî bi hêsanî nimêj bike...</p>
+            </div>
+            <span id="homeProgressPill" class="progress-pill">0 / 5 ferz</span>
+          </div>
+
+          <button id="resumeBanner" class="resume-banner hidden" type="button">
+            <div>
+              <span class="resume-label">Cihê ku hûn lê man</span>
+              <span id="resumeTitle" class="resume-title"></span>
+            </div>
+            <span class="resume-cta">Bidomîne ›</span>
+          </button>
+
+          <div class="vakit-grid">
+            <button class="vakit-card" type="button" data-vakit="sabah">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gSabah" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3b537d"/>
+                      <stop offset="50%" stop-color="#a291a8"/>
+                      <stop offset="82%" stop-color="#f2cba8"/>
+                      <stop offset="100%" stop-color="#fae4c4"/>
+                    </linearGradient>
+                    <radialGradient id="sSabah" cx="50%" cy="82%" r="36%">
+                      <stop offset="0%" stop-color="#fffef5"/>
+                      <stop offset="45%" stop-color="#fde39b" stop-opacity="0.85"/>
+                      <stop offset="100%" stop-color="#f5ba88" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gSabah)"/>
+                  <circle cx="60" cy="94" r="38" fill="url(#sSabah)"/>
+                  <circle cx="60" cy="96" r="14" fill="#fffdf0"/>
+                  <path d="M0 98 Q30 88 60 96 T120 94 L120 120 L0 120 Z" fill="#c7b8a8" opacity="0.55"/>
+                  <path d="M0 106 Q38 98 74 106 T120 104 L120 120 L0 120 Z" fill="#9d9087" opacity="0.65"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Sibeh</div>
+                <div class="vakit-sub">2 Rekat Ferz</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ogle">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gOgle" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#b8d9eb"/>
+                      <stop offset="60%" stop-color="#e5f0ea"/>
+                      <stop offset="100%" stop-color="#f9edd2"/>
+                    </linearGradient>
+                    <radialGradient id="sOgle" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#fff6b8"/>
+                      <stop offset="55%" stop-color="#f6cc52"/>
+                      <stop offset="100%" stop-color="#f6cc52" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gOgle)"/>
+                  <circle cx="74" cy="36" r="24" fill="url(#sOgle)"/>
+                  <circle cx="74" cy="36" r="10.5" fill="#ffd95a"/>
+                  <path d="M12 48 Q26 40 42 46 Q52 42 60 48 L12 48 Z" fill="#ffffff" opacity="0.72"/>
+                  <path d="M72 68 Q86 60 100 66 Q110 62 118 68 L72 68 Z" fill="#ffffff" opacity="0.65"/>
+                  <path d="M0 90 Q28 70 58 88 T120 82 L120 120 L0 120 Z" fill="#e6cf9f"/>
+                  <path d="M0 102 Q44 86 82 104 T120 98 L120 120 L0 120 Z" fill="#d3b479"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Nîvro</div>
+                <div class="vakit-sub">4 Rekat Ferz</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ikindi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gIkindi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#879da8"/>
+                      <stop offset="45%" stop-color="#e9b26a"/>
+                      <stop offset="100%" stop-color="#f7c873"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gIkindi)"/>
+                  <polygon points="78,34 14,92 38,98" fill="#ffe6a3" opacity="0.28"/>
+                  <polygon points="78,34 46,98 72,102" fill="#ffe6a3" opacity="0.22"/>
+                  <circle cx="78" cy="34" r="11" fill="#fff1b0"/>
+                  <path d="M8 52 Q24 42 42 50 Q56 44 68 54 L8 54 Z" fill="#f9d89c" opacity="0.6"/>
+                  <path d="M0 88 Q32 72 62 88 T120 82 L120 120 L0 120 Z" fill="#d48446"/>
+                  <path d="M0 100 Q40 84 78 100 T120 96 L120 120 L0 120 Z" fill="#9c4e2b"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Esir</div>
+                <div class="vakit-sub">4 Rekat Ferz</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="aksam">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gAksam" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6b5c82"/>
+                      <stop offset="45%" stop-color="#d26c68"/>
+                      <stop offset="85%" stop-color="#f59e56"/>
+                      <stop offset="100%" stop-color="#f7b963"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gAksam)"/>
+                  <circle cx="60" cy="72" r="18" fill="#ffd27d" opacity="0.45"/>
+                  <circle cx="60" cy="72" r="11.5" fill="#ffb84d"/>
+                  <path d="M0 80 Q28 68 58 80 T120 76 L120 120 L0 120 Z" fill="#a85354" opacity="0.72"/>
+                  <path d="M0 94 Q38 82 74 96 T120 92 L120 120 L0 120 Z" fill="#63324b" opacity="0.88"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Êvar</div>
+                <div class="vakit-sub">3 Rekat Ferz</div>
+              </div>
+            </button>
+
+            <button class="vakit-card yatsi" type="button" data-vakit="yatsi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gYatsi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#111830"/>
+                      <stop offset="60%" stop-color="#1e294b"/>
+                      <stop offset="100%" stop-color="#2c3a63"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gYatsi)"/>
+                  <path d="M40 24 A13 13 0 1 0 54 44 A10.5 10.5 0 1 1 40 24 Z" fill="#fcd34d"/>
+                  <circle cx="76" cy="28" r="1.4" fill="#fde68a"/>
+                  <circle cx="90" cy="44" r="1.2" fill="#e2e8f0"/>
+                  <circle cx="66" cy="50" r="1.1" fill="#fde68a"/>
+                  <circle cx="28" cy="56" r="1.2" fill="#cbd5e1"/>
+                  <circle cx="96" cy="64" r="1.3" fill="#fde68a"/>
+                  <path d="M0 90 Q34 74 68 88 T120 84 L120 120 L0 120 Z" fill="#17223e"/>
+                  <path d="M0 102 Q42 88 82 102 T120 98 L120 120 L0 120 Z" fill="#0d1326"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Eşa</div>
+                <div class="vakit-sub">4 Rekat Ferz</div>
+              </div>
+            </button>
+          </div>
+
+
+        </section>
+
+        <section id="rekatView" class="view hidden" aria-label="Hilbijartina rekatê">
+          <div class="rekat-panel">
+            <div id="rekatIcon" class="rekat-icon-circle" aria-hidden="true"></div>
+            <h2 id="rekatHeading" class="rekat-heading">Sibeh</h2>
+            <p id="rekatSubheading" class="rekat-summary">Ji 2 rekat sunet û 2 rekat ferz pêk tê.</p>
+            <div id="rekatList" class="rekat-list"></div>
+          </div>
+        </section>
+
+        <section id="prayerView" class="view hidden" aria-label="Jêhatîbûna nimêjê">
+          <div class="prayer-top-strip">
+            <span id="prayerContextChip" class="prayer-context-chip">Sibeh · 2 Rekat Sunet</span>
+            <div class="prayer-quick-actions">
+              <button id="stepListToggleBtn" class="chip-action-btn" type="button" aria-expanded="false">Gav</button>
+              <span id="stepMeta" class="chip-action-btn" style="cursor:default;pointer-events:none;">Gav 1 / 1</span>
+            </div>
+          </div>
+
+          <div class="progress-strip" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <div id="stepDrawer" class="step-drawer hidden" aria-label="Lîsteya gavan">
+            <div class="step-drawer-header">
+              <span class="step-drawer-title">Gavên Nimêjê</span>
+              <button id="closeDrawerBtn" class="chip-action-btn" type="button">Bigire</button>
+            </div>
+            <div id="stepDrawerList" style="display:flex;flex-direction:column;gap:var(--space-xs);"></div>
+          </div>
+
+          <div id="poseStage" class="pose-stage">
+            <div id="poseSvgWrap" class="pose-svg-wrap" aria-hidden="true"></div>
+            <div class="pose-info-col">
+              <span id="poseRekatTag" class="pose-rekat-tag">Destpêk</span>
+              <div id="poseTitle" class="pose-title">Niyet</div>
+              <div id="poseCue" class="pose-cue">Ber bi qibleyê ve dizivirin û bi dil niyet tê kirin.</div>
+            </div>
+            <div class="step-timer-track">
+              <div id="stepTimerFill" class="step-timer-fill"></div>
+            </div>
+          </div>
+
+          <div id="stepBanner" class="step-banner">Niyet Tê Gotin</div>
+
+          <div class="reading-stage">
+            <div id="arabicLine" class="arabic-text"></div>
+            <div id="transLine" class="trans-text"></div>
+            <div id="meaningLine" class="meaning-text"></div>
+          </div>
+
+          <div id="completeCard" class="complete-card hidden">
+            <div class="complete-title">Ev beş qediya</div>
+            <p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">
+              Hûn dikarin nimêja ku we kir bi koda xwe ya kesane ya 10-reqemî di nav sepanê de tomar bikin, ji serî ve dubare bikin an vegerin ekrana deman.
+            </p>
+            <div style="display:flex;flex-direction:column;gap:var(--space-sm);align-items:center;width:100%;">
+              <button id="openNamazKayitBtn" class="btn-primary" type="button" style="width:100%;">
+                Nimêja Xwe Tomar Bike
+              </button>
+              <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;justify-content:center;width:100%;">
+                <button id="restartPrayerBtn" class="btn-secondary" type="button" style="flex:1;">Ji Serî ve Dubare Bike</button>
+                <button id="backToRekatBtn" class="btn-primary" type="button" style="flex:1;">Vegere Deman</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sartlarView" class="view hidden" aria-label="Şertên Destnimêj û Nimêjê">
+          <div class="sartlar-tab-container">
+            <div class="sartlar-sub-tab-bar">
+              <button id="sartlarMainTabBilgiler" class="sartlar-main-tab-btn" type="button">
+                <span>Agahiyên Girîng</span>
+              </button>
+            </div>
+            <div class="sartlar-main-tab-bar">
+              <button id="sartlarMainTabAbdest" class="sartlar-main-tab-btn active" type="button">
+                <span>Şertên Destnimêjê</span>
+              </button>
+              <button id="sartlarMainTabSartlar" class="sartlar-main-tab-btn" type="button">
+                <span>Şertên Nimêjê</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="sartlarAbdestContent">
+            <div id="abdestHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">AMADEKARIYA BERÎ NIMÊJÊ</div>
+                <h2 class="abdest-header-title">Destnimêj Çawa Tê Girtin?</h2>
+                <p class="abdest-header-desc">Berî destpêkirina destnimêjê niyet tê kirin û “Bismillahirrehmanirrehîm” tê gotin. Endam ji aliyê rastê ve bi rêzê tên şûştin û hay jê tê hebûn ku av neyê îsrafkirin.</p>
+              </div>
+            </div>
+            <div id="abdestStepsList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarNamazContent" class="hidden">
+            <div id="sartlarHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">12 RUKN Û AMADEKARIYÊN BINGEHÎN</div>
+                <h2 class="abdest-header-title">Şertên Nimêjê</h2>
+                <p class="abdest-header-desc">Ji bo ku nimêj sehîh be, şeş şertên amadekariyê (yên derve) yên ku berî destpêkirinê divê werin bicihanîn û şeş şertên bicihanînê (yên hundir) yên ku di dema nimêjê de divê li gorî wan were tevgerîn hene.</p>
+              </div>
+            </div>
+            <div id="sartlarList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarBilgilerContent" class="hidden">
+            <div id="bilgilerHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">RÊBER Û HIŞYARÎ</div>
+                <h2 class="abdest-header-title">Agahiyên Girîng</h2>
+                <p class="abdest-header-desc">Di vê rûpelê de derbarê destnimêj û nimêjê de agahiyên girîng û hin xalên ku divê balê bidin ser wan hene. Hin ji wan ev in:</p>
+              </div>
+            </div>
+
+            <div class="abdest-steps-list">
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">1</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Di secdeyê de binê tiliyên lingan divê bi erdê bikevin û çik bin.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">2</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Di secdeyê de enî divê vekirî be û rasterast bi cihê secdeyê bikeve.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">3</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Jin di rikû û secdeyê de berevajî mêran; divê enîşkên xwe ber bi kêlekan ve venekin, lê nêzî laşê xwe bigirin.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-warning-box">
+              <div class="warning-title-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <span>Nîşeya Girîng</span>
+              </div>
+              <p>Ev sepana nimêjê dikare ji bo armanca perwerde û fêrbûnê were bikaranîn. Heke hûn bi tena serê xwe fêrî nimêjkirinê bûbin, di dema nimêjê de divê hûn sepanê wekî rêber bi kar neynin.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="egitimciView" class="view hidden" aria-label="Rêbera Perwerdekar û Dêûbavan">
+          <div class="abdest-header-card">
+            <div>
+              <div class="abdest-header-kicker">SÎSTEMA ŞOPANDINÊ YA PERWERDEKAR Û DÊÛBAVAN</div>
+              <h2 class="abdest-header-title">Rûpela Perwerdekar û Dêûbavan</h2>
+              <p class="abdest-header-desc">Di vê sîstemê de şîfreyeke rûpelê ya cuda tune ye. Hejmara kesane ya 10-reqemî ya ku ji bikarhêner re tê dayîn tenê cem bikarhêner û mamoste an dêûbavê ku wî/wê pê re parve kiriye heye. Bi nivîsandina hejmara 10-reqemî li jêr, hûn dikarin nimêjên xwendekar/zarokê xwe, saet, xal û giştiya xalên wan bibînin û rapora PDF amade bikin.</p>
+            </div>
+            <div class="egitimci-avatar-badge" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="info-box attention-box" style="border-left:4px solid var(--primary);">
+            <span class="setting-label" style="color:var(--primary);">Baldarî</span>
+            <p style="margin:0;">Kesên ku bêyî bikaranîna sepanê nimêj dikin jî ji bo komkirina xalan dikarin di rûpela her nimêjê de ji beşa <strong>Gav</strong> rasterast derbasî gava dawî bibin û forma tomarkirinê dagirin. Ji ber vê yekê dagirtina formê nayê wê wateyê ku nimêj gav bi gav bi hevaltiya sepanê hatiye kirin.</p>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Lêpirsîn bi Hejmara 10-Reqemî</span>
+            <p>Hejmara kesane ya 10-reqemî ya kesê ku hûn dixwazin bişopînin binivîsin.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="eduCodeInput">Hejmara Kesane ya 10-Reqemî</label>
+                <div class="code-input-row">
+                  <input id="eduCodeInput" class="form-input" type="text" inputmode="numeric" maxlength="10" placeholder="Mînak: 4829103756">
+                  <button id="eduSearchBtn" class="btn-primary" type="button" style="flex-shrink:0;padding:0 18px;">Lêpirsîn</button>
+                </div>
+              </div>
+            </div>
+            <div id="eduError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div id="eduReportCard" class="info-box hidden">
+            <div class="edu-report-header">
+              <div id="eduProfileSummary" style="min-width:0;display:flex;flex-direction:column;gap:2px;"></div>
+              <button id="eduPdfBtn" class="pdf-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>Biguherîne PDF</span>
+              </button>
+            </div>
+            <div id="eduPdfStatus" class="status-toast" aria-live="polite"></div>
+            <div id="eduFilterTabs" class="edu-tabs-row" role="tablist" aria-label="Beşên nimêjê"></div>
+            <div id="eduPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="Beşên rûpelê"></div>
+            <div id="eduRecordsList" class="record-list"></div>
+            <div id="eduTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="vakitlerView" class="view hidden" aria-label="Demên Nimêjê">
+          <div class="info-box">
+            <span class="setting-label">Hilbijartina Cihî (Welat / Parêzgeh / Navçe / Li Seranserê Cîhanê)</span>
+            <p>Hûn dikarin ji hemû 81 parêzgeh û 973 navçeyên Tirkiyeyê û ji hemû welat û bajarên cîhanê hilbijêrin, an jî bi qutiya lêgerînê cihê ku hûn dixwazin di cih de bibînin.</p>
+            <div class="vakit-search-wrap">
+              <label class="form-label" for="vakitSearchInput">Lêgerîna Bilez a Cihî li Cîhanê (Parêzgeh / Navçe / Bajar)</label>
+              <div class="vakit-search-row">
+                <input id="vakitSearchInput" class="form-input" type="search" placeholder="Mînak: Kadıköy, Berlîn, Meke, Tokyo...">
+                <button id="vakitSearchOnlineBtn" class="btn-secondary" type="button" style="flex-shrink:0;padding:0 12px;">Li Cîhanê Bigere</button>
+              </div>
+              <div id="vakitSearchStatus" class="vakit-search-status"></div>
+              <div id="vakitSearchResults" class="vakit-search-results hidden"></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="vakitCountrySelect">Welat</label>
+                <select id="vakitCountrySelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitProvinceSelect">Parêzgeh / Herêm</label>
+                <select id="vakitProvinceSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitDistrictSelect">Navçe / Bajar</label>
+                <select id="vakitDistrictSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitMethodSelect">Standarda Hesabkirina Deman</label>
+                <select id="vakitMethodSelect" class="form-select"></select>
+              </div>
+            </div>
+            <div id="vakitTzPill" class="tz-meta-pill">Qada Demjimêrê: Europe/Istanbul</div>
+          </div>
+
+          <div class="info-box">
+            <div class="vakit-times-header">
+              <div>
+                <span class="setting-label" style="margin-bottom:2px;" id="vakitLocationHeading">Demên Nimêjê yên Rojane</span>
+                <p id="vakitDateSub" style="margin:0;font-size:var(--label-size);"></p>
+              </div>
+            </div>
+            <div id="vakitTimesList" class="vakit-times-list"></div>
+          </div>
+        </section>
+
+        <section id="namazKayitView" class="view hidden" aria-label="Tomarkirina Piştî Nimêjê">
+          <div class="info-box">
+            <span class="setting-label">Ekrana Tomarkirina Nimêjê (bi Koda 10-Reqemî)</span>
+            <p>Ji lîsteya vekirî hejmara xwe ya kesane ya 10-reqemî hilbijêrin û nimêja ku we kir tomar bikin. Xal li gorî demên nimêjê yên cihê we yê hilbijartî tên hesabkirin.</p>
+            <div id="kayitLocationBadge" class="tz-meta-pill">Cihê Hilbijartî: -</div>
+            <div id="kayitRuleHint" class="tz-meta-pill" style="margin-top:6px;display:block;line-height:1.45;">Rêzikên tomarkirinê tên barkirin...</div>
+            <div id="kayitSyncBadge" class="tz-meta-pill hidden" style="margin-top:6px;display:block;line-height:1.4;"></div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="kayitCodeSelect">Hejmara Kesane ya 10-Reqemî (Lîsteya Vekirî)</label>
+                <div class="code-input-row">
+                  <select id="kayitCodeSelect" class="form-select" aria-label="Hejmara Kesane ya 10-Reqemî" style="flex:1;min-width:0;">
+                    <option value="">Hilbijêre</option>
+                  </select>
+                  <button id="kayitUserDeleteBtn" class="btn-danger-outline" type="button" disabled aria-label="Bikarhênerê hilbijartî jê bibe">Bikarhêner Jê Bibe</button>
+                </div>
+                <div id="kayitUserDeleteConfirmBox" class="delete-confirm-box hidden" role="alert">
+                  <div id="kayitUserDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+                  <div class="delete-confirm-actions">
+                    <button id="kayitUserDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">Betal Bike</button>
+                    <button id="kayitUserDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">Erê, Jê Bibe</button>
+                  </div>
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="kayitVakitSelect">Nimêja Hatî Kirin</label>
+                <select id="kayitVakitSelect" class="form-select">
+                  <option value="sabah">Sibeh</option>
+                  <option value="ogle">Nîvro</option>
+                  <option value="ikindi">Esir</option>
+                  <option value="aksam">Êvar</option>
+                  <option value="yatsi">Eşa</option>
+                </select>
+              </div>
+              <div class="two-col-row">
+                <div class="form-field">
+                  <label class="form-label" for="kayitDateInput">Dîrok (Îro)</label>
+                  <input id="kayitDateInput" class="form-input" type="date" disabled aria-readonly="true" style="opacity:0.85;cursor:not-allowed;">
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="kayitTimeInput">Saet</label>
+                  <input id="kayitTimeInput" class="form-input" type="time">
+                </div>
+              </div>
+              <button id="kayitSaveBtn" class="btn-primary" type="button" style="width:100%;">Nimêjê Tomar Bike û Xal Bide</button>
+            </div>
+            <div id="kayitSaveStatus" class="status-toast" aria-live="polite"></div>
+            <div id="kayitSaveError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Hejmara We ya 10-Reqemî Tune ye? (Profîla Nû)</span>
+            <p>Bi nivîsandina Nav û Paşnav û Dîroka Jidayikbûnê hûn dikarin hejmareke 10-reqemî ya bêhempa ji bo tomarkirin û lêpirsînê bistînin.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="regFullNameInput">Nav û Paşnav</label>
+                <input id="regFullNameInput" class="form-input" type="text" placeholder="Mînak: Ehmed Yilmaz">
+              </div>
+              <div class="form-field">
+                <label class="form-label">Dîroka Jidayikbûnê (Roj - Meh - Sal)</label>
+                <div class="birth-row">
+                  <input id="regBirthDay" class="form-input" type="text" inputmode="numeric" maxlength="2" placeholder="Roj" aria-label="Roja jidayikbûnê">
+                  <select id="regBirthMonth" class="form-select" aria-label="Meha jidayikbûnê">
+                    <option value="">Meh</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                  </select>
+                  <input id="regBirthYear" class="form-input" type="text" inputmode="numeric" maxlength="4" placeholder="Sal" aria-label="Sala jidayikbûnê">
+                </div>
+              </div>
+              <button id="regCreateBtn" class="btn-secondary" type="button" style="width:100%;">Hejmara Kesane ya 10-Reqemî Çêbike</button>
+            </div>
+            <div id="regError" class="error-toast" aria-live="polite"></div>
+            <div id="regResultBox" class="generated-code-box hidden">
+              <div style="font-size:var(--label-size);font-weight:600;color:var(--positive);">Hejmara We ya Kesane ya 10-Reqemî Hat Çêkirin</div>
+              <div id="regGeneratedCode" class="generated-code-value"></div>
+              <div style="font-size:var(--label-size);color:var(--on-surface-variant);">Ev hejmar şîfreya we ya tomarkirin û lêpirsîna daneyan e; tenê bi mamoste an dêûbavê xwe re parve bikin.</div>
+              <div id="regSyncHint" class="hidden" style="font-size:var(--label-size);color:#b45309;margin-top:4px;"></div>
+              <button id="regCopyCodeBtn" class="btn-secondary" type="button" style="margin-top:8px;min-height:36px;padding:4px 14px;font-size:var(--label-size);">Kodê Kopî Bike</button>
+            </div>
+          </div>
+
+          <div id="kayitReportCard" class="info-box hidden">
+            <span class="setting-label">Tomarên Nimêjê yên Kesane</span>
+            <div id="kayitProfileSummary" class="profile-summary-bar"></div>
+            <div id="kayitRecordsActionBar" class="records-action-bar">
+              <div id="kayitSelectHint" style="font-size:0.74rem;color:var(--on-surface-variant);flex:1;">Li ser tomara ku hûn dixwazin jê bibin bitikînin, piştre li bişkoka "Jê Bibe" bixin.</div>
+              <button id="kayitDeleteBtn" class="btn-danger-outline" type="button" style="min-height:36px;padding:0 14px;">Jê Bibe</button>
+            </div>
+            <div id="kayitDeleteConfirmBox" class="delete-confirm-box hidden" role="alert" style="margin-top:0;margin-bottom:8px;">
+              <div id="kayitDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+              <div class="delete-confirm-actions">
+                <button id="kayitDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">Betal Bike</button>
+                <button id="kayitDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">Erê, Jê Bibe</button>
+              </div>
+            </div>
+            <div id="kayitRecordStatus" class="status-toast" style="margin-top:0;margin-bottom:4px;" aria-live="polite"></div>
+            <div id="kayitRecordError" class="error-toast" style="margin-top:0;margin-bottom:4px;min-height:0;" aria-live="polite"></div>
+            <div id="kayitRecordsList" class="record-list"></div>
+            <div id="kayitPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="Rûpelên tomarên kesane" style="margin-top:8px;margin-bottom:4px;flex-wrap:wrap;"></div>
+            <div id="kayitTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="settingsView" class="view hidden" aria-label="Mîheng">
+          <div class="info-box">
+            <span class="setting-label">Zimanê Sepanê / Language</span>
+            <p>Zimanê sepanê hilbijêrin. Dema ziman biguhere hûn ê li ser heman rûpelê bidomînin.</p>
+            <div class="pill-row" id="langRow"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">TEMA (XUYANG)</span>
+            <p>Vebijarka temaya ronî an moda tarî (şevê) hilbijêrin.</p>
+            <div class="pill-row" id="themeRow">
+              <button class="pill-btn active" type="button" data-theme="light">Moda Ronî</button>
+              <button class="pill-btn" type="button" data-theme="dark">Moda Şevê</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">ZAYENDÊ HILBIJÊRE</span>
+            <p>Wêneyên helwestên nimêjê li gorî zayenda ku we hilbijartiye tên nîşandan.</p>
+            <div class="pill-row" id="genderRow">
+              <button class="pill-btn active" type="button" data-gender="e">Mêr</button>
+              <button class="pill-btn" type="button" data-gender="k">Jin</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Mezinahiya Nivîsê</span>
+            <p>Mezinahiya rêzikên xwendin û wateya Kurdî eyar bikin.</p>
+            <div class="pill-row" id="fontScaleRow">
+              <button class="pill-btn" type="button" data-scale="0.9">Biçûk</button>
+              <button class="pill-btn active" type="button" data-scale="1">Normal</button>
+              <button class="pill-btn" type="button" data-scale="1.2">Mezin</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Rêbera Bideng</span>
+            <p>Di derbasbûna gavan de xwendina bideng an dengê hişyariyê yê nerm hilbijêrin.</p>
+            <div class="pill-row" id="audioModeRow">
+              <button class="pill-btn active" type="button" data-audio="voice">Xwendina Bideng</button>
+              <button class="pill-btn" type="button" data-audio="chime">Dengê Derbasbûnê</button>
+              <button class="pill-btn" type="button" data-audio="silent">Bêdeng</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Leza Herikîna Xweser</span>
+            <p>Dema bişkoka Lêbide (▶) çalak be, leza derbasbûna gava din diyar bikin.</p>
+            <div class="pill-row" id="speedSettingRow">
+              <button class="pill-btn" type="button" data-speed="0.75">0.75x</button>
+              <button class="pill-btn active" type="button" data-speed="1">1.0x</button>
+              <button class="pill-btn" type="button" data-speed="1.25">1.25x</button>
+              <button class="pill-btn" type="button" data-speed="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Qatên Xuyangê</span>
+            <p>Hilbijêrin ka di ekrana gavên nimêjê de kîjan nivîs werin nîşandan.</p>
+            <div class="toggle-list">
+              <div class="toggle-row">
+                <span class="toggle-text">Xwendina Erebî</span>
+                <button id="toggleArabicBtn" class="switch-btn" type="button" role="switch" aria-checked="false" aria-label="Xwendina Erebî nîşan bide"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">Xwendina bi Tîpên Latînî</span>
+                <button id="toggleTransBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="Xwendina bi tîpên Latînî nîşan bide"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">Wateya bi Kurdî (Meal)</span>
+                <button id="toggleMeaningBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="Wateya bi Kurdî nîşan bide"><span class="switch-thumb"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Pêşketina Tomarkirî</span>
+            <p>Ji bo her nimêja rojane ya ku tê kirin, li dora wêneyê li ekrana sereke xêzeke kesk derdikeve. Ev xêzên kesk hejmara nimêjên wê rojê nîşan didin. Hûn dikarin ji vir tomarên nimêjên qedandî û pêşketina xwe ji nû ve bikin sifir.</p>
+            <button id="resetProgressBtn" class="danger-btn" type="button">Pêşketinê Sifir Bike</button>
+            <div id="resetStatus" class="status-toast" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="playerBar" class="player-bar hidden">
+        <button id="speedBtn" class="player-mini-btn" type="button" aria-label="Leza lêdanê">1.0x</button>
+        <button id="prevStepBtn" class="player-mini-btn" type="button" aria-label="Gava berê">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+        </button>
+        <button id="playToggleBtn" class="play-circle" type="button" aria-label="Lêbide an Bisekinîne">
+          <svg id="playIconSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <button id="nextStepBtn" class="player-mini-btn" type="button" aria-label="Gava din">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        </button>
+        <button id="fontCycleBtn" class="player-mini-btn" type="button" aria-label="Mezinahiya nivîsê biguherîne">Aa</button>
+      </footer>
+    </div>
+  </div>
+<script>
+window.NAMAZ_I18N = {
+  lang: "ku",
+  locale: "ku",
+  speechLang: "ku",
+  langSelectAria: "Zimanê Sepanê / Language",
+  choosePlaceholder: "Hilbijêre",
+
+  topbar: {
+    homeEyebrow: "Rêbera gav bi gav",
+    homeTitle: "Jêhatîbûna Nimêjê",
+    rekatEyebrowTpl: "Dema {sub}",
+    rekatTitleTpl: "Nimêja {name}",
+    prayerEyebrowTpl: "Nimêja {name}",
+    sartlarEyebrow: "Şertên Bingehîn û Destnimêj",
+    sartlarTitle: "Şertên Destnimêj û Nimêjê",
+    egitimciEyebrow: "Rêberî û Şopandin",
+    egitimciTitle: "Rûpela Perwerdekar",
+    vakitlerEyebrow: "Cih û Qada Demjimêrê",
+    vakitlerTitle: "Demên Nimêjê",
+    kayitEyebrow: "Şopandina bi Xalan",
+    kayitTitle: "Ekrana Tomarkirina Nimêjê",
+    settingsEyebrow: "Vebijark",
+    settingsTitle: "Mîhengên Xuyang û Dengî"
+  },
+
+  texts: {
+    tekbir: {
+      trans: "Ellahu Ekber",
+      meaning: "Xwedê herî mezin e."
+    },
+    subhanekeParts: [
+      { trans: "Subhanekellahumme we bi hemdik", meaning: "Xwedayê min! Tu ji hemû kêmasiyan pak û munezzeh î, ez bi hemda Te, Te tesbîh dikim." },
+      { trans: "We tebarekesmuk", meaning: "Navê Te mubarek e." },
+      { trans: "We teala cedduk", meaning: "Şan û mezinahiya Te bilind e." },
+      { trans: "We la îlahe xeyruk", meaning: "Ji Te pê ve tu îlah tune ye." }
+    ],
+    euzu: {
+      trans: "Eûzu billahi mineş-şeytanirrecîm",
+      meaning: "Ez ji şeytanê qewirandî xwe dispêrim Xwedê."
+    },
+    besmele: {
+      trans: "Bismillahirrehmanirrehîm",
+      meaning: "Bi navê Xwedayê Rehman û Rehîm."
+    },
+    fatihaParts: [
+      { trans: "Elhemdu lillahi rebbil-alemîn", meaning: "Hemd ji bo Xwedayê Perwerdegarê alemê ye." },
+      { trans: "Errehmanirrehîm", meaning: "Ew Rehman û Rehîm e." },
+      { trans: "Maliki yewmiddîn", meaning: "Xwediyê roja hesab û cezayê ye." },
+      { trans: "Îyyake ne'budu we îyyake nesteîn", meaning: "Em tenê ji Te re îbadetê dikin û tenê ji Te alîkariyê dixwazin." },
+      { trans: "Îhdinessiratel-musteqîm", meaning: "Me bibe ser rêya rast;" },
+      { trans: "Siratellezîne en'emte eleyhim", meaning: "Ser rêya wan kesên ku Te nîmet daye wan;" },
+      { trans: "Xeyril-mexdûbi eleyhim we leddallîn", meaning: "Ne ser rêya wan ên ku xezeb li wan hatiye û ne jî yên ku rê şaş kirine." },
+      { trans: "Amîn", meaning: "Rebbê me, duaya me qebûl bike." }
+    ],
+    kevserParts: [
+      { trans: "Înna e'teynakel-kewser", meaning: "Bêguman Me Kewser da te." },
+      { trans: "Feselli lirebbike wenher", meaning: "Îcar ji bo Rebbê xwe nimêj bike û qurbanê serjê bike." },
+      { trans: "Înne şanieke huwel-ebter", meaning: "Bi rastî yê ku dûndana wî qut e, ew kesê ku kînê ji te re digire ye." }
+    ],
+    ihlasParts: [
+      { trans: "Qul huwellahu ehed", meaning: "Bibêje: Ew Xwedê ye, yek e." },
+      { trans: "Ellahussemed", meaning: "Xwedê Semed e (her tişt hewcedarê Wî ye)." },
+      { trans: "Lem yelid we lem yûled", meaning: "Ne anî ye û ne jî hatiye anîn." },
+      { trans: "We lem yekun lehû kufuwen ehed", meaning: "Tu tişt ne wekî Wî ye." }
+    ],
+    ruku: {
+      trans: "Subhane Rebbiyel-Ezîm (3 caran)",
+      meaning: "Rebbê min ê Mezin ji hemû kêmasiyan pak û munezzeh e."
+    },
+    kavme: {
+      trans: "Semiellahu limen hemideh. Rebbena lekel-hemd.",
+      meaning: "Xwedê dengê yê ku hemda Wî dike dibihîze. Rebbê me, hemd ji bo Te ye."
+    },
+    secde: {
+      trans: "Subhane Rebbiyel-E'la (3 caran)",
+      meaning: "Rebbê min ê Herî Bilind ji hemû kêmasiyan pak û munezzeh e."
+    },
+    celse: {
+      trans: "Ellahu Ekber (Rûniştina kurt a navbera du secdeyan)",
+      meaning: "Ji secdeyê radibin û bi qasî tesbîhekê rûdinin, piştre diçin secdeya duyemîn."
+    },
+    tahiyyatParts: [
+      { trans: "Ettehiyyatu lillahi wesselewatu wettayyibat", meaning: "Hemû îbadetên bi gotin, beden û mal ji bo Xwedê ne." },
+      { trans: "Esselamu eleyke eyyuhen-nebiyyu we rehmetullahi we berekatuh", meaning: "Ey Pêxember, silav, rehmet û bereketa Xwedê li ser te be." },
+      { trans: "Esselamu eleyna we ela îbadillahis-salihîn", meaning: "Silav li ser me û li ser bendeyên qenc ên Xwedê be." },
+      { trans: "Eşhedu en la îlahe îllellah", meaning: "Ez şahidiyê dikim ku ji Xwedê pê ve tu îlah tune ye." },
+      { trans: "We eşhedu enne Muhemmeden ebduhû we resûluh", meaning: "Û dîsa ez şahidiyê dikim ku Muhemmed bende û qasidê Wî ye." }
+    ],
+    salliParts: [
+      { trans: "Ellahumme selli ela Muhemmedin we ela ali Muhemmed", meaning: "Xwedayê min! Rehmetê li Muhemmed û umetê Muhemmed bike." },
+      { trans: "Kema selleyte ela Îbrahîme we ela ali Îbrahîm", meaning: "Wekî ku Te rehmet li Îbrahîm û umetê Îbrahîm kir." },
+      { trans: "Înneke hemîdun mecîd", meaning: "Bêguman Tu hêjayî pesnê yî û şana Te bilind e." }
+    ],
+    barikParts: [
+      { trans: "Ellahumme barik ela Muhemmedin we ela ali Muhemmed", meaning: "Xwedayê min! Muhemmed û umetê Muhemmed mubarek bike." },
+      { trans: "Kema barekte ela Îbrahîme we ela ali Îbrahîm", meaning: "Wekî ku Te Îbrahîm û umetê Îbrahîm mubarek kir." },
+      { trans: "Înneke hemîdun mecîd", meaning: "Bêguman Tu hêjayî pesnê yî û şana Te bilind e." }
+    ],
+    selamSag: {
+      trans: "Esselamu eleykum we rehmetullah (Ber bi rastê)",
+      meaning: "Ser ber bi milê rastê ve tê zivirandin û silav tê dayîn: Silav û rehmeta Xwedê li ser we be."
+    },
+    selamSol: {
+      trans: "Esselamu eleykum we rehmetullah (Ber bi çepê)",
+      meaning: "Ser ber bi milê çepê ve tê zivirandin û silav tê dayîn: Silav û rehmeta Xwedê li ser we be."
+    }
+  },
+
+  vakitler: {
+    sabah: { name: "Sibeh", sub: "Nimêja Sibehê", summary: "2 rekat nimêja ferz.", rekatLabel: "2 Rekat Ferz", niyet: "Min niyet kir ji bo riza Xwedê ferza nimêja sibehê ya îro bikim." },
+    ogle: { name: "Nîvro", sub: "Nimêja Nîvro", summary: "4 rekat nimêja ferz.", rekatLabel: "4 Rekat Ferz", niyet: "Min niyet kir ji bo riza Xwedê ferza nimêja nîvro ya îro bikim." },
+    ikindi: { name: "Esir", sub: "Nimêja Esirê", summary: "4 rekat nimêja ferz.", rekatLabel: "4 Rekat Ferz", niyet: "Min niyet kir ji bo riza Xwedê ferza nimêja esirê ya îro bikim." },
+    aksam: { name: "Êvar", sub: "Nimêja Êvarê", summary: "3 rekat nimêja ferz.", rekatLabel: "3 Rekat Ferz", niyet: "Min niyet kir ji bo riza Xwedê ferza nimêja êvarê ya îro bikim." },
+    yatsi: { name: "Eşa", sub: "Nimêja Eşayê", summary: "4 rekat nimêja ferz.", rekatLabel: "4 Rekat Ferz", niyet: "Min niyet kir ji bo riza Xwedê ferza nimêja eşayê ya îro bikim." }
+  },
+
+  abdestSteps: [
+    { title: "Niyet û Besmele", farz: false, badge: "Sunet", desc: "Bi gotina “Min niyet kir ji bo riza Xwedê destnimêj bigirim” niyet tê kirin û “Bismillahirrehmanirrehîm” tê gotin." },
+    { title: "Şûştina Destan heta Zindan", farz: false, badge: "Sunet", desc: "Navbera tiliyan tê mistdan û her du dest heta zindan sê caran tên şûştin." },
+    { title: "Avdana Devî (Mezmeze)", farz: false, badge: "Sunet", desc: "Bi kefa destê rastê sê caran av tê girtin dev û tê şelqandin." },
+    { title: "Avdana Pozî (Îstinşaq)", farz: false, badge: "Sunet", desc: "Bi kefa destê rastê sê caran av tê kişandin poz û bi destê çepê tê paqijkirin." },
+    { title: "Şûştina Rûyî", farz: true, badge: "Ferz", desc: "Ji jorê eniyê heta binê çeneyê, ji nermika guhekî heta yê din rû sê caran tê şûştin. (Li gorî mezhebê Şafiî, dema şûştina rûyî de jî divê niyeta destnimêjê were anîn.)" },
+    { title: "Şûştina Milan bi Enîşkan re", farz: true, badge: "Ferz", desc: "Pêşî milê rastê, piştre milê çepê bi enîşkan re bi awayekî ku cihê hişk nemîne, her yek sê caran tên şûştin." },
+    { title: "Meshkirina Serî", farz: true, badge: "Ferz", desc: "Bi destên şil herî kêm çaryeka serî tê meshkirin." },
+    { title: "Meshkirina Guh û Stûyî", farz: false, badge: "Sunet", desc: "Bi tiliyên qilîçkê hundirê guhan, bi tiliyên beranê pişta guhan û bi pişta destan stû tê meshkirin." },
+    { title: "Şûştina Lingan bi Gûzikan re", farz: true, badge: "Ferz", desc: "Pêşî lingê rastê, piştre lingê çepê ji navbera tiliyan dest pê kirin û bi gûzikan re her yek sê caran tên şûştin." }
+  ],
+
+  sartlar: {
+    disTitle: "6 Şertên Derve (Şertên Amadekariyê)",
+    icTitle: "6 Şertên Hundir (Ruknên Nimêjê)",
+    dis: [
+      { name: "Paqijiya ji Hedesê", desc: "Paqijbûna ji qirêjiya hukmî ya wekî bêdestnimêjî an cenabetê bi destnimêj an xuslê ye." },
+      { name: "Paqijiya ji Necasetê", desc: "Paqijbûna cihê nimêjê, beden û kincan ji qirêjî û necasetên xuya ye." },
+      { name: "Setrê Ewret", desc: "Nixumandina beşên bedenê yên ku di nimêjê de nixumandina wan ji aliyê olî ve ferz e." },
+      { name: "Berê Xwe Dana Qibleyê", desc: "Di dema nimêjê de berê xwe dana aliyê Kabeya li Mekeyê (Qibleyê) ye." },
+      { name: "Dem (Wext)", desc: "Kirina her nimêjê piştî ku dema wê ya diyarkirî dikeve." },
+      { name: "Niyet", desc: "Bi dil zanîna ka kîjan nimêj tê kirin û ji bo riza Xwedê berê xwe dana wê ye." }
+    ],
+    ic: [
+      { name: "Tekbîra Îftîtahê", desc: "Bi gotina “Ellahu Ekber” bi tekbîra destpêkê ketina nav nimêjê ye." },
+      { name: "Qiyam", desc: "Ji bo kesê ku hêza wî/wê têrê dike, di nimêjê de li ser piyan rawestan e." },
+      { name: "Qiraet", desc: "Di dema qiyamê de ji Qurana Pîroz xwendina Fatîhe û sureyekê (zemmê sure) ye." },
+      { name: "Rikû", desc: "Bi awayekî ku dest bigihîjin çongan ji piştê xwarbûn û demek kurt sekinîn e." },
+      { name: "Secde", desc: "Danîna enî, poz, dest, çong û serê tiliyên lingan li erdê û bi teslîmiyeta tam xwarbûn e." },
+      { name: "Qadeya Dawî", desc: "Di dawiya nimêjê de bi qasî xwendina Ettehiyyatû di rûniştina dawî de mayîn e." }
+    ]
+  },
+
+  poseMeta: {
+    niyet: { title: "Niyet", cue: "Ber bi qibleyê ve dizivirin û bi dil niyet tê kirin." },
+    tekbir: { title: "Tekbîra Îftîtahê", cue: "Dest tên rakirin û tekbîr tê anîn." },
+    kiyam: { title: "Qiyam", cue: "Li ser piyan dest tên girêdan û qiraet tê xwendin." },
+    ruku: { title: "Rikû", cue: "Bi awayekî ku pişt rast be xwar dibin û dest li ser çongan tên danîn." },
+    kavme: { title: "Qewme", cue: "Ji rikûyê bi tevahî rast û çik radibin." },
+    secde: { title: "Secde", cue: "Enî, poz, dest, çong û ling li erdê tên danîn." },
+    celse: { title: "Celse (Navbera Secdeyan)", cue: "Di navbera du secdeyan de demek kurt tê rûniştin." },
+    oturus: { title: "Rûniştin (Qade)", cue: "Li ser çongan rûdinin û dest li ser çongan tên danîn." },
+    selam_sag: { title: "Silava Rastê", cue: "Ser ber bi milê rastê ve tê zivirandin û silav tê dayîn." },
+    selam_sol: { title: "Silava Çepê", cue: "Ser ber bi milê çepê ve tê zivirandin û silav tê dayîn." }
+  },
+
+  steps: {
+    prepLabel: "Amadekarî",
+    niyetBanner: "Niyet Tê Gotin",
+    niyetMeaning: "Ber bi qibleyê ve dizivirin û bi dil niyet li ser nimêja ku dê were kirin tê kirin.",
+    startLabel: "Destpêk",
+    iftitahBanner: "Tekbîra Îftîtahê",
+    rekatLabelTpl: "Rekata {r}.",
+    subhaneke: "Duaya Subhaneke",
+    euzu: "Eûzu",
+    besmele: "Besmele",
+    fatiha: "Sureya Fatîhe",
+    kevser: "Sureya Kewser",
+    ihlas: "Sureya Îxlas",
+    rukuTekbir: "Tekbîra Çûna Rikûyê",
+    rukuTekbirMeaning: "Bi gotina Ellahu Ekber (Xwedê herî mezin e) ber bi rikûyê ve xwar dibin.",
+    ruku: "Rikû",
+    kavme: "Rastbûna ji Rikûyê (Qewme)",
+    secde1Tekbir: "Tekbîra Çûna Secdeya 1.",
+    secde1TekbirMeaning: "Bi gotina Ellahu Ekber (Xwedê herî mezin e) diçin secdeyê.",
+    secde1: "Secdeya 1.",
+    celseTekbir: "Tekbîra Rûniştina Navbera Du Secdeyan (Celse)",
+    celseTekbirMeaning: "Bi gotina Ellahu Ekber (Xwedê herî mezin e) ji secdeyê radibin û di navbera du secdeyan de demek kurt rûdinin.",
+    secde2Tekbir: "Tekbîra Çûna Secdeya 2.",
+    secde2TekbirMeaning: "Bi gotina Ellahu Ekber (Xwedê herî mezin e) diçin secdeya duyemîn.",
+    secde2: "Secdeya 2.",
+    rekat2End: "Dawiya Rekata 2.",
+    firstSitTekbir: "Tekbîra Rûniştina Yekem",
+    sitTekbirMeaning: "Dema derbasî rewşa rûniştinê dibin “Ellahu Ekber” (Xwedê herî mezin e) tê gotin.",
+    firstSitTahiyyat: "Rûniştina Yekem · Ettehiyyatû",
+    lastSitLabel: "Rûniştina Dawî",
+    lastSitTekbir: "Tekbîra Rûniştina Dawî",
+    lastSitTahiyyat: "Rûniştina Dawî · Ettehiyyatû",
+    salli: "Ellahumme Selli",
+    barik: "Ellahumme Barik",
+    finishLabel: "Temamkirin",
+    selamSag: "Silava Rastê",
+    selamSol: "Silava Çepê",
+    standNextLabelTpl: "Rabûna Rekata {r}.",
+    standNextTekbirTpl: "Tekbîra Rabûna Rekata {r}.",
+    standNextMeaningTpl: "Ji secdeyê bi gotina “Ellahu Ekber” (Xwedê herî mezin e) ji bo rekata {r}. radibin ser piyan.",
+    stand3Label: "Rabûna Rekata 3.",
+    stand3Tekbir: "Tekbîra Rabûna Rekata 3.",
+    stand3Meaning: "Ji rûniştina yekem bi gotina “Ellahu Ekber” (Xwedê herî mezin e) ji bo rekata 3. radibin ser piyan."
+  },
+
+  methodShort: {
+    DIYANET: "Diyanet",
+    MWL: "MWL",
+    ISNA: "ISNA",
+    UMM_AL_QURA: "Ummul-Qura",
+    EGYPTIAN: "Misir",
+    KARACHI: "Karaçî",
+    SINGAPORE: "Sîngapûr",
+    DUBAI: "Dûbay",
+    KUWAIT: "Kuweyt",
+    QATAR: "Qeter",
+    TEHRAN: "Tehran"
+  },
+
+  methodFull: {
+    AUTO: "Xweser (Li Gorî Herêmê)",
+    DIYANET: "Serokatiya Karên Olî (Diyanet)",
+    MWL: "Yekîtiya Îslamî ya Cîhanê (MWL)",
+    ISNA: "ISNA (Amerîkaya Bakur)",
+    UMM_AL_QURA: "Ummul-Qura (Meke)",
+    EGYPTIAN: "Saziya Giştî ya Misrê",
+    KARACHI: "Zanistên Îslamî yên Karaçiyê",
+    SINGAPORE: "Sîngapûr / Malezya (MUIS)",
+    DUBAI: "Dûbay / MÎE",
+    KUWAIT: "Kuweyt",
+    QATAR: "Qeter",
+    TEHRAN: "Tehran"
+  },
+
+  timeRows: {
+    imsak: "Îmsak (Sibeh)",
+    gunes: "Roj",
+    ogle: "Nîvro",
+    ikindi: "Esir",
+    aksam: "Êvar",
+    yatsi: "Eşa",
+    nextBadge: "Ya Din"
+  },
+
+  vakitLabels: {
+    sabah: "Sibeh",
+    ogle: "Nîvro",
+    ikindi: "Esir",
+    aksam: "Êvar",
+    yatsi: "Eşa"
+  },
+
+  statusLabels: {
+    on_time_30: "Di Demê de",
+    in_time: "30dq+",
+    qada: "Qeza"
+  },
+
+  ui: {
+    progressPillTpl: "{done} / {total} ferz",
+    stepMetaTpl: "Gav {idx} / {total}",
+    playAria: "Lêbide",
+    pauseAria: "Bisekinîne",
+    audioVoice: "Bideng",
+    audioChime: "Hişyarî",
+    audioSilent: "Bêdeng",
+    genderMalePill: "Ji bo Mêran",
+    genderFemalePill: "Ji bo Jinan",
+    copiedBtn: "Hat Kopîkirin ✓",
+    copyBtn: "Kodê Kopî Bike",
+    resetConfirmBtn: "Ji bo erêkirinê dîsa bitikînin",
+    resetBtn: "Pêşketinê Sifir Bike",
+    resetDone: "Hemû pêşketina tomarkirî hat sifirkirin.",
+    offlineFoundTpl: "{n} cih hatin dîtin (kataloga bêînternet). Ji bo cihên biçûktir li \"Li Cîhanê Bigere\" bixin.",
+    offlineNotFound: "Di kataloga tomarkirî de tu encam nehat dîtin. Hûn dikarin bi \"Li Cîhanê Bigere\" serhêl bigerin.",
+    searchMinChars: "Ji bo lêgerînê herî kêm 2 tîpan binivîsin.",
+    searchingOnline: "Li seranserê cîhanê tê lêgerîn...",
+    onlineFoundTpl: "Li seranserê cîhanê {n} encam hatin dîtin:",
+    onlineNotFound: "Encama serhêl nehat wergirtin an tu hevberdan nehat dîtin. Girêdana xwe ya înternetê kontrol bikin.",
+    searchError: "Di dema lêgerînê de çewtiyek çêbû.",
+    selectedLocTpl: "Cihê hilbijartî: {prov} / {dist}",
+    selectedCustomLocTpl: "Ji cihê cîhanê hat hilbijartin: {prov} / {dist}",
+    tzPillTpl: "Qada Demjimêrê: {tz} · Standard: {method}",
+    localTimeTpl: "Saeta Herêmî: {hm}",
+    syncOfflineTpl: "Moda bêînternet: {n} tomar di bîra herêmî de li bendê ne. Dema înternet were dê bixweber ji bo ewrê werin şandin.",
+    syncPendingTpl: "Li benda hevdemkirina ewrê ye ({n} tomar). Dema girêdana înternetê çêbibe dê bixweber were şandin.",
+    syncSuccess: "Hemû tomarên herêmî yên li bendê bi serkeftî bi ewrê re hatin hevdemkirin ✓",
+    optLoggedTpl: "{base} (Îro hat tomarkirin)",
+    optActiveTpl: "{base} (Dema çalak)",
+    optQadaTpl: "{base} (Qeza · Dema berê)",
+    optClosedTpl: "{base} (Girtî)",
+    eligBeforeFajr: "Berî dema îmsakê nimêjên îro hêj dest pê nekirine; ji bo rojên borî û demên pêş tomarkirin nayê kirin.",
+    eligActivePartTpl: "Dema çalak: {vakit}",
+    eligQadaPartTpl: "Qeza (tenê dema berê): {vakit}",
+    eligRuleSuffixTpl: "{parts}. Rojên borî/pêş û demên kevn/pêş nayên qebûlkirin; ji bo heman demê têketina duyem nayê kirin.",
+    eligLoggedTodayTpl: " Yên îro hatine tomarkirin: {list}.",
+    kayitLocBadgeTpl: "Cihê Hilbijartî: {prov} / {dist} ({tz})",
+    errInvalidName: "Ji kerema xwe Nav û Paşnavekî derbasdar binivîsin.",
+    errBirthFormat: "Dîroka jidayikbûnê wekî Roj (2), Meh (2) û Sal (4) reqem binivîsin.",
+    errBridgeUnavailable: "Pira daneyan a sepanê nehat dîtin.",
+    errInvalidBirth: "Ji kerema xwe dîrokeke jidayikbûnê ya derbasdar binivîsin.",
+    errProfileCreate: "Profîl nehat çêkirin. Agahiyan kontrol bikin.",
+    regOfflineHint: "Bê înternet hat tomarkirin; dema girêdana înternetê were dê bixweber ji bo ewrê were şandin.",
+    errRegisterGeneric: "Di dema tomarkirinê de çewtiyek çêbû.",
+    errSelectCode: "Ji kerema xwe ji lîsteya vekirî hejmara xwe ya kesane ya 10-reqemî hilbijêrin.",
+    errSelectCodeFirst: "Ji kerema xwe pêşî ji lîsteya vekirî hejmara xwe ya kesane ya 10-reqemî hilbijêrin.",
+    errCloudUnavailable: "Gihîştina databasa ewrê pêk nehat. Girêdana xwe ya înternetê kontrol bikin.",
+    errCodeRecordsNotFound: "Ji bo vê hejmara 10-reqemî tu tomar nehat dîtin.",
+    errDateTimeRequired: "Ji kerema xwe agahiyên dîrok û saetê hilbijêrin.",
+    savingStatus: "Tê tomarkirin...",
+    errCodeNotFound: "Hejmara 10-reqemî nehat dîtin. Hûn dikarin pêşî li jêr hejmareke nû çêbikin.",
+    errDuplicatePrayer: "Ji bo vê demê îro jixwe tomar hatiye kirin; ji bo heman demê têketina duyem nayê qebûlkirin.",
+    errPastDate: "Nimêjên duh û rojên borî nayên qebûlkirin.",
+    errFutureDate: "Ji bo dîrokeke pêş tomarkirina nimêjê nayê kirin.",
+    errFutureTime: "Ji bo saeteke pêş tomarkirina nimêjê nayê kirin.",
+    errFuturePrayer: "Nimêjên pêş ên ku dema wan hêj nehatiye nayên tomarkirin.",
+    errOldQada: "Qeza tenê ji bo nimêja rast li berî dema niha derbasdar e; demên kevntir nayên qebûlkirin.",
+    errBeforeStart: "Saeta hilbijartî nikare berî dema destpêka vê nimêjê be.",
+    errInvalidDateTime: "Ji kerema xwe dîrok û saeteke derbasdar binivîsin.",
+    errCloudConnect: "Girêdana bi databasa ewrê re pêk nehat. Girêdana xwe ya înternetê kontrol bikin û dîsa biceribînin.",
+    errSaveGeneric: "Nimêj nehat tomarkirin. Agahiyan kontrol bikin.",
+    savedCloudTpl: "Nimêja {vakit} hat tomarkirin û ji bo ewrê hat şandin ({status}: +{score} xal). Giştiya Xalan: {total}",
+    savedLocalTpl: "Nimêja {vakit} di bîra herêmî de hat tomarkirin ({status}: +{score} xal). Giştiya Xalan: {total}. Dema înternet were dê bixweber ji bo ewrê were şandin.",
+    errSaveException: "Di dema tomarkirinê de çewtiyek çêbû.",
+    errPickUserToDelete: "Ji kerema xwe pêşî ji lîsteya \"Hilbijêre\" bikarhênerê ku hûn dixwazin jê bibin hilbijêrin.",
+    errNoUsersToDelete: "Di sîstemê de bikarhênerê tomarkirî yê jêbirinê tune ye.",
+    confirmDeleteUserTpl: "Hûn li ber in ku bikarhênerê {label} tenê ji lîsteya herêmî ya vê cîhazê rakin (tomarên li ser serverê tên parastin). Hûn piştrast in?",
+    deletingUserStatus: "Bikarhêner ji lîsteya herêmî tê rakirin...",
+    errDeleteUserFailed: "Bikarhêner nehat jêbirin.",
+    deletedUserDoneTpl: "Bikarhênerê {label} ji lîsteya herêmî hat rakirin. Daneyên li ser serverê hatine parastin; heke hûn bikarhênerekî nû çêbikin dê hejmareke nû ya 10-reqemî were dayîn.",
+    errDeleteUserException: "Di dema jêbirina bikarhêner de çewtiyek çêbû.",
+    errPickRecordToDelete: "Ji kerema xwe li jêr li ser tomara nimêjê ya ku hûn dixwazin jê bibin bitikînin û hilbijêrin.",
+    confirmDeleteRecordTpl: "Hûn dixwazin tomara {date} · {vakit} · {time} ({score} xal) bi temamî jê bibin?",
+    deletingRecordStatus: "Tomar tê jêbirin...",
+    errCloudPermDenied: "Destûra jêbirina ewrê hat redkirin. Rêzikên Firestore kontrol bikin.",
+    errDeleteRecordFailed: "Tomar nehat jêbirin.",
+    deletedRecordCloudTpl: "Tomara {date} · {vakit} ji cîhazê û ji ewrê hat jêbirin.",
+    deletedRecordLocalTpl: "Tomara {date} · {vakit} ji cîhazê hat jêbirin. Dema înternet were dê ji ewrê jî were jêbirin.",
+    errDeleteRecordException: "Di dema jêbirina tomarê de çewtiyek çêbû.",
+    profileMetaTpl: "Dîroka Jidayikbûnê: {birth} · Kod: {code}",
+    noRecordsYet: "Hêj tu tomara nimêjê tune ye.",
+    localPendingBadge: "⏳ Herêmî",
+    ptsShortTpl: "{score} x",
+    pageAriaTpl: "Rûpel {n}",
+    totalScoreLeftTpl: "Giştiya Xalan ({n} Nimêj)",
+    totalScoreRightTpl: "{score} Xal",
+    errEnterFullCode: "Ji kerema xwe hejmara kesane ya 10-reqemî bê kêmasî binivîsin.",
+    errUserNotFound: "Ji bo vê hejmara 10-reqemî tu bikarhêner nehat dîtin.",
+    errQueryException: "Di dema lêpirsînê de çewtiyek çêbû.",
+    tabAllTpl: "Hemû ({n})",
+    tabPageTpl: "Beş {n}",
+    noRecordsInTab: "Di vê beşê de tu tomara nimêjê tune ye.",
+    tabScoreLeftTpl: "Beş: {tabScore} Xal · Giştî",
+    pdfNotReady: "Çêkerê PDF ne amade ye.",
+    pdfPreparing: "PDF tê amadekirin...",
+    pdfCreated: "Rapora PDF hat çêkirin.",
+    errCloudUserNotFound: "Ji bo vê hejmara 10-reqemî bikarhêner di ewrê de nehat dîtin.",
+    errPdfCreate: "PDF nehat çêkirin.",
+    errPdfException: "Di dema çêkirina PDF de çewtiyek çêbû."
+  }
+};
+</script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore-compat.js"></script>
+<script src="../locations_data.js"></script>
+<script src="../namaz-web-bridge.js"></script>
+<script src="app-engine.js"></script>
+</body>
+</html>

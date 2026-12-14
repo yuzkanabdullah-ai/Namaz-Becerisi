@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>مهارة الصلاة - دليل الصلاة خطوة بخطوة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="app" id="appRoot">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="backBtn" class="icon-btn hidden" type="button" aria-label="رجوع">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <span id="topbarEyebrow" class="topbar-eyebrow">دليل خطوة بخطوة</span>
+            <h1 id="topbarTitle" class="topbar-title">مهارة الصلاة</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="topVakitlerBtn" class="icon-btn" type="button" aria-label="مواقيت الصلاة" title="مواقيت الصلاة">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+          </button>
+          <button id="topEgitimciBtn" class="icon-btn" type="button" aria-label="صفحة المربي" title="صفحة المربي">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="12" rx="1.8" fill="#10b981" stroke="#065f46" stroke-width="1.6"/>
+              <path d="M7 10h6M7 13h4" stroke="#ecfdf5" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M8 16l-2 4M16 16l2 4M12 16v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button id="topSartlarBtn" class="icon-btn" type="button" aria-label="الوضوء وشروط الصلاة" title="الوضوء وشروط الصلاة">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7.5C4 6.7 4.7 6 5.5 6H12v9H5.5C4.7 15 4 14.3 4 13.5v-6z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M20 7.5C20 6.7 19.3 6 18.5 6H12v9h6.5c.8 0 1.5-.7 1.5-1.5v-6z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M7 19l5-4 5 4" stroke="#78350f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="الإعدادات" title="الإعدادات">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <section id="homeView" class="view" aria-label="اختيار وقت الصلاة">
+          <div class="home-intro">
+            <div>
+              <h2 class="home-heading">اختر وقت الصلاة</h2>
+              <p class="home-lede">لكي يؤدي الجميع الصلاة بسهولة من كل الأعمار...</p>
+            </div>
+            <span id="homeProgressPill" class="progress-pill">0 / 5 فرائض</span>
+          </div>
+
+          <button id="resumeBanner" class="resume-banner hidden" type="button">
+            <div>
+              <span class="resume-label">حيث توقفت</span>
+              <span id="resumeTitle" class="resume-title"></span>
+            </div>
+            <span class="resume-cta">تابع ‹</span>
+          </button>
+
+          <div class="vakit-grid">
+            <button class="vakit-card" type="button" data-vakit="sabah">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gSabah" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3b537d"/>
+                      <stop offset="50%" stop-color="#a291a8"/>
+                      <stop offset="82%" stop-color="#f2cba8"/>
+                      <stop offset="100%" stop-color="#fae4c4"/>
+                    </linearGradient>
+                    <radialGradient id="sSabah" cx="50%" cy="82%" r="36%">
+                      <stop offset="0%" stop-color="#fffef5"/>
+                      <stop offset="45%" stop-color="#fde39b" stop-opacity="0.85"/>
+                      <stop offset="100%" stop-color="#f5ba88" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gSabah)"/>
+                  <circle cx="60" cy="94" r="38" fill="url(#sSabah)"/>
+                  <circle cx="60" cy="96" r="14" fill="#fffdf0"/>
+                  <path d="M0 98 Q30 88 60 96 T120 94 L120 120 L0 120 Z" fill="#c7b8a8" opacity="0.55"/>
+                  <path d="M0 106 Q38 98 74 106 T120 104 L120 120 L0 120 Z" fill="#9d9087" opacity="0.65"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">الفجر</div>
+                <div class="vakit-sub">ركعتان فرض</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ogle">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gOgle" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#b8d9eb"/>
+                      <stop offset="60%" stop-color="#e5f0ea"/>
+                      <stop offset="100%" stop-color="#f9edd2"/>
+                    </linearGradient>
+                    <radialGradient id="sOgle" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#fff6b8"/>
+                      <stop offset="55%" stop-color="#f6cc52"/>
+                      <stop offset="100%" stop-color="#f6cc52" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gOgle)"/>
+                  <circle cx="74" cy="36" r="24" fill="url(#sOgle)"/>
+                  <circle cx="74" cy="36" r="10.5" fill="#ffd95a"/>
+                  <path d="M12 48 Q26 40 42 46 Q52 42 60 48 L12 48 Z" fill="#ffffff" opacity="0.72"/>
+                  <path d="M72 68 Q86 60 100 66 Q110 62 118 68 L72 68 Z" fill="#ffffff" opacity="0.65"/>
+                  <path d="M0 90 Q28 70 58 88 T120 82 L120 120 L0 120 Z" fill="#e6cf9f"/>
+                  <path d="M0 102 Q44 86 82 104 T120 98 L120 120 L0 120 Z" fill="#d3b479"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">الظهر</div>
+                <div class="vakit-sub">4 ركعات فرض</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ikindi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gIkindi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#879da8"/>
+                      <stop offset="45%" stop-color="#e9b26a"/>
+                      <stop offset="100%" stop-color="#f7c873"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gIkindi)"/>
+                  <polygon points="78,34 14,92 38,98" fill="#ffe6a3" opacity="0.28"/>
+                  <polygon points="78,34 46,98 72,102" fill="#ffe6a3" opacity="0.22"/>
+                  <circle cx="78" cy="34" r="11" fill="#fff1b0"/>
+                  <path d="M8 52 Q24 42 42 50 Q56 44 68 54 L8 54 Z" fill="#f9d89c" opacity="0.6"/>
+                  <path d="M0 88 Q32 72 62 88 T120 82 L120 120 L0 120 Z" fill="#d48446"/>
+                  <path d="M0 100 Q40 84 78 100 T120 96 L120 120 L0 120 Z" fill="#9c4e2b"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">العصر</div>
+                <div class="vakit-sub">4 ركعات فرض</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="aksam">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gAksam" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6b5c82"/>
+                      <stop offset="45%" stop-color="#d26c68"/>
+                      <stop offset="85%" stop-color="#f59e56"/>
+                      <stop offset="100%" stop-color="#f7b963"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gAksam)"/>
+                  <circle cx="60" cy="72" r="18" fill="#ffd27d" opacity="0.45"/>
+                  <circle cx="60" cy="72" r="11.5" fill="#ffb84d"/>
+                  <path d="M0 80 Q28 68 58 80 T120 76 L120 120 L0 120 Z" fill="#a85354" opacity="0.72"/>
+                  <path d="M0 94 Q38 82 74 96 T120 92 L120 120 L0 120 Z" fill="#63324b" opacity="0.88"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">المغرب</div>
+                <div class="vakit-sub">3 ركعات فرض</div>
+              </div>
+            </button>
+
+            <button class="vakit-card yatsi" type="button" data-vakit="yatsi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gYatsi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#111830"/>
+                      <stop offset="60%" stop-color="#1e294b"/>
+                      <stop offset="100%" stop-color="#2c3a63"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gYatsi)"/>
+                  <path d="M40 24 A13 13 0 1 0 54 44 A10.5 10.5 0 1 1 40 24 Z" fill="#fcd34d"/>
+                  <circle cx="76" cy="28" r="1.4" fill="#fde68a"/>
+                  <circle cx="90" cy="44" r="1.2" fill="#e2e8f0"/>
+                  <circle cx="66" cy="50" r="1.1" fill="#fde68a"/>
+                  <circle cx="28" cy="56" r="1.2" fill="#cbd5e1"/>
+                  <circle cx="96" cy="64" r="1.3" fill="#fde68a"/>
+                  <path d="M0 90 Q34 74 68 88 T120 84 L120 120 L0 120 Z" fill="#17223e"/>
+                  <path d="M0 102 Q42 88 82 102 T120 98 L120 120 L0 120 Z" fill="#0d1326"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">العشاء</div>
+                <div class="vakit-sub">4 ركعات فرض</div>
+              </div>
+            </button>
+          </div>
+
+
+        </section>
+
+        <section id="rekatView" class="view hidden" aria-label="اختيار الركعات">
+          <div class="rekat-panel">
+            <div id="rekatIcon" class="rekat-icon-circle" aria-hidden="true"></div>
+            <h2 id="rekatHeading" class="rekat-heading">الفجر</h2>
+            <p id="rekatSubheading" class="rekat-summary">تتكون من ركعتين سنة وركعتين فرض.</p>
+            <div id="rekatList" class="rekat-list"></div>
+          </div>
+        </section>
+
+        <section id="prayerView" class="view hidden" aria-label="مهارة الصلاة">
+          <div class="prayer-top-strip">
+            <span id="prayerContextChip" class="prayer-context-chip">الفجر · ركعتان سنة</span>
+            <div class="prayer-quick-actions">
+              <button id="stepListToggleBtn" class="chip-action-btn" type="button" aria-expanded="false">الخطوات</button>
+              <span id="stepMeta" class="chip-action-btn" style="cursor:default;pointer-events:none;">الخطوة 1 / 1</span>
+            </div>
+          </div>
+
+          <div class="progress-strip" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <div id="stepDrawer" class="step-drawer hidden" aria-label="قائمة الخطوات">
+            <div class="step-drawer-header">
+              <span class="step-drawer-title">خطوات الصلاة</span>
+              <button id="closeDrawerBtn" class="chip-action-btn" type="button">إغلاق</button>
+            </div>
+            <div id="stepDrawerList" style="display:flex;flex-direction:column;gap:var(--space-xs);"></div>
+          </div>
+
+          <div id="poseStage" class="pose-stage">
+            <div id="poseSvgWrap" class="pose-svg-wrap" aria-hidden="true"></div>
+            <div class="pose-info-col">
+              <span id="poseRekatTag" class="pose-rekat-tag">البداية</span>
+              <div id="poseTitle" class="pose-title">النية</div>
+              <div id="poseCue" class="pose-cue">يُستقبَل القبلة وتُعقَد النية بالقلب.</div>
+            </div>
+            <div class="step-timer-track">
+              <div id="stepTimerFill" class="step-timer-fill"></div>
+            </div>
+          </div>
+
+          <div id="stepBanner" class="step-banner">استحضار النية</div>
+
+          <div class="reading-stage">
+            <div id="arabicLine" class="arabic-text"></div>
+            <div id="transLine" class="trans-text"></div>
+            <div id="meaningLine" class="meaning-text"></div>
+          </div>
+
+          <div id="completeCard" class="complete-card hidden">
+            <div class="complete-title">اكتمل هذا القسم</div>
+            <p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">
+              يمكنك تسجيل الصلاة التي أديتها داخل التطبيق باستخدام رقمك الشخصي المكون من 10 أرقام، أو الإعادة من البداية، أو العودة إلى شاشة الصلوات.
+            </p>
+            <div style="display:flex;flex-direction:column;gap:var(--space-sm);align-items:center;width:100%;">
+              <button id="openNamazKayitBtn" class="btn-primary" type="button" style="width:100%;">
+                تسجيل صلاتي
+              </button>
+              <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;justify-content:center;width:100%;">
+                <button id="restartPrayerBtn" class="btn-secondary" type="button" style="flex:1;">الإعادة من البداية</button>
+                <button id="backToRekatBtn" class="btn-primary" type="button" style="flex:1;">العودة إلى الصلوات</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sartlarView" class="view hidden" aria-label="الوضوء وشروط الصلاة">
+          <div class="sartlar-tab-container">
+            <div class="sartlar-sub-tab-bar">
+              <button id="sartlarMainTabBilgiler" class="sartlar-main-tab-btn" type="button">
+                <span>معلومات مهمة</span>
+              </button>
+            </div>
+            <div class="sartlar-main-tab-bar">
+              <button id="sartlarMainTabAbdest" class="sartlar-main-tab-btn active" type="button">
+                <span>شروط الوضوء</span>
+              </button>
+              <button id="sartlarMainTabSartlar" class="sartlar-main-tab-btn" type="button">
+                <span>شروط الصلاة</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="sartlarAbdestContent">
+            <div id="abdestHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">الاستعداد قبل الصلاة</div>
+                <h2 class="abdest-header-title">كيف يُتوضأ؟</h2>
+                <p class="abdest-header-desc">قبل البدء بالوضوء تُعقَد النية ويُقال: «بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ». تُغسل الأعضاء بالترتيب بدءًا باليمين، مع الحرص على عدم الإسراف في الماء.</p>
+              </div>
+            </div>
+            <div id="abdestStepsList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarNamazContent" class="hidden">
+            <div id="sartlarHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">12 شرطًا وركنًا أساسيًا</div>
+                <h2 class="abdest-header-title">شروط الصلاة</h2>
+                <p class="abdest-header-desc">لكي تكون الصلاة صحيحة، هناك ستة شروط خارجية (للتحضير قبل البدء) وستة أركان داخلية يجب الالتزام بها أثناء أداء الصلاة.</p>
+              </div>
+            </div>
+            <div id="sartlarList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarBilgilerContent" class="hidden">
+            <div id="bilgilerHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">إرشادات وتنبيهات</div>
+                <h2 class="abdest-header-title">معلومات مهمة</h2>
+                <p class="abdest-header-desc">تحتوي هذه الصفحة على معلومات مهمة وأمور ينبغي الانتباه إليها في أحكام الوضوء والصلاة، ومن أبرزها:</p>
+              </div>
+            </div>
+
+            <div class="abdest-steps-list">
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">1</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">في السجود يجب أن تلامس بطون أصابع القدمين الأرض وأن تكون منصوبة.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">2</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">في السجود يجب أن تكون الجبهة مكشوفة وتلامس موضع السجود مباشرة.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">3</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">على النساء في الركوع والسجود، بخلاف الرجال، ألّا يباعدن بين مرفقيهن بل يضممنهما إلى أجسادهن.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-warning-box">
+              <div class="warning-title-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <span>ملاحظة مهمة</span>
+              </div>
+              <p>يمكن استخدام هذا التطبيق لأغراض التعليم والتدريب على الصلاة. فإذا أتقنتَ أداء الصلاة بمفردك، فلا ينبغي استخدام التطبيق كمرشد أثناء أداء الصلاة.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="egitimciView" class="view hidden" aria-label="دليل المربي وولي الأمر">
+          <div class="abdest-header-card">
+            <div>
+              <div class="abdest-header-kicker">نظام متابعة المربي وولي الأمر</div>
+              <h2 class="abdest-header-title">صفحة المربي وولي الأمر</h2>
+              <p class="abdest-header-desc">لا توجد كلمة مرور منفصلة لهذه الصفحة في هذا النظام. الرقم الشخصي المكون من 10 أرقام الممنوح للمستخدم لا يكون إلا لدى المستخدم ومن يشاركه إياه من معلم أو ولي أمر. بإدخال الرقم المكون من 10 أرقام أدناه يمكنك عرض الصلوات التي أداها الطالب أو الطفل وأوقاتها ونقاطها ومجموع النقاط، وإنشاء تقرير PDF.</p>
+            </div>
+            <div class="egitimci-avatar-badge" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="info-box attention-box" style="border-left:4px solid var(--primary);">
+            <span class="setting-label" style="color:var(--primary);">تنبيه</span>
+            <p style="margin:0;">يمكن لمن يؤدون الصلاة دون استخدام التطبيق أيضًا الانتقال مباشرةً إلى الخطوة الأخيرة من تبويب <strong>الخطوات</strong> في أي صفحة صلاة وتعبئة نموذج التسجيل لجمع النقاط. لذلك فإن تعبئة النموذج لا تعني بالضرورة أن الصلاة أُديت خطوة بخطوة بمساعدة التطبيق.</p>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">الاستعلام بالرقم المكون من 10 أرقام</span>
+            <p>أدخل الرقم الشخصي المكون من 10 أرقام للشخص الذي ترغب في متابعته.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="eduCodeInput">الرقم الشخصي المكون من 10 أرقام</label>
+                <div class="code-input-row">
+                  <input id="eduCodeInput" class="form-input" type="text" inputmode="numeric" maxlength="10" placeholder="مثال: 4829103756">
+                  <button id="eduSearchBtn" class="btn-primary" type="button" style="flex-shrink:0;padding:0 18px;">استعلام</button>
+                </div>
+              </div>
+            </div>
+            <div id="eduError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div id="eduReportCard" class="info-box hidden">
+            <div class="edu-report-header">
+              <div id="eduProfileSummary" style="min-width:0;display:flex;flex-direction:column;gap:2px;"></div>
+              <button id="eduPdfBtn" class="pdf-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>تحويل إلى PDF</span>
+              </button>
+            </div>
+            <div id="eduPdfStatus" class="status-toast" aria-live="polite"></div>
+            <div id="eduFilterTabs" class="edu-tabs-row" role="tablist" aria-label="تبويبات الصلوات"></div>
+            <div id="eduPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="تبويبات الصفحات"></div>
+            <div id="eduRecordsList" class="record-list"></div>
+            <div id="eduTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="vakitlerView" class="view hidden" aria-label="مواقيت الصلاة">
+          <div class="info-box">
+            <span class="setting-label">اختيار الموقع (الدولة / الولاية / المدينة / حول العالم)</span>
+            <p>يمكنك الاختيار من بين جميع الولايات الـ 81 والمناطق الـ 973 في تركيا، وكذلك جميع الدول والمدن حول العالم، أو العثور على أي منطقة فورًا عبر مربع البحث.</p>
+            <div class="vakit-search-wrap">
+              <label class="form-label" for="vakitSearchInput">بحث سريع عن الموقع حول العالم (الولاية / المنطقة / المدينة)</label>
+              <div class="vakit-search-row">
+                <input id="vakitSearchInput" class="form-input" type="search" placeholder="مثال: مكة، القاهرة، الرياض، إسطنبول...">
+                <button id="vakitSearchOnlineBtn" class="btn-secondary" type="button" style="flex-shrink:0;padding:0 12px;">البحث عالميًا</button>
+              </div>
+              <div id="vakitSearchStatus" class="vakit-search-status"></div>
+              <div id="vakitSearchResults" class="vakit-search-results hidden"></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="vakitCountrySelect">الدولة</label>
+                <select id="vakitCountrySelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitProvinceSelect">الولاية / المنطقة</label>
+                <select id="vakitProvinceSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitDistrictSelect">المدينة / الحي</label>
+                <select id="vakitDistrictSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitMethodSelect">معيار حساب المواقيت</label>
+                <select id="vakitMethodSelect" class="form-select"></select>
+              </div>
+            </div>
+            <div id="vakitTzPill" class="tz-meta-pill">المنطقة الزمنية: Europe/Istanbul</div>
+          </div>
+
+          <div class="info-box">
+            <div class="vakit-times-header">
+              <div>
+                <span class="setting-label" style="margin-bottom:2px;" id="vakitLocationHeading">مواقيت الصلاة اليومية</span>
+                <p id="vakitDateSub" style="margin:0;font-size:var(--label-size);"></p>
+              </div>
+            </div>
+            <div id="vakitTimesList" class="vakit-times-list"></div>
+          </div>
+        </section>
+
+        <section id="namazKayitView" class="view hidden" aria-label="تسجيل الصلاة بعد أدائها">
+          <div class="info-box">
+            <span class="setting-label">شاشة تسجيل الصلاة (بالرقم المكون من 10 أرقام)</span>
+            <p>اختر رقمك الشخصي المكون من 10 أرقام من القائمة المنسدلة وسجّل الصلاة التي أديتها. تُحسب النقاط وفق مواقيت الصلاة للموقع المحدد.</p>
+            <div id="kayitLocationBadge" class="tz-meta-pill">الموقع المحدد: -</div>
+            <div id="kayitRuleHint" class="tz-meta-pill" style="margin-top:6px;display:block;line-height:1.45;">جارٍ تحميل قواعد التسجيل...</div>
+            <div id="kayitSyncBadge" class="tz-meta-pill hidden" style="margin-top:6px;display:block;line-height:1.4;"></div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="kayitCodeSelect">الرقم الشخصي المكون من 10 أرقام (قائمة منسدلة)</label>
+                <div class="code-input-row">
+                  <select id="kayitCodeSelect" class="form-select" aria-label="الرقم الشخصي المكون من 10 أرقام" style="flex:1;min-width:0;">
+                    <option value="">اختر</option>
+                  </select>
+                  <button id="kayitUserDeleteBtn" class="btn-danger-outline" type="button" disabled aria-label="حذف المستخدم المحدد">حذف المستخدم</button>
+                </div>
+                <div id="kayitUserDeleteConfirmBox" class="delete-confirm-box hidden" role="alert">
+                  <div id="kayitUserDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+                  <div class="delete-confirm-actions">
+                    <button id="kayitUserDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">إلغاء</button>
+                    <button id="kayitUserDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">نعم، احذف</button>
+                  </div>
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="kayitVakitSelect">الصلاة المؤداة</label>
+                <select id="kayitVakitSelect" class="form-select">
+                  <option value="sabah">الفجر</option>
+                  <option value="ogle">الظهر</option>
+                  <option value="ikindi">العصر</option>
+                  <option value="aksam">المغرب</option>
+                  <option value="yatsi">العشاء</option>
+                </select>
+              </div>
+              <div class="two-col-row">
+                <div class="form-field">
+                  <label class="form-label" for="kayitDateInput">التاريخ (اليوم)</label>
+                  <input id="kayitDateInput" class="form-input" type="date" disabled aria-readonly="true" style="opacity:0.85;cursor:not-allowed;">
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="kayitTimeInput">الوقت</label>
+                  <input id="kayitTimeInput" class="form-input" type="time">
+                </div>
+              </div>
+              <button id="kayitSaveBtn" class="btn-primary" type="button" style="width:100%;">حفظ الصلاة واحتساب النقاط</button>
+            </div>
+            <div id="kayitSaveStatus" class="status-toast" aria-live="polite"></div>
+            <div id="kayitSaveError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">ليس لديك رقم مكون من 10 أرقام؟ (ملف جديد)</span>
+            <p>بإدخال الاسم الكامل وتاريخ الميلاد يمكنك الحصول على رقم فريد خاص بك مكون من 10 أرقام لإدخال البيانات والاستعلام.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="regFullNameInput">الاسم الكامل</label>
+                <input id="regFullNameInput" class="form-input" type="text" placeholder="مثال: أحمد محمد">
+              </div>
+              <div class="form-field">
+                <label class="form-label">تاريخ الميلاد (اليوم - الشهر - السنة)</label>
+                <div class="birth-row">
+                  <input id="regBirthDay" class="form-input" type="text" inputmode="numeric" maxlength="2" placeholder="اليوم" aria-label="يوم الميلاد">
+                  <select id="regBirthMonth" class="form-select" aria-label="شهر الميلاد">
+                    <option value="">الشهر</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                  </select>
+                  <input id="regBirthYear" class="form-input" type="text" inputmode="numeric" maxlength="4" placeholder="السنة" aria-label="سنة الميلاد">
+                </div>
+              </div>
+              <button id="regCreateBtn" class="btn-secondary" type="button" style="width:100%;">إنشاء رقم شخصي من 10 أرقام</button>
+            </div>
+            <div id="regError" class="error-toast" aria-live="polite"></div>
+            <div id="regResultBox" class="generated-code-box hidden">
+              <div style="font-size:var(--label-size);font-weight:600;color:var(--positive);">تم إنشاء رقمك الشخصي المكون من 10 أرقام</div>
+              <div id="regGeneratedCode" class="generated-code-value"></div>
+              <div style="font-size:var(--label-size);color:var(--on-surface-variant);">هذا الرقم هو رمز الدخول والاستعلام الخاص بك؛ شاركه فقط مع معلمك أو ولي أمرك.</div>
+              <div id="regSyncHint" class="hidden" style="font-size:var(--label-size);color:#b45309;margin-top:4px;"></div>
+              <button id="regCopyCodeBtn" class="btn-secondary" type="button" style="margin-top:8px;min-height:36px;padding:4px 14px;font-size:var(--label-size);">نسخ الرمز</button>
+            </div>
+          </div>
+
+          <div id="kayitReportCard" class="info-box hidden">
+            <span class="setting-label">سجلات الصلاة الشخصية</span>
+            <div id="kayitProfileSummary" class="profile-summary-bar"></div>
+            <div id="kayitRecordsActionBar" class="records-action-bar">
+              <div id="kayitSelectHint" style="font-size:0.74rem;color:var(--on-surface-variant);flex:1;">اضغط على السجل الذي تريد حذفه، ثم اضغط على زر "حذف".</div>
+              <button id="kayitDeleteBtn" class="btn-danger-outline" type="button" style="min-height:36px;padding:0 14px;">حذف</button>
+            </div>
+            <div id="kayitDeleteConfirmBox" class="delete-confirm-box hidden" role="alert" style="margin-top:0;margin-bottom:8px;">
+              <div id="kayitDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+              <div class="delete-confirm-actions">
+                <button id="kayitDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">إلغاء</button>
+                <button id="kayitDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">نعم، احذف</button>
+              </div>
+            </div>
+            <div id="kayitRecordStatus" class="status-toast" style="margin-top:0;margin-bottom:4px;" aria-live="polite"></div>
+            <div id="kayitRecordError" class="error-toast" style="margin-top:0;margin-bottom:4px;min-height:0;" aria-live="polite"></div>
+            <div id="kayitRecordsList" class="record-list"></div>
+            <div id="kayitPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="صفحات السجلات الشخصية" style="margin-top:8px;margin-bottom:4px;flex-wrap:wrap;"></div>
+            <div id="kayitTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="settingsView" class="view hidden" aria-label="الإعدادات">
+          <div class="info-box">
+            <span class="setting-label">لغة التطبيق / Language</span>
+            <p>اختر لغة التطبيق. عند تغيير اللغة ستواصل من الصفحة التي تتواجد فيها.</p>
+            <div class="pill-row" id="langRow"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">المظهر (السمة)</span>
+            <p>اختر الوضع الفاتح أو الوضع الداكن (الليلي).</p>
+            <div class="pill-row" id="themeRow">
+              <button class="pill-btn active" type="button" data-theme="light">الوضع الفاتح</button>
+              <button class="pill-btn" type="button" data-theme="dark">الوضع الليلي</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">اختيار الجنس</span>
+            <p>تُعرض رسومات هيئات الصلاة وفقًا للجنس الذي تختاره.</p>
+            <div class="pill-row" id="genderRow">
+              <button class="pill-btn active" type="button" data-gender="e">ذكر</button>
+              <button class="pill-btn" type="button" data-gender="k">أنثى</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">حجم الخط</span>
+            <p>اضبط حجم خطوط القراءة والمعنى والشرح.</p>
+            <div class="pill-row" id="fontScaleRow">
+              <button class="pill-btn" type="button" data-scale="0.9">صغير</button>
+              <button class="pill-btn active" type="button" data-scale="1">عادي</button>
+              <button class="pill-btn" type="button" data-scale="1.2">كبير</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">الدليل الصوتي</span>
+            <p>اختر القراءة الصوتية أو نغمة تنبيه هادئة عند الانتقال بين الخطوات.</p>
+            <div class="pill-row" id="audioModeRow">
+              <button class="pill-btn active" type="button" data-audio="voice">قراءة صوتية</button>
+              <button class="pill-btn" type="button" data-audio="chime">نغمة انتقال</button>
+              <button class="pill-btn" type="button" data-audio="silent">صامت</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">سرعة الانتقال التلقائي</span>
+            <p>حدد سرعة الانتقال إلى الخطوة التالية أثناء تفعيل زر التشغيل (▶).</p>
+            <div class="pill-row" id="speedSettingRow">
+              <button class="pill-btn" type="button" data-speed="0.75">0.75x</button>
+              <button class="pill-btn active" type="button" data-speed="1">1.0x</button>
+              <button class="pill-btn" type="button" data-speed="1.25">1.25x</button>
+              <button class="pill-btn" type="button" data-speed="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">طبقات العرض</span>
+            <p>اختر النصوص التي ترغب في عرضها على شاشة خطوات الصلاة.</p>
+            <div class="toggle-list">
+              <div class="toggle-row">
+                <span class="toggle-text">النص العربي</span>
+                <button id="toggleArabicBtn" class="switch-btn" type="button" role="switch" aria-checked="false" aria-label="إظهار النص العربي"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">القراءة العربية المشكولة</span>
+                <button id="toggleTransBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="إظهار القراءة العربية المشكولة"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">المعنى والشرح</span>
+                <button id="toggleMeaningBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="إظهار المعنى والشرح"><span class="switch-thumb"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">التقدم المحفوظ</span>
+            <p>يظهر إطار أخضر حول صورة كل صلاة تؤديها يوميًا في الشاشة الرئيسية. وتوضح هذه الإطارات الخضراء عدد الصلوات المؤداة في ذلك اليوم. يمكنك من هنا إعادة تعيين سجلات الصلوات المكتملة وتقدمك.</p>
+            <button id="resetProgressBtn" class="danger-btn" type="button">إعادة تعيين التقدم</button>
+            <div id="resetStatus" class="status-toast" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="playerBar" class="player-bar hidden">
+        <button id="speedBtn" class="player-mini-btn" type="button" aria-label="سرعة التشغيل">1.0x</button>
+        <button id="prevStepBtn" class="player-mini-btn" type="button" aria-label="الخطوة السابقة">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+        </button>
+        <button id="playToggleBtn" class="play-circle" type="button" aria-label="تشغيل أو إيقاف مؤقت">
+          <svg id="playIconSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <button id="nextStepBtn" class="player-mini-btn" type="button" aria-label="الخطوة التالية">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        </button>
+        <button id="fontCycleBtn" class="player-mini-btn" type="button" aria-label="تغيير حجم الخط">Aa</button>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+window.NAMAZ_I18N = {
+  "lang": "ar",
+  "locale": "ar",
+  "speechLang": "ar-SA",
+  "langSelectAria": "لغة التطبيق / Language",
+  "choosePlaceholder": "اختر",
+
+  "topbar": {
+    "homeEyebrow": "دليل خطوة بخطوة",
+    "homeTitle": "مهارة الصلاة",
+    "rekatEyebrowTpl": "وقت {sub}",
+    "rekatTitleTpl": "صلاة {name}",
+    "prayerEyebrowTpl": "صلاة {name}",
+    "sartlarEyebrow": "الشروط الأساسية والوضوء",
+    "sartlarTitle": "الوضوء وشروط الصلاة",
+    "egitimciEyebrow": "الإرشاد والمتابعة",
+    "egitimciTitle": "صفحة المربي",
+    "vakitlerEyebrow": "الموقع والمنطقة الزمنية",
+    "vakitlerTitle": "مواقيت الصلاة",
+    "kayitEyebrow": "المتابعة بالنقاط",
+    "kayitTitle": "شاشة تسجيل الصلاة",
+    "settingsEyebrow": "التفضيلات",
+    "settingsTitle": "إعدادات المظهر والصوت"
+  },
+
+  "texts": {
+    "tekbir": {
+      "trans": "اَللّٰهُ اَكْبَرُ",
+      "meaning": "الله أكبر من كل شيء."
+    },
+    "subhanekeParts": [
+      { "trans": "سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ", "meaning": "اللهم إني أنزهك عن كل نقص، وأسبحك حامدًا لك." },
+      { "trans": "وَتَبَارَكَ اسْمُكَ", "meaning": "وتعظم بركة اسمك." },
+      { "trans": "وَتَعَالٰى جَدُّكَ", "meaning": "وارتفعت عظمتك وجلالك." },
+      { "trans": "وَلَا اِلٰهَ غَيْرُكَ", "meaning": "ولا معبود بحق سواك." }
+    ],
+    "euzu": {
+      "trans": "أَعُوذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "meaning": "ألتجئ وأعتصم بالله من الشيطان المطرود من رحمته."
+    },
+    "besmele": {
+      "trans": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ",
+      "meaning": "أبدأ باسم الله ذي الرحمة الواسعة والرحيم بعباده."
+    },
+    "fatihaParts": [
+      { "trans": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ", "meaning": "الثناء الكامل والشكر خالصان لله رب جميع المخلوقات." },
+      { "trans": "اَلرَّحْمٰنِ الرَّحِيمِ", "meaning": "هو ذو الرحمة الواسعة والرحيم بالمؤمنين." },
+      { "trans": "مَالِكِ يَوْمِ الدِّينِ", "meaning": "هو المالك والمتصرف وحده في يوم الحساب والجزاء." },
+      { "trans": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِينُ", "meaning": "نخصك وحدك بالعبادة، ونطلب العون منك وحدك." },
+      { "trans": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ", "meaning": "أرشدنا وثبّتنا على الطريق القويم المستقيم؛" },
+      { "trans": "صِرَاطَ الَّذِينَ اَنْعَمْتَ عَلَيْهِمْ", "meaning": "طريق الذين أنعمت عليهم بالهداية والإيمان؛" },
+      { "trans": "غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ", "meaning": "غير طريق المغضوب عليهم ولا طريق الضالين عن الحق." },
+      { "trans": "اٰمِينَ", "meaning": "اللهم استجب دعاءنا وتقبله منا." }
+    ],
+    "kevserParts": [
+      { "trans": "اِنَّا اَعْطَيْنَاكَ الْكَوْثَرَ", "meaning": "إنا أعطيناك الخير الكثير ونهر الكوثر في الجنة." },
+      { "trans": "فَصَلِّ لِرَبِّكَ وَانْحَرْ", "meaning": "فأخلص لربك الصلاة واذبح الأضحية لوجهه." },
+      { "trans": "اِنَّ شَانِئَكَ هُوَ الْاَبْتَرُ", "meaning": "إن مبغضك هو المقطوع الأثر من كل خير." }
+    ],
+    "ihlasParts": [
+      { "trans": "قُلْ هُوَ اللّٰهُ اَحَدٌ", "meaning": "قل: هو الله الواحد الأحد لا شريك له." },
+      { "trans": "اَللّٰهُ الصَّمَدُ", "meaning": "الله المقصود في الحوائج، وكل ما سواه مفتقر إليه." },
+      { "trans": "لَمْ يَلِدْ وَلَمْ يُولَدْ", "meaning": "لم يكن له ولد ولم يولد من أحد." },
+      { "trans": "وَلَمْ يَكُنْ لَهُ كُفُوًا اَحَدٌ", "meaning": "وليس له مثيل ولا نظير ولا مكافئ أبدًا." }
+    ],
+    "ruku": {
+      "trans": "سُبْحَانَ رَبِّيَ الْعَظِيمِ (3 مرات)",
+      "meaning": "أنزّه ربي العظيم عن كل نقص وعيب."
+    },
+    "kavme": {
+      "trans": "سَمِعَ اللّٰهُ لِمَنْ حَمِدَهُ ۝ رَبَّنَا لَكَ الْحَمْدُ",
+      "meaning": "استجاب الله لمن حمده وأثنى عليه. ربنا لك وحدك الحمد."
+    },
+    "secde": {
+      "trans": "سُبْحَانَ رَبِّيَ الْاَعْلٰى (3 مرات)",
+      "meaning": "أنزّه ربي الأعلى عن كل نقص وعيب."
+    },
+    "celse": {
+      "trans": "اَللّٰهُ اَكْبَرُ (جلسة قصيرة بين السجدتين)",
+      "meaning": "يُرفع الرأس من السجود ويُجلس بمقدار تسبيحة، ثم يُنتقل إلى السجدة الثانية."
+    },
+    "tahiyyatParts": [
+      { "trans": "اَلتَّحِيَّاتُ لِلّٰهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ", "meaning": "جميع العبادات القولية والبدنية والمالية خالصة لله." },
+      { "trans": "اَلسَّلَامُ عَلَيْكَ اَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ", "meaning": "السلام عليك أيها النبي ورحمة الله وبركاته." },
+      { "trans": "اَلسَّلَامُ عَلَيْنَا وَعَلٰى عِبَادِ اللّٰهِ الصَّالِحِينَ", "meaning": "السلام علينا وعلى جميع عباد الله الصالحين." },
+      { "trans": "اَشْهَدُ اَنْ لَا اِلٰهَ اِلَّا اللّٰهُ", "meaning": "أشهد وأقرّ أن لا معبود بحق إلا الله." },
+      { "trans": "وَاَشْهَدُ اَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", "meaning": "وأشهد أن محمدًا عبده ورسوله." }
+    ],
+    "salliParts": [
+      { "trans": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ", "meaning": "اللهم ارحم وعظّم محمدًا وآل محمد وأمته." },
+      { "trans": "كَمَا صَلَّيْتَ عَلٰى اِبْرَاهِيمَ وَعَلٰى اٰلِ اِبْرَاهِيمَ", "meaning": "كما رحمتَ وعظّمتَ إبراهيم وآل إبراهيم." },
+      { "trans": "اِنَّكَ حَمِيدٌ مَجِيدٌ", "meaning": "إنك مستحق لكل حمد وذو مجد وعظمة." }
+    ],
+    "barikParts": [
+      { "trans": "اَللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى اٰلِ مُحَمَّدٍ", "meaning": "اللهم أنزل بركتك وخيرك على محمد وآل محمد." },
+      { "trans": "كَمَا بَارَكْتَ عَلٰى اِبْرَاهِيمَ وَعَلٰى اٰلِ اِبْرَاهِيمَ", "meaning": "كما أنزلتَ بركتك على إبراهيم وآل إبراهيم." },
+      { "trans": "اِنَّكَ حَمِيدٌ مَجِيدٌ", "meaning": "إنك مستحق لكل حمد وذو مجد وعظمة." }
+    ],
+    "selamSag": {
+      "trans": "اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ (يمينًا)",
+      "meaning": "يُلتفَت بالرأس نحو الكتف الأيمن ويُسلَّم: سلام الله ورحمته عليكم."
+    },
+    "selamSol": {
+      "trans": "اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ (يسارًا)",
+      "meaning": "يُلتفَت بالرأس نحو الكتف الأيسر ويُسلَّم: سلام الله ورحمته عليكم."
+    }
+  },
+
+  "vakitler": {
+    "sabah": {
+      "name": "الفجر",
+      "sub": "صلاة الفجر",
+      "summary": "صلاة الفرض ركعتان.",
+      "rekatLabel": "ركعتان فرض",
+      "niyet": "نويت أن أصلي فرض صلاة الفجر لهذا اليوم ابتغاء مرضاة الله."
+    },
+    "ogle": {
+      "name": "الظهر",
+      "sub": "صلاة الظهر",
+      "summary": "صلاة الفرض 4 ركعات.",
+      "rekatLabel": "4 ركعات فرض",
+      "niyet": "نويت أن أصلي فرض صلاة الظهر لهذا اليوم ابتغاء مرضاة الله."
+    },
+    "ikindi": {
+      "name": "العصر",
+      "sub": "صلاة العصر",
+      "summary": "صلاة الفرض 4 ركعات.",
+      "rekatLabel": "4 ركعات فرض",
+      "niyet": "نويت أن أصلي فرض صلاة العصر لهذا اليوم ابتغاء مرضاة الله."
+    },
+    "aksam": {
+      "name": "المغرب",
+      "sub": "صلاة المغرب",
+      "summary": "صلاة الفرض 3 ركعات.",
+      "rekatLabel": "3 ركعات فرض",
+      "niyet": "نويت أن أصلي فرض صلاة المغرب لهذا اليوم ابتغاء مرضاة الله."
+    },
+    "yatsi": {
+      "name": "العشاء",
+      "sub": "صلاة العشاء",
+      "summary": "صلاة الفرض 4 ركعات.",
+      "rekatLabel": "4 ركعات فرض",
+      "niyet": "نويت أن أصلي فرض صلاة العشاء لهذا اليوم ابتغاء مرضاة الله."
+    }
+  },
+
+  "abdestSteps": [
+    {
+      "title": "النية والتسمية",
+      "farz": false,
+      "badge": "سنة",
+      "desc": "تُعقَد النية بقول: «نويت الوضوء ابتغاء مرضاة الله» ثم يُقال: «بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ»."
+    },
+    {
+      "title": "غسل اليدين إلى الرسغين",
+      "farz": false,
+      "badge": "سنة",
+      "desc": "تُغسل اليدان إلى الرسغين ثلاث مرات مع تخليل ما بين الأصابع."
+    },
+    {
+      "title": "المضمضة (إدخال الماء في الفم)",
+      "farz": false,
+      "badge": "سنة",
+      "desc": "يؤخذ الماء بالكف اليمنى إلى الفم ويُتمضمض ثلاث مرات."
+    },
+    {
+      "title": "الاستنشاق (إدخال الماء في الأنف)",
+      "farz": false,
+      "badge": "سنة",
+      "desc": "يُستنشق الماء باليد اليمنى في الأنف ثلاث مرات ويُستنثر باليد اليسرى."
+    },
+    {
+      "title": "غسل الوجه",
+      "farz": true,
+      "badge": "فرض",
+      "desc": "يُغسل الوجه ثلاث مرات من أعلى الجبهة إلى أسفل الذقن ومن شحمة الأذن إلى شحمة الأذن الأخرى. (في المذهب الشافعي يجب استحضار نية الوضوء عند غسل الوجه أيضًا.)"
+    },
+    {
+      "title": "غسل اليدين إلى المرفقين",
+      "farz": true,
+      "badge": "فرض",
+      "desc": "تُغسل اليد اليمنى ثم اليسرى مع المرفقين ثلاث مرات دون ترك أي موضع جاف."
+    },
+    {
+      "title": "مسح الرأس",
+      "farz": true,
+      "badge": "فرض",
+      "desc": "يُمسح ربع الرأس على الأقل باليدين المبللتين."
+    },
+    {
+      "title": "مسح الأذنين والرقبة",
+      "farz": false,
+      "badge": "سنة",
+      "desc": "يُمسح داخل الأذنين بالخنصرين، وخلفهما بالإبهامين، والرقبة بظاهر الكفين."
+    },
+    {
+      "title": "غسل القدمين مع الكعبين",
+      "farz": true,
+      "badge": "فرض",
+      "desc": "تُغسل القدم اليمنى ثم اليسرى ثلاث مرات مع الكعبين بدءًا بتخليل ما بين الأصابع."
+    }
+  ],
+
+  "sartlar": {
+    "disTitle": "الشروط الستة الخارجية (شروط التحضير)",
+    "icTitle": "الأركان الستة الداخلية (أركان الصلاة)",
+    "dis": [
+      {
+        "name": "الطهارة من الحدث",
+        "desc": "التطهر بالوضوء أو الغسل من الحدث الأصغر أو الأكبر كالجنابة."
+      },
+      {
+        "name": "الطهارة من النجاسة",
+        "desc": "أن يكون موضع الصلاة والبدن والثياب طاهرة من النجاسات والأقذار الظاهرة."
+      },
+      {
+        "name": "ستر العورة",
+        "desc": "تغطية أجزاء البدن التي يجب سترها شرعًا أثناء الصلاة."
+      },
+      {
+        "name": "استقبال القبلة",
+        "desc": "التوجه نحو الكعبة المشرفة في مكة المكرمة (القبلة) عند أداء الصلاة."
+      },
+      {
+        "name": "دخول الوقت",
+        "desc": "أداء كل صلاة بعد دخول وقتها المحدد شرعًا."
+      },
+      {
+        "name": "النية",
+        "desc": "القصد القلبي لتعيين الصلاة المراد أداؤها والتوجه بها ابتغاء مرضاة الله."
+      }
+    ],
+    "ic": [
+      {
+        "name": "تكبيرة الإحرام",
+        "desc": "الدخول في الصلاة بالتكبير الافتتاحي بقول «الله أكبر»."
+      },
+      {
+        "name": "القيام",
+        "desc": "الوقوف في الصلاة لمن كان قادرًا على ذلك."
+      },
+      {
+        "name": "القراءة",
+        "desc": "قراءة سورة الفاتحة وما تيسر من القرآن الكريم أثناء القيام."
+      },
+      {
+        "name": "الركوع",
+        "desc": "الانحناء من الظهر حتى تصل اليدان إلى الركبتين والاطمئنان فيه قليلًا."
+      },
+      {
+        "name": "السجود",
+        "desc": "وضع الجبهة والأنف والكفين والركبتين وأطراف القدمين على الأرض خضوعًا وتذللًا لله."
+      },
+      {
+        "name": "القعدة الأخيرة",
+        "desc": "الجلوس في آخر الصلاة بمقدار قراءة التشهد."
+      }
+    ]
+  },
+
+  "poseMeta": {
+    "niyet": { "title": "النية", "cue": "يُستقبَل القبلة وتُعقَد النية بالقلب." },
+    "tekbir": { "title": "تكبيرة الإحرام", "cue": "تُرفع اليدان ويُكبَّر للدخول في الصلاة." },
+    "kiyam": { "title": "القيام", "cue": "تُوضَع اليدان معقودتين حال الوقوف وتُقرأ القراءة." },
+    "ruku": { "title": "الركوع", "cue": "يُحنى الظهر مستويًا وتُوضَع اليدان على الركبتين." },
+    "kavme": { "title": "القومة (الاعتدال)", "cue": "يُعتدل قائمًا باستقامة تامة بعد الركوع." },
+    "secde": { "title": "السجود", "cue": "تُوضَع الجبهة والأنف والكفان والركبتان والقدمان على الأرض." },
+    "celse": { "title": "الجلسة (بين السجدتين)", "cue": "يُجلس لفترة قصيرة بين السجدتين." },
+    "oturus": { "title": "الجلوس (القعدة)", "cue": "يُجلس على الركبتين وتُوضَع اليدان على الفخذين والركبتين." },
+    "selam_sag": { "title": "السلام يمينًا", "cue": "يُلتفَت بالرأس نحو الكتف الأيمن ويُسلَّم." },
+    "selam_sol": { "title": "السلام يسارًا", "cue": "يُلتفَت بالرأس نحو الكتف الأيسر ويُسلَّم." }
+  },
+
+  "steps": {
+    "prepLabel": "الاستعداد",
+    "niyetBanner": "استحضار النية",
+    "niyetMeaning": "يُستقبَل القبلة وتُعقَد النية بالقلب للصلاة المراد أداؤها.",
+    "startLabel": "البداية",
+    "iftitahBanner": "تكبيرة الإحرام",
+    "rekatLabelTpl": "الركعة {r}",
+    "subhaneke": "دعاء الاستفتاح (سبحانك)",
+    "euzu": "الاستعاذة",
+    "besmele": "البسملة",
+    "fatiha": "سورة الفاتحة",
+    "kevser": "سورة الكوثر",
+    "ihlas": "سورة الإخلاص",
+    "rukuTekbir": "تكبيرة الانتقال إلى الركوع",
+    "rukuTekbirMeaning": "يُهوى إلى الركوع قائلًا: الله أكبر (الله أكبر من كل شيء).",
+    "ruku": "الركوع",
+    "kavme": "الاعتدال من الركوع (القومة)",
+    "secde1Tekbir": "تكبيرة الهوي إلى السجدة الأولى",
+    "secde1TekbirMeaning": "يُهوى إلى السجود قائلًا: الله أكبر (الله أكبر من كل شيء).",
+    "secde1": "السجدة الأولى",
+    "celseTekbir": "تكبيرة الجلسة بين السجدتين",
+    "celseTekbirMeaning": "يُرفع الرأس من السجود قائلًا: الله أكبر (الله أكبر من كل شيء)، ويُجلس قليلًا بين السجدتين.",
+    "secde2Tekbir": "تكبيرة الهوي إلى السجدة الثانية",
+    "secde2TekbirMeaning": "يُهوى إلى السجدة الثانية قائلًا: الله أكبر (الله أكبر من كل شيء).",
+    "secde2": "السجدة الثانية",
+    "rekat2End": "نهاية الركعة الثانية",
+    "firstSitTekbir": "تكبيرة القعدة الأولى",
+    "sitTekbirMeaning": "عند الانتقال إلى الجلوس يُقال: «الله أكبر» (الله أكبر من كل شيء).",
+    "firstSitTahiyyat": "القعدة الأولى · التشهد",
+    "lastSitLabel": "القعدة الأخيرة",
+    "lastSitTekbir": "تكبيرة القعدة الأخيرة",
+    "lastSitTahiyyat": "القعدة الأخيرة · التشهد",
+    "salli": "الصلاة الإبراهيمية (اللهم صلِّ)",
+    "barik": "الصلاة الإبراهيمية (اللهم بارك)",
+    "finishLabel": "الختام",
+    "selamSag": "السلام يمينًا",
+    "selamSol": "السلام يسارًا",
+    "standNextLabelTpl": "القيام إلى الركعة {r}",
+    "standNextTekbirTpl": "تكبيرة القيام إلى الركعة {r}",
+    "standNextMeaningTpl": "يُنهض من السجود إلى الركعة {r} قائلًا: «الله أكبر» (الله أكبر من كل شيء).",
+    "stand3Label": "القيام إلى الركعة الثالثة",
+    "stand3Tekbir": "تكبيرة القيام إلى الركعة الثالثة",
+    "stand3Meaning": "يُنهض من القعدة الأولى إلى الركعة الثالثة قائلًا: «الله أكبر» (الله أكبر من كل شيء)."
+  },
+
+  "methodShort": {
+    "DIYANET": "ديانت",
+    "MWL": "رابطة العالم الإسلامي",
+    "ISNA": "ISNA",
+    "UMM_AL_QURA": "أم القرى",
+    "EGYPTIAN": "مصر",
+    "KARACHI": "كراتشي",
+    "SINGAPORE": "سنغافورة",
+    "DUBAI": "دبي",
+    "KUWAIT": "الكويت",
+    "QATAR": "قطر",
+    "TEHRAN": "طهران"
+  },
+
+  "methodFull": {
+    "AUTO": "تلقائي (حسب المنطقة)",
+    "DIYANET": "رئاسة الشؤون الدينية التركية (ديانت)",
+    "MWL": "رابطة العالم الإسلامي (MWL)",
+    "ISNA": "الجمعية الإسلامية لأمريكا الشمالية (ISNA)",
+    "UMM_AL_QURA": "أم القرى (مكة المكرمة)",
+    "EGYPTIAN": "الهيئة المصرية العامة للمساحة",
+    "KARACHI": "جامعة العلوم الإسلامية بكراتشي",
+    "SINGAPORE": "سنغافورة / ماليزيا (MUIS)",
+    "DUBAI": "دبي / الإمارات",
+    "KUWAIT": "الكويت",
+    "QATAR": "قطر",
+    "TEHRAN": "طهران"
+  },
+
+  "timeRows": {
+    "imsak": "الإمساك (الفجر)",
+    "gunes": "الشروق",
+    "ogle": "الظهر",
+    "ikindi": "العصر",
+    "aksam": "المغرب",
+    "yatsi": "العشاء",
+    "nextBadge": "التالي"
+  },
+
+  "vakitLabels": {
+    "sabah": "الفجر",
+    "ogle": "الظهر",
+    "ikindi": "العصر",
+    "aksam": "المغرب",
+    "yatsi": "العشاء"
+  },
+
+  "statusLabels": {
+    "on_time_30": "في وقتها",
+    "in_time": "بعد 30 د+",
+    "qada": "قضاء"
+  },
+
+  "ui": {
+    "progressPillTpl": "{done} / {total} فرائض",
+    "stepMetaTpl": "الخطوة {idx} / {total}",
+    "playAria": "تشغيل",
+    "pauseAria": "إيقاف مؤقت",
+    "audioVoice": "صوتي",
+    "audioChime": "تنبيه",
+    "audioSilent": "صامت",
+    "genderMalePill": "للذكور",
+    "genderFemalePill": "للإناث",
+    "copiedBtn": "تم النسخ ✓",
+    "copyBtn": "نسخ الرمز",
+    "resetConfirmBtn": "اضغط مرة أخرى للتأكيد",
+    "resetBtn": "إعادة تعيين التقدم",
+    "resetDone": "تمت إعادة تعيين جميع التقدم المحفوظ.",
+    "offlineFoundTpl": "تم العثور على {n} موقع (الفهرس دون إنترنت). للبلدات الأصغر اضغط على \"البحث عالميًا\".",
+    "offlineNotFound": "لم يتم العثور على تطابق في الفهرس المحفوظ. يمكنك البحث عبر الإنترنت باستخدام \"البحث عالميًا\".",
+    "searchMinChars": "أدخل حرفين على الأقل للبحث.",
+    "searchingOnline": "جارٍ البحث حول العالم...",
+    "onlineFoundTpl": "تم العثور على {n} نتيجة حول العالم:",
+    "onlineNotFound": "تعذر الحصول على نتائج عبر الإنترنت أو لم يوجد تطابق. تحقق من اتصالك بالإنترنت.",
+    "searchError": "حدث خطأ أثناء البحث.",
+    "selectedLocTpl": "الموقع المحدد: {prov} / {dist}",
+    "selectedCustomLocTpl": "تم الاختيار من المواقع العالمية: {prov} / {dist}",
+    "tzPillTpl": "المنطقة الزمنية: {tz} · المعيار: {method}",
+    "localTimeTpl": "الوقت المحلي: {hm}",
+    "syncOfflineTpl": "الوضع دون إنترنت: هناك {n} سجل في الذاكرة المحلية بانتظار المزامنة. سيُرفع تلقائيًا إلى السحابة عند عودة الاتصال.",
+    "syncPendingTpl": "بانتظار المزامنة السحابية ({n} سجل). سيُرفع تلقائيًا عند توفر الاتصال بالإنترنت.",
+    "syncSuccess": "تمت مزامنة جميع السجلات المحلية المعلقة مع السحابة بنجاح ✓",
+    "optLoggedTpl": "{base} (تم التسجيل اليوم)",
+    "optActiveTpl": "{base} (الوقت الحالي)",
+    "optQadaTpl": "{base} (قضاء · الوقت السابق)",
+    "optClosedTpl": "{base} (مغلق)",
+    "eligBeforeFajr": "قبل وقت الفجر لم تبدأ صلوات اليوم بعد؛ ولا يمكن التسجيل لأيام سابقة أو لأوقات قادمة.",
+    "eligActivePartTpl": "الوقت الحالي: {vakit}",
+    "eligQadaPartTpl": "القضاء (للوقت السابق فقط): {vakit}",
+    "eligRuleSuffixTpl": "{parts}. لا يُقبل التسجيل لأيام سابقة أو قادمة أو لأوقات أقدم أو تالية، ولا يُسمح بتسجيل الوقت نفسه مرتين.",
+    "eligLoggedTodayTpl": " المسجّل اليوم: {list}.",
+    "kayitLocBadgeTpl": "الموقع المحدد: {prov} / {dist} ({tz})",
+    "errInvalidName": "يرجى إدخال اسم كامل صالح.",
+    "errBirthFormat": "يرجى إدخال تاريخ الميلاد بالأرقام: اليوم (رقمان)، الشهر (رقمان)، والسنة (4 أرقام).",
+    "errBridgeUnavailable": "تعذر الوصول إلى جسر بيانات التطبيق.",
+    "errInvalidBirth": "يرجى إدخال تاريخ ميلاد صالح.",
+    "errProfileCreate": "تعذر إنشاء الملف الشخصي. يرجى التحقق من البيانات.",
+    "regOfflineHint": "تم الحفظ دون إنترنت؛ وسيُرفع تلقائيًا إلى السحابة عند توفر الاتصال.",
+    "errRegisterGeneric": "حدث خطأ أثناء التسجيل.",
+    "errSelectCode": "يرجى اختيار رقمك الشخصي المكون من 10 أرقام من القائمة المنسدلة.",
+    "errSelectCodeFirst": "يرجى أولًا اختيار رقمك الشخصي المكون من 10 أرقام من القائمة المنسدلة.",
+    "errCloudUnavailable": "تعذر الوصول إلى قاعدة البيانات السحابية. تحقق من اتصالك بالإنترنت.",
+    "errCodeRecordsNotFound": "لم يتم العثور على سجلات لهذا الرقم المكون من 10 أرقام.",
+    "errDateTimeRequired": "يرجى تحديد التاريخ والوقت.",
+    "savingStatus": "جارٍ الحفظ...",
+    "errCodeNotFound": "لم يتم العثور على الرقم المكون من 10 أرقام. يمكنك إنشاء رقم جديد أدناه أولًا.",
+    "errDuplicatePrayer": "تم تسجيل هذا الوقت اليوم بالفعل؛ لا يُقبل إدخال ثانٍ لنفس الوقت.",
+    "errPastDate": "لا يُقبل تسجيل صلوات الأمس والأيام السابقة.",
+    "errFutureDate": "لا يمكن تسجيل صلاة لتاريخ مستقبلي.",
+    "errFutureTime": "لا يمكن تسجيل صلاة لوقت مستقبلي.",
+    "errFuturePrayer": "لا يمكن تسجيل الصلوات التالية التي لم يدخل وقتها بعد.",
+    "errOldQada": "القضاء متاح فقط للصلاة السابقة مباشرةً للوقت الحالي؛ ولا تُقبل الأوقات الأقدم.",
+    "errBeforeStart": "لا يمكن أن يكون الوقت المختار قبل بداية وقت هذه الصلاة.",
+    "errInvalidDateTime": "يرجى إدخال تاريخ ووقت صالحين.",
+    "errCloudConnect": "تعذر الاتصال بقاعدة البيانات السحابية. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.",
+    "errSaveGeneric": "تعذر حفظ الصلاة. يرجى التحقق من البيانات.",
+    "savedCloudTpl": "تم حفظ صلاة {vakit} ورفعها إلى السحابة ({status}: +{score} نقطة). مجموع النقاط: {total}",
+    "savedLocalTpl": "تم حفظ صلاة {vakit} في الذاكرة المحلية ({status}: +{score} نقطة). مجموع النقاط: {total}. ستُرسل تلقائيًا إلى السحابة عند توفر الاتصال بالإنترنت.",
+    "errSaveException": "حدث خطأ أثناء الحفظ.",
+    "errPickUserToDelete": "يرجى أولًا اختيار المستخدم الذي تريد حذفه من قائمة \"اختر\".",
+    "errNoUsersToDelete": "لا يوجد مستخدمون مسجلون للحذف في النظام.",
+    "confirmDeleteUserTpl": "أنت على وشك إزالة المستخدم {label} من القائمة المحلية على هذا الجهاز فقط (تبقى سجلات الخادم محفوظة). هل أنت متأكد؟",
+    "deletingUserStatus": "جارٍ إزالة المستخدم من القائمة المحلية...",
+    "errDeleteUserFailed": "تعذر حذف المستخدم.",
+    "deletedUserDoneTpl": "تمت إزالة المستخدم {label} من القائمة المحلية. بقيت البيانات محفوظة على الخادم؛ وإذا أنشأت مستخدمًا جديدًا فسيُمنح رقمًا جديدًا من 10 أرقام.",
+    "errDeleteUserException": "حدث خطأ أثناء حذف المستخدم.",
+    "errPickRecordToDelete": "يرجى الضغط أدناه لاختيار سجل الصلاة الذي تريد حذفه.",
+    "confirmDeleteRecordTpl": "هل تريد حذف السجل {date} · {vakit} · {time} ({score} نقطة) نهائيًا؟",
+    "deletingRecordStatus": "جارٍ حذف السجل...",
+    "errCloudPermDenied": "رُفضت صلاحية الحذف من السحابة. يرجى مراجعة قواعد Firestore.",
+    "errDeleteRecordFailed": "تعذر حذف السجل.",
+    "deletedRecordCloudTpl": "تم حذف سجل {date} · {vakit} من الجهاز ومن السحابة.",
+    "deletedRecordLocalTpl": "تم حذف سجل {date} · {vakit} محليًا. وسيُحذف من السحابة أيضًا عند توفر الاتصال بالإنترنت.",
+    "errDeleteRecordException": "حدث خطأ أثناء حذف السجل.",
+    "profileMetaTpl": "تاريخ الميلاد: {birth} · الرمز: {code}",
+    "noRecordsYet": "لا توجد سجلات صلاة بعد.",
+    "localPendingBadge": "⏳ محلي",
+    "ptsShortTpl": "{score} ن",
+    "pageAriaTpl": "صفحة {n}",
+    "totalScoreLeftTpl": "مجموع النقاط ({n} صلاة)",
+    "totalScoreRightTpl": "{score} نقطة",
+    "errEnterFullCode": "يرجى إدخال الرقم الشخصي المكون من 10 أرقام كاملًا.",
+    "errUserNotFound": "لم يتم العثور على مستخدم بهذا الرقم المكون من 10 أرقام.",
+    "errQueryException": "حدث خطأ أثناء الاستعلام.",
+    "tabAllTpl": "الكل ({n})",
+    "tabPageTpl": "تبويب {n}",
+    "noRecordsInTab": "لا توجد سجلات صلاة في هذا التبويب.",
+    "tabScoreLeftTpl": "التبويب: {tabScore} نقطة · المجموع العام",
+    "pdfNotReady": "منشئ ملفات PDF غير جاهز.",
+    "pdfPreparing": "جارٍ تجهيز ملف PDF...",
+    "pdfCreated": "تم إنشاء تقرير PDF.",
+    "errCloudUserNotFound": "لم يتم العثور على مستخدم بهذا الرقم المكون من 10 أرقام في السحابة.",
+    "errPdfCreate": "تعذر إنشاء ملف PDF.",
+    "errPdfException": "حدث خطأ أثناء إنشاء ملف PDF."
+  }
+};
+  </script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore-compat.js"></script>
+  <script src="../locations_data.js"></script>
+  <script src="../namaz-web-bridge.js"></script>
+  <script src="app-engine.js"></script>
+</body>
+</html>

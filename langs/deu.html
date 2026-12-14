@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Gebetspraxis – Schritt-für-Schritt-Anleitung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="app" id="appRoot">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="backBtn" class="icon-btn hidden" type="button" aria-label="Zurück">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <span id="topbarEyebrow" class="topbar-eyebrow">Schritt-für-Schritt-Anleitung</span>
+            <h1 id="topbarTitle" class="topbar-title">Gebetspraxis</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="topVakitlerBtn" class="icon-btn" type="button" aria-label="Gebetszeiten" title="Gebetszeiten">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+          </button>
+          <button id="topEgitimciBtn" class="icon-btn" type="button" aria-label="Lehrkräfte- & Elternseite" title="Lehrkräfte- & Elternseite">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="12" rx="1.8" fill="#10b981" stroke="#065f46" stroke-width="1.6"/>
+              <path d="M7 10h6M7 13h4" stroke="#ecfdf5" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M8 16l-2 4M16 16l2 4M12 16v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button id="topSartlarBtn" class="icon-btn" type="button" aria-label="Wudu und Voraussetzungen des Gebets" title="Wudu und Voraussetzungen des Gebets">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7.5C4 6.7 4.7 6 5.5 6H12v9H5.5C4.7 15 4 14.3 4 13.5v-6z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M20 7.5C20 6.7 19.3 6 18.5 6H12v9h6.5c.8 0 1.5-.7 1.5-1.5v-6z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M7 19l5-4 5 4" stroke="#78350f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="Einstellungen" title="Einstellungen">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <section id="homeView" class="view" aria-label="Gebetszeit auswählen">
+          <div class="home-intro">
+            <div>
+              <h2 class="home-heading">Gebetszeit wählen</h2>
+              <p class="home-lede">Damit Menschen jeden Alters das Gebet leicht verrichten können…</p>
+            </div>
+            <span id="homeProgressPill" class="progress-pill">0 / 5 Fard</span>
+          </div>
+
+          <button id="resumeBanner" class="resume-banner hidden" type="button">
+            <div>
+              <span class="resume-label">Zuletzt geöffnet</span>
+              <span id="resumeTitle" class="resume-title"></span>
+            </div>
+            <span class="resume-cta">Weiter ›</span>
+          </button>
+
+          <div class="vakit-grid">
+            <button class="vakit-card" type="button" data-vakit="sabah">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gSabah" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3b537d"/>
+                      <stop offset="50%" stop-color="#a291a8"/>
+                      <stop offset="82%" stop-color="#f2cba8"/>
+                      <stop offset="100%" stop-color="#fae4c4"/>
+                    </linearGradient>
+                    <radialGradient id="sSabah" cx="50%" cy="82%" r="36%">
+                      <stop offset="0%" stop-color="#fffef5"/>
+                      <stop offset="45%" stop-color="#fde39b" stop-opacity="0.85"/>
+                      <stop offset="100%" stop-color="#f5ba88" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gSabah)"/>
+                  <circle cx="60" cy="94" r="38" fill="url(#sSabah)"/>
+                  <circle cx="60" cy="96" r="14" fill="#fffdf0"/>
+                  <path d="M0 98 Q30 88 60 96 T120 94 L120 120 L0 120 Z" fill="#c7b8a8" opacity="0.55"/>
+                  <path d="M0 106 Q38 98 74 106 T120 104 L120 120 L0 120 Z" fill="#9d9087" opacity="0.65"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Fadschr (Morgen)</div>
+                <div class="vakit-sub">2 Rakʿa Fard</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ogle">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gOgle" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#b8d9eb"/>
+                      <stop offset="60%" stop-color="#e5f0ea"/>
+                      <stop offset="100%" stop-color="#f9edd2"/>
+                    </linearGradient>
+                    <radialGradient id="sOgle" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#fff6b8"/>
+                      <stop offset="55%" stop-color="#f6cc52"/>
+                      <stop offset="100%" stop-color="#f6cc52" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gOgle)"/>
+                  <circle cx="74" cy="36" r="24" fill="url(#sOgle)"/>
+                  <circle cx="74" cy="36" r="10.5" fill="#ffd95a"/>
+                  <path d="M12 48 Q26 40 42 46 Q52 42 60 48 L12 48 Z" fill="#ffffff" opacity="0.72"/>
+                  <path d="M72 68 Q86 60 100 66 Q110 62 118 68 L72 68 Z" fill="#ffffff" opacity="0.65"/>
+                  <path d="M0 90 Q28 70 58 88 T120 82 L120 120 L0 120 Z" fill="#e6cf9f"/>
+                  <path d="M0 102 Q44 86 82 104 T120 98 L120 120 L0 120 Z" fill="#d3b479"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Dhuhr (Mittag)</div>
+                <div class="vakit-sub">4 Rakʿa Fard</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ikindi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gIkindi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#879da8"/>
+                      <stop offset="45%" stop-color="#e9b26a"/>
+                      <stop offset="100%" stop-color="#f7c873"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gIkindi)"/>
+                  <polygon points="78,34 14,92 38,98" fill="#ffe6a3" opacity="0.28"/>
+                  <polygon points="78,34 46,98 72,102" fill="#ffe6a3" opacity="0.22"/>
+                  <circle cx="78" cy="34" r="11" fill="#fff1b0"/>
+                  <path d="M8 52 Q24 42 42 50 Q56 44 68 54 L8 54 Z" fill="#f9d89c" opacity="0.6"/>
+                  <path d="M0 88 Q32 72 62 88 T120 82 L120 120 L0 120 Z" fill="#d48446"/>
+                  <path d="M0 100 Q40 84 78 100 T120 96 L120 120 L0 120 Z" fill="#9c4e2b"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Asr (Nachmittag)</div>
+                <div class="vakit-sub">4 Rakʿa Fard</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="aksam">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gAksam" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6b5c82"/>
+                      <stop offset="45%" stop-color="#d26c68"/>
+                      <stop offset="85%" stop-color="#f59e56"/>
+                      <stop offset="100%" stop-color="#f7b963"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gAksam)"/>
+                  <circle cx="60" cy="72" r="18" fill="#ffd27d" opacity="0.45"/>
+                  <circle cx="60" cy="72" r="11.5" fill="#ffb84d"/>
+                  <path d="M0 80 Q28 68 58 80 T120 76 L120 120 L0 120 Z" fill="#a85354" opacity="0.72"/>
+                  <path d="M0 94 Q38 82 74 96 T120 92 L120 120 L0 120 Z" fill="#63324b" opacity="0.88"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Maghrib (Abend)</div>
+                <div class="vakit-sub">3 Rakʿa Fard</div>
+              </div>
+            </button>
+
+            <button class="vakit-card yatsi" type="button" data-vakit="yatsi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gYatsi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#111830"/>
+                      <stop offset="60%" stop-color="#1e294b"/>
+                      <stop offset="100%" stop-color="#2c3a63"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gYatsi)"/>
+                  <path d="M40 24 A13 13 0 1 0 54 44 A10.5 10.5 0 1 1 40 24 Z" fill="#fcd34d"/>
+                  <circle cx="76" cy="28" r="1.4" fill="#fde68a"/>
+                  <circle cx="90" cy="44" r="1.2" fill="#e2e8f0"/>
+                  <circle cx="66" cy="50" r="1.1" fill="#fde68a"/>
+                  <circle cx="28" cy="56" r="1.2" fill="#cbd5e1"/>
+                  <circle cx="96" cy="64" r="1.3" fill="#fde68a"/>
+                  <path d="M0 90 Q34 74 68 88 T120 84 L120 120 L0 120 Z" fill="#17223e"/>
+                  <path d="M0 102 Q42 88 82 102 T120 98 L120 120 L0 120 Z" fill="#0d1326"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">Ischa (Nacht)</div>
+                <div class="vakit-sub">4 Rakʿa Fard</div>
+              </div>
+            </button>
+          </div>
+
+
+        </section>
+
+        <section id="rekatView" class="view hidden" aria-label="Rakʿa-Auswahl">
+          <div class="rekat-panel">
+            <div id="rekatIcon" class="rekat-icon-circle" aria-hidden="true"></div>
+            <h2 id="rekatHeading" class="rekat-heading">Fadschr</h2>
+            <p id="rekatSubheading" class="rekat-summary">Besteht aus 2 Rakʿa Sunna und 2 Rakʿa Fard.</p>
+            <div id="rekatList" class="rekat-list"></div>
+          </div>
+        </section>
+
+        <section id="prayerView" class="view hidden" aria-label="Gebetspraxis">
+          <div class="prayer-top-strip">
+            <span id="prayerContextChip" class="prayer-context-chip">Fadschr · 2 Rakʿa Fard</span>
+            <div class="prayer-quick-actions">
+              <button id="stepListToggleBtn" class="chip-action-btn" type="button" aria-expanded="false">Schritte</button>
+              <span id="stepMeta" class="chip-action-btn" style="cursor:default;pointer-events:none;">Schritt 1 / 1</span>
+            </div>
+          </div>
+
+          <div class="progress-strip" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <div id="stepDrawer" class="step-drawer hidden" aria-label="Schrittliste">
+            <div class="step-drawer-header">
+              <span class="step-drawer-title">Gebetsschritte</span>
+              <button id="closeDrawerBtn" class="chip-action-btn" type="button">Schließen</button>
+            </div>
+            <div id="stepDrawerList" style="display:flex;flex-direction:column;gap:var(--space-xs);"></div>
+          </div>
+
+          <div id="poseStage" class="pose-stage">
+            <div id="poseSvgWrap" class="pose-svg-wrap" aria-hidden="true"></div>
+            <div class="pose-info-col">
+              <span id="poseRekatTag" class="pose-rekat-tag">Beginn</span>
+              <div id="poseTitle" class="pose-title">Absicht (Niyya)</div>
+              <div id="poseCue" class="pose-cue">Man wendet sich zur Qibla und fasst im Herzen die Absicht.</div>
+            </div>
+            <div class="step-timer-track">
+              <div id="stepTimerFill" class="step-timer-fill"></div>
+            </div>
+          </div>
+
+          <div id="stepBanner" class="step-banner">Absicht fassen</div>
+
+          <div class="reading-stage">
+            <div id="arabicLine" class="arabic-text"></div>
+            <div id="transLine" class="trans-text"></div>
+            <div id="meaningLine" class="meaning-text"></div>
+          </div>
+
+          <div id="completeCard" class="complete-card hidden">
+            <div class="complete-title">Dieser Abschnitt ist abgeschlossen</div>
+            <p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">
+              Sie können das verrichtete Gebet mit Ihrem 10-stelligen persönlichen Code in der App speichern, von vorne wiederholen oder zur Übersicht der Gebetszeiten zurückkehren.
+            </p>
+            <div style="display:flex;flex-direction:column;gap:var(--space-sm);align-items:center;width:100%;">
+              <button id="openNamazKayitBtn" class="btn-primary" type="button" style="width:100%;">
+                Mein Gebet speichern
+              </button>
+              <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;justify-content:center;width:100%;">
+                <button id="restartPrayerBtn" class="btn-secondary" type="button" style="flex:1;">Von vorne wiederholen</button>
+                <button id="backToRekatBtn" class="btn-primary" type="button" style="flex:1;">Zu den Gebetszeiten</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sartlarView" class="view hidden" aria-label="Wudu und Voraussetzungen des Gebets">
+          <div class="sartlar-tab-container">
+            <div class="sartlar-sub-tab-bar">
+              <button id="sartlarMainTabBilgiler" class="sartlar-main-tab-btn" type="button">
+                <span>Wichtige Hinweise</span>
+              </button>
+            </div>
+            <div class="sartlar-main-tab-bar">
+              <button id="sartlarMainTabAbdest" class="sartlar-main-tab-btn active" type="button">
+                <span>Gebetswaschung (Wudu)</span>
+              </button>
+              <button id="sartlarMainTabSartlar" class="sartlar-main-tab-btn" type="button">
+                <span>Voraussetzungen des Gebets</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="sartlarAbdestContent">
+            <div id="abdestHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">VORBEREITUNG VOR DEM GEBET</div>
+                <h2 class="abdest-header-title">Wie verrichtet man den Wudu?</h2>
+                <p class="abdest-header-desc">Vor Beginn der Gebetswaschung (Wudu) fasst man die Absicht und spricht „Bismi llāhi r-raḥmāni r-raḥīm“. Die Körperteile werden der Reihe nach von rechts beginnend gewaschen; dabei achtet man darauf, kein Wasser zu verschwenden.</p>
+              </div>
+            </div>
+            <div id="abdestStepsList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarNamazContent" class="hidden">
+            <div id="sartlarHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">12 GRUNDVORAUSSETZUNGEN UND SÄULEN</div>
+                <h2 class="abdest-header-title">Voraussetzungen des Gebets</h2>
+                <p class="abdest-header-desc">Damit das Gebet gültig ist, gibt es sechs vorbereitende Bedingungen (äußere Voraussetzungen), die vor Beginn erfüllt sein müssen, sowie sechs Säulen (innere Voraussetzungen), die während des Gebets einzuhalten sind.</p>
+              </div>
+            </div>
+            <div id="sartlarList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarBilgilerContent" class="hidden">
+            <div id="bilgilerHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">LEITFADEN UND HINWEISE</div>
+                <h2 class="abdest-header-title">Wichtige Hinweise</h2>
+                <p class="abdest-header-desc">Auf dieser Seite finden Sie wichtige Informationen und Punkte, die bei der Gebetswaschung (Wudu) und beim Gebet zu beachten sind. Dazu gehören insbesondere:</p>
+              </div>
+            </div>
+
+            <div class="abdest-steps-list">
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">1</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Bei der Niederwerfung (Sudschud) müssen die Unterseiten der Zehen den Boden berühren und aufgestellt sein.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">2</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Bei der Niederwerfung (Sudschud) muss die Stirn frei sein und direkt die Gebetsstelle berühren.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">3</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">Frauen sollten bei der Verbeugung (Ruku) und bei der Niederwerfung (Sudschud) im Gegensatz zu Männern ihre Ellbogen nicht zur Seite abspreizen, sondern nah am Körper halten.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-warning-box">
+              <div class="warning-title-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <span>Wichtiger Hinweis</span>
+              </div>
+              <p>Diese Gebets-App dient Bildungs- und Lernzwecken. Sobald Sie das Gebet selbstständig verrichten können, sollten Sie die App während des eigentlichen Gebets nicht mehr als Anleitung verwenden.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="egitimciView" class="view hidden" aria-label="Leitfaden für Lehrkräfte und Eltern">
+          <div class="abdest-header-card">
+            <div>
+              <div class="abdest-header-kicker">BEGLEITSYSTEM FÜR LEHRKRÄFTE &amp; ELTERN</div>
+              <h2 class="abdest-header-title">Lehrkräfte- und Elternseite</h2>
+              <p class="abdest-header-desc">In diesem System gibt es kein separates Seitenpasswort. Die dem Nutzer zugewiesene 10-stellige persönliche Nummer ist nur dem Nutzer selbst sowie der Lehrkraft oder den Eltern bekannt, mit denen er sie teilt. Durch Eingabe dieser 10-stelligen Nummer unten können Sie die verrichteten Gebete, Uhrzeiten, Punkte und die Gesamtpunktzahl Ihres Schülers bzw. Kindes einsehen und einen PDF-Bericht erstellen.</p>
+            </div>
+            <div class="egitimci-avatar-badge" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="info-box attention-box" style="border-left:4px solid var(--primary);">
+            <span class="setting-label" style="color:var(--primary);">Achtung</span>
+            <p style="margin:0;">Auch Personen, die ihr Gebet ohne die App verrichten, können auf einer beliebigen Gebetsseite über den Tab <strong>Schritte</strong> direkt zum letzten Schritt springen und das Speicherformular ausfüllen, um Punkte zu sammeln. Das Ausfüllen des Formulars bedeutet daher nicht automatisch, dass das Gebet Schritt für Schritt mit der App verrichtet wurde.</p>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Abfrage per 10-stelliger Nummer</span>
+            <p>Geben Sie die 10-stellige persönliche Nummer der Person ein, deren Fortschritt Sie verfolgen möchten.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="eduCodeInput">10-stellige persönliche Nummer</label>
+                <div class="code-input-row">
+                  <input id="eduCodeInput" class="form-input" type="text" inputmode="numeric" maxlength="10" placeholder="z. B. 4829103756">
+                  <button id="eduSearchBtn" class="btn-primary" type="button" style="flex-shrink:0;padding:0 18px;">Abfragen</button>
+                </div>
+              </div>
+            </div>
+            <div id="eduError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div id="eduReportCard" class="info-box hidden">
+            <div class="edu-report-header">
+              <div id="eduProfileSummary" style="min-width:0;display:flex;flex-direction:column;gap:2px;"></div>
+              <button id="eduPdfBtn" class="pdf-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>Als PDF speichern</span>
+              </button>
+            </div>
+            <div id="eduPdfStatus" class="status-toast" aria-live="polite"></div>
+            <div id="eduFilterTabs" class="edu-tabs-row" role="tablist" aria-label="Gebets-Tabs"></div>
+            <div id="eduPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="Seiten-Tabs"></div>
+            <div id="eduRecordsList" class="record-list"></div>
+            <div id="eduTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="vakitlerView" class="view hidden" aria-label="Gebetszeiten">
+          <div class="info-box">
+            <span class="setting-label">Standortauswahl (Land / Region / Stadt / Weltweit)</span>
+            <p>Sie können aus allen 81 Provinzen und 973 Bezirken der Türkei sowie allen Ländern und Städten weltweit wählen oder über das Suchfeld jeden gewünschten Ort sofort finden.</p>
+            <div class="vakit-search-wrap">
+              <label class="form-label" for="vakitSearchInput">Weltweite Schnellsuche nach Standort (Provinz / Bezirk / Stadt)</label>
+              <div class="vakit-search-row">
+                <input id="vakitSearchInput" class="form-input" type="search" placeholder="z. B. Berlin, Wien, Zürich, Makkah, Istanbul…">
+                <button id="vakitSearchOnlineBtn" class="btn-secondary" type="button" style="flex-shrink:0;padding:0 12px;">Weltweit suchen</button>
+              </div>
+              <div id="vakitSearchStatus" class="vakit-search-status"></div>
+              <div id="vakitSearchResults" class="vakit-search-results hidden"></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="vakitCountrySelect">Land</label>
+                <select id="vakitCountrySelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitProvinceSelect">Bundesland / Region</label>
+                <select id="vakitProvinceSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitDistrictSelect">Bezirk / Stadt</label>
+                <select id="vakitDistrictSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitMethodSelect">Berechnungsmethode</label>
+                <select id="vakitMethodSelect" class="form-select"></select>
+              </div>
+            </div>
+            <div id="vakitTzPill" class="tz-meta-pill">Zeitzone: Europe/Berlin</div>
+          </div>
+
+          <div class="info-box">
+            <div class="vakit-times-header">
+              <div>
+                <span class="setting-label" style="margin-bottom:2px;" id="vakitLocationHeading">Tägliche Gebetszeiten</span>
+                <p id="vakitDateSub" style="margin:0;font-size:var(--label-size);"></p>
+              </div>
+            </div>
+            <div id="vakitTimesList" class="vakit-times-list"></div>
+          </div>
+        </section>
+
+        <section id="namazKayitView" class="view hidden" aria-label="Gebetserfassung">
+          <div class="info-box">
+            <span class="setting-label">Gebetserfassung (mit 10-stelligem Code)</span>
+            <p>Wählen Sie Ihre 10-stellige persönliche Nummer aus dem Auswahlmenü, um Ihr verrichtetes Gebet einzutragen. Die Punkte werden anhand der Gebetszeiten Ihres gewählten Standorts berechnet.</p>
+            <div id="kayitLocationBadge" class="tz-meta-pill">Gewählter Standort: -</div>
+            <div id="kayitRuleHint" class="tz-meta-pill" style="margin-top:6px;display:block;line-height:1.45;">Erfassungsregeln werden geladen…</div>
+            <div id="kayitSyncBadge" class="tz-meta-pill hidden" style="margin-top:6px;display:block;line-height:1.4;"></div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="kayitCodeSelect">10-stellige persönliche Nummer (Auswahlmenü)</label>
+                <div class="code-input-row">
+                  <select id="kayitCodeSelect" class="form-select" aria-label="10-stellige persönliche Nummer" style="flex:1;min-width:0;">
+                    <option value="">Auswählen</option>
+                  </select>
+                  <button id="kayitUserDeleteBtn" class="btn-danger-outline" type="button" disabled aria-label="Ausgewählten Nutzer entfernen">Nutzer löschen</button>
+                </div>
+                <div id="kayitUserDeleteConfirmBox" class="delete-confirm-box hidden" role="alert">
+                  <div id="kayitUserDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+                  <div class="delete-confirm-actions">
+                    <button id="kayitUserDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">Abbrechen</button>
+                    <button id="kayitUserDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">Ja, löschen</button>
+                  </div>
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="kayitVakitSelect">Verrichtetes Gebet</label>
+                <select id="kayitVakitSelect" class="form-select">
+                  <option value="sabah">Fadschr (Morgengebet)</option>
+                  <option value="ogle">Dhuhr (Mittagsgebet)</option>
+                  <option value="ikindi">Asr (Nachmittagsgebet)</option>
+                  <option value="aksam">Maghrib (Abendgebet)</option>
+                  <option value="yatsi">Ischa (Nachtgebet)</option>
+                </select>
+              </div>
+              <div class="two-col-row">
+                <div class="form-field">
+                  <label class="form-label" for="kayitDateInput">Datum (Heute)</label>
+                  <input id="kayitDateInput" class="form-input" type="date" disabled aria-readonly="true" style="opacity:0.85;cursor:not-allowed;">
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="kayitTimeInput">Uhrzeit</label>
+                  <input id="kayitTimeInput" class="form-input" type="time">
+                </div>
+              </div>
+              <button id="kayitSaveBtn" class="btn-primary" type="button" style="width:100%;">Gebet speichern &amp; Punkte erhalten</button>
+            </div>
+            <div id="kayitSaveStatus" class="status-toast" aria-live="polite"></div>
+            <div id="kayitSaveError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Noch keine 10-stellige Nummer? (Neues Profil)</span>
+            <p>Geben Sie Ihren Vor- und Nachnamen sowie Ihr Geburtsdatum ein, um Ihre persönliche, eindeutige 10-stellige Eingabe- und Abfragenummer zu erhalten.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="regFullNameInput">Vor- und Nachname</label>
+                <input id="regFullNameInput" class="form-input" type="text" placeholder="z. B. Yusuf Demir">
+              </div>
+              <div class="form-field">
+                <label class="form-label">Geburtsdatum (Tag - Monat - Jahr)</label>
+                <div class="birth-row">
+                  <input id="regBirthDay" class="form-input" type="text" inputmode="numeric" maxlength="2" placeholder="Tag" aria-label="Geburtstag">
+                  <select id="regBirthMonth" class="form-select" aria-label="Geburtsmonat">
+                    <option value="">Monat</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                  </select>
+                  <input id="regBirthYear" class="form-input" type="text" inputmode="numeric" maxlength="4" placeholder="Jahr" aria-label="Geburtsjahr">
+                </div>
+              </div>
+              <button id="regCreateBtn" class="btn-secondary" type="button" style="width:100%;">10-stellige persönliche Nummer erstellen</button>
+            </div>
+            <div id="regError" class="error-toast" aria-live="polite"></div>
+            <div id="regResultBox" class="generated-code-box hidden">
+              <div style="font-size:var(--label-size);font-weight:600;color:var(--positive);">Ihre 10-stellige persönliche Nummer wurde erstellt</div>
+              <div id="regGeneratedCode" class="generated-code-value"></div>
+              <div style="font-size:var(--label-size);color:var(--on-surface-variant);">Diese Nummer ist Ihr persönlicher Schlüssel zur Eingabe und Abfrage; teilen Sie sie nur mit Ihrer Lehrkraft oder Ihren Eltern.</div>
+              <div id="regSyncHint" class="hidden" style="font-size:var(--label-size);color:#b45309;margin-top:4px;"></div>
+              <button id="regCopyCodeBtn" class="btn-secondary" type="button" style="margin-top:8px;min-height:36px;padding:4px 14px;font-size:var(--label-size);">Code kopieren</button>
+            </div>
+          </div>
+
+          <div id="kayitReportCard" class="info-box hidden">
+            <span class="setting-label">Persönliche Gebetseinträge</span>
+            <div id="kayitProfileSummary" class="profile-summary-bar"></div>
+            <div id="kayitRecordsActionBar" class="records-action-bar">
+              <div id="kayitSelectHint" style="font-size:0.74rem;color:var(--on-surface-variant);flex:1;">Tippen Sie auf den Eintrag, den Sie löschen möchten, und drücken Sie anschließend auf „Löschen“.</div>
+              <button id="kayitDeleteBtn" class="btn-danger-outline" type="button" style="min-height:36px;padding:0 14px;">Löschen</button>
+            </div>
+            <div id="kayitDeleteConfirmBox" class="delete-confirm-box hidden" role="alert" style="margin-top:0;margin-bottom:8px;">
+              <div id="kayitDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+              <div class="delete-confirm-actions">
+                <button id="kayitDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">Abbrechen</button>
+                <button id="kayitDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">Ja, löschen</button>
+              </div>
+            </div>
+            <div id="kayitRecordStatus" class="status-toast" style="margin-top:0;margin-bottom:4px;" aria-live="polite"></div>
+            <div id="kayitRecordError" class="error-toast" style="margin-top:0;margin-bottom:4px;min-height:0;" aria-live="polite"></div>
+            <div id="kayitRecordsList" class="record-list"></div>
+            <div id="kayitPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="Persönliche Eintragsseiten" style="margin-top:8px;margin-bottom:4px;flex-wrap:wrap;"></div>
+            <div id="kayitTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="settingsView" class="view hidden" aria-label="Einstellungen">
+          <div class="info-box">
+            <span class="setting-label">App-Sprache / Language</span>
+            <p>Wählen Sie die Sprache der App. Nach dem Sprachwechsel bleiben Sie auf Ihrer aktuellen Seite.</p>
+            <div class="pill-row" id="langRow"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">DESIGN (DARSTELLUNG)</span>
+            <p>Wählen Sie zwischen dem hellen Design und dem Dunkelmodus (Nachtmodus).</p>
+            <div class="pill-row" id="themeRow">
+              <button class="pill-btn active" type="button" data-theme="light">Heller Modus</button>
+              <button class="pill-btn" type="button" data-theme="dark">Nachtmodus</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">GESCHLECHT WÄHLEN</span>
+            <p>Die Abbildungen der Gebetshaltungen werden entsprechend Ihrer Auswahl angezeigt.</p>
+            <div class="pill-row" id="genderRow">
+              <button class="pill-btn active" type="button" data-gender="e">Männlich</button>
+              <button class="pill-btn" type="button" data-gender="k">Weiblich</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Schriftgröße</span>
+            <p>Passen Sie die Schriftgröße der Aussprache- und Bedeutungszeilen an.</p>
+            <div class="pill-row" id="fontScaleRow">
+              <button class="pill-btn" type="button" data-scale="0.9">Klein</button>
+              <button class="pill-btn active" type="button" data-scale="1">Normal</button>
+              <button class="pill-btn" type="button" data-scale="1.2">Groß</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Audio-Begleitung</span>
+            <p>Wählen Sie zwischen Sprachausgabe oder einem sanften Signalton bei Schrittwechseln.</p>
+            <div class="pill-row" id="audioModeRow">
+              <button class="pill-btn active" type="button" data-audio="voice">Sprachausgabe</button>
+              <button class="pill-btn" type="button" data-audio="chime">Signalton</button>
+              <button class="pill-btn" type="button" data-audio="silent">Stumm</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Automatische Wiedergabegeschwindigkeit</span>
+            <p>Legen Sie fest, wie schnell bei aktivierter Wiedergabe (▶) zum nächsten Schritt gewechselt wird.</p>
+            <div class="pill-row" id="speedSettingRow">
+              <button class="pill-btn" type="button" data-speed="0.75">0.75x</button>
+              <button class="pill-btn active" type="button" data-speed="1">1.0x</button>
+              <button class="pill-btn" type="button" data-speed="1.25">1.25x</button>
+              <button class="pill-btn" type="button" data-speed="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Anzeige-Ebenen</span>
+            <p>Wählen Sie aus, welche Textzeilen in der Gebetsansicht angezeigt werden sollen.</p>
+            <div class="toggle-list">
+              <div class="toggle-row">
+                <span class="toggle-text">Arabische Schrift</span>
+                <button id="toggleArabicBtn" class="switch-btn" type="button" role="switch" aria-checked="false" aria-label="Arabische Schrift anzeigen"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">Aussprache (Umschrift)</span>
+                <button id="toggleTransBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="Aussprache anzeigen"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">Deutsche Bedeutung</span>
+                <button id="toggleMeaningBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="Deutsche Bedeutung anzeigen"><span class="switch-thumb"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">Gespeicherter Fortschritt</span>
+            <p>Für jedes heute verrichtete Gebet erscheint auf der Startseite eine grüne Umrandung um das jeweilige Bild. Diese grünen Rahmen zeigen an, wie viele Gebete an diesem Tag verrichtet wurden. Hier können Sie Ihre abgeschlossenen Gebetsmarkierungen und Ihren Fortschritt zurücksetzen.</p>
+            <button id="resetProgressBtn" class="danger-btn" type="button">Fortschritt zurücksetzen</button>
+            <div id="resetStatus" class="status-toast" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="playerBar" class="player-bar hidden">
+        <button id="speedBtn" class="player-mini-btn" type="button" aria-label="Wiedergabegeschwindigkeit">1.0x</button>
+        <button id="prevStepBtn" class="player-mini-btn" type="button" aria-label="Vorheriger Schritt">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+        </button>
+        <button id="playToggleBtn" class="play-circle" type="button" aria-label="Abspielen oder Pausieren">
+          <svg id="playIconSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <button id="nextStepBtn" class="player-mini-btn" type="button" aria-label="Nächster Schritt">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        </button>
+        <button id="fontCycleBtn" class="player-mini-btn" type="button" aria-label="Schriftgröße ändern">Aa</button>
+      </footer>
+    </div>
+  </div>
+<script>
+window.NAMAZ_I18N = {
+  lang: "de",
+  locale: "de-DE",
+  speechLang: "de-DE",
+  langSelectAria: "App-Sprache / Language",
+  choosePlaceholder: "Auswählen",
+
+  topbar: {
+    homeEyebrow: "Schritt-für-Schritt-Anleitung",
+    homeTitle: "Gebetspraxis",
+    rekatEyebrowTpl: "Gebetszeit · {sub}",
+    rekatTitleTpl: "{name}-Gebet",
+    prayerEyebrowTpl: "{name}-Gebet",
+    sartlarEyebrow: "Grundlagen und Wudu",
+    sartlarTitle: "Wudu und Voraussetzungen des Gebets",
+    egitimciEyebrow: "Begleitung und Übersicht",
+    egitimciTitle: "Lehrkräfte- & Elternseite",
+    vakitlerEyebrow: "Standort und Zeitzone",
+    vakitlerTitle: "Gebetszeiten",
+    kayitEyebrow: "Fortschritt mit Punkten",
+    kayitTitle: "Gebetserfassung",
+    settingsEyebrow: "Einstellungen",
+    settingsTitle: "Darstellung und Audio"
+  },
+
+  texts: {
+    tekbir: {
+      trans: "Allāhu Akbar",
+      meaning: "Allah ist am größten."
+    },
+    subhanekeParts: [
+      { trans: "Subḥānaka llāhumma wa bi-ḥamdik", meaning: "O Allah! Du bist frei von jedem Mangel, ich preise Dich mit Deinem Lob." },
+      { trans: "Wa tabāraka smuk", meaning: "Gesegnet ist Dein Name." },
+      { trans: "Wa taʿālā dschadduk", meaning: "Erhaben ist Deine Majestät." },
+      { trans: "Wa lā ilāha ghairuk", meaning: "Und es gibt keine Gottheit außer Dir." }
+    ],
+    euzu: {
+      trans: "Aʿūḏu bi-llāhi mina sch-schaiṭāni r-radschīm",
+      meaning: "Ich suche Zuflucht bei Allah vor dem verstoßenen Satan."
+    },
+    besmele: {
+      trans: "Bismi llāhi r-raḥmāni r-raḥīm",
+      meaning: "Im Namen Allahs, des Allerbarmers, des Barmherzigen."
+    },
+    fatihaParts: [
+      { trans: "Al-ḥamdu li-llāhi rabbi l-ʿālamīn", meaning: "Alles Lob gebührt Allah, dem Herrn der Welten." },
+      { trans: "Ar-raḥmāni r-raḥīm", meaning: "Er ist der Allerbarmer, der Barmherzige." },
+      { trans: "Māliki yaumi d-dīn", meaning: "Der Herrscher am Tag der Abrechnung und Vergeltung." },
+      { trans: "Iyyāka naʿbudu wa iyyāka nastaʿīn", meaning: "Dir allein dienen wir, und Dich allein bitten wir um Hilfe." },
+      { trans: "Ihdinā ṣ-ṣirāṭa l-mustaqīm", meaning: "Leite uns den geraden Weg;" },
+      { trans: "Ṣirāṭa llaḏīna anʿamta ʿalaihim", meaning: "den Weg derer, denen Du Gnade erwiesen hast;" },
+      { trans: "Ghairi l-maghḍūbi ʿalaihim wa lā ḍ-ḍāllīn", meaning: "nicht den Weg derer, die Deinen Zorn erregt haben, und nicht der Irregehenden." },
+      { trans: "Āmīn", meaning: "Unser Herr, erhöre unser Bittgebet." }
+    ],
+    kevserParts: [
+      { trans: "Innā aʿṭaināka l-kauṯar", meaning: "Wahrlich, Wir haben dir den Kauthar gegeben." },
+      { trans: "Fa-ṣalli li-rabbika wanḥar", meaning: "So bete zu deinem Herrn und bringe ein Opfer dar." },
+      { trans: "Inna schāniʾaka huwa l-abtar", meaning: "Wahrlich, der dich hasst, er ist es, dem die Nachkommenschaft abgeschnitten ist." }
+    ],
+    ihlasParts: [
+      { trans: "Qul huwa llāhu aḥad", meaning: "Sprich: Er ist Allah, ein Einziger." },
+      { trans: "Allāhu ṣ-ṣamad", meaning: "Allah ist As-Samad (alles ist auf Ihn angewiesen)." },
+      { trans: "Lam yalid wa lam yūlad", meaning: "Er hat nicht gezeugt und ist nicht gezeugt worden." },
+      { trans: "Wa lam yakun lahū kufuwan aḥad", meaning: "Und nichts ist Ihm ebenbürtig." }
+    ],
+    ruku: {
+      trans: "Subḥāna rabbiya l-ʿaẓīm (3-mal)",
+      meaning: "Mein erhabener Herr ist frei von jedem Mangel."
+    },
+    kavme: {
+      trans: "Samiʿa llāhu li-man ḥamidah. Rabbanā laka l-ḥamd.",
+      meaning: "Allah erhört den, der Ihn lobpreist. Unser Herr, Dir gebührt alles Lob."
+    },
+    secde: {
+      trans: "Subḥāna rabbiya l-aʿlā (3-mal)",
+      meaning: "Mein allerhöchster Herr ist frei von jedem Mangel."
+    },
+    celse: {
+      trans: "Allāhu Akbar (Kurzes Sitzen zwischen den zwei Niederwerfungen)",
+      meaning: "Man richtet sich aus der Niederwerfung auf, sitzt für die Dauer eines Tasbih und geht dann in die zweite Niederwerfung."
+    },
+    tahiyyatParts: [
+      { trans: "At-taḥiyyātu li-llāhi wa ṣ-ṣalawātu wa ṭ-ṭayyibāt", meaning: "Alle mündlichen, körperlichen und finanziellen Gottesdienste gebühren Allah." },
+      { trans: "As-salāmu ʿalaika ayyuhā n-nabiyyu wa raḥmatu llāhi wa barakātuh", meaning: "Friede sei auf dir, o Prophet, sowie Allahs Barmherzigkeit und Sein Segen." },
+      { trans: "As-salāmu ʿalainā wa ʿalā ʿibādi llāhi ṣ-ṣāliḥīn", meaning: "Friede sei auf uns und auf den rechtschaffenen Dienern Allahs." },
+      { trans: "Aschhadu an lā ilāha illā llāh", meaning: "Ich bezeuge, dass es keine Gottheit gibt außer Allah." },
+      { trans: "Wa aschhadu anna Muḥammadan ʿabduhū wa rasūluh", meaning: "Und ich bezeuge ebenso, dass Muhammad Sein Diener und Gesandter ist." }
+    ],
+    salliParts: [
+      { trans: "Allāhumma ṣalli ʿalā Muḥammadin wa ʿalā āli Muḥammad", meaning: "O Allah! Erweise Muhammad und der Gemeinschaft Muhammads Deine Barmherzigkeit," },
+      { trans: "Kamā ṣallaita ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm", meaning: "so wie Du Ibrahim und der Gemeinschaft Ibrahims Barmherzigkeit erwiesen hast." },
+      { trans: "Innaka ḥamīdun madschīd", meaning: "Wahrlich, Du bist des Lobes würdig und voller Herrlichkeit." }
+    ],
+    barikParts: [
+      { trans: "Allāhumma bārik ʿalā Muḥammadin wa ʿalā āli Muḥammad", meaning: "O Allah! Segne Muhammad und die Gemeinschaft Muhammads," },
+      { trans: "Kamā bārakta ʿalā Ibrāhīma wa ʿalā āli Ibrāhīm", meaning: "so wie Du Ibrahim und die Gemeinschaft Ibrahims gesegnet hast." },
+      { trans: "Innaka ḥamīdun madschīd", meaning: "Wahrlich, Du bist des Lobes würdig und voller Herrlichkeit." }
+    ],
+    selamSag: {
+      trans: "As-salāmu ʿalaikum wa raḥmatu llāh (Nach rechts)",
+      meaning: "Man dreht den Kopf zur rechten Schulter und spricht den Friedensgruß: Allahs Friede und Barmherzigkeit seien mit euch."
+    },
+    selamSol: {
+      trans: "As-salāmu ʿalaikum wa raḥmatu llāh (Nach links)",
+      meaning: "Man dreht den Kopf zur linken Schulter und spricht den Friedensgruß: Allahs Friede und Barmherzigkeit seien mit euch."
+    }
+  },
+
+  vakitler: {
+    sabah: { name: "Fadschr", sub: "Morgengebet", summary: "2 Rakʿa Fard-Pflichtgebet.", rekatLabel: "2 Rakʿa Fard", niyet: "Ich habe die Absicht gefasst, um Allahs Wohlgefallen willen das heutige Fard-Morgengebet (Fadschr) zu verrichten." },
+    ogle: { name: "Dhuhr", sub: "Mittagsgebet", summary: "4 Rakʿa Fard-Pflichtgebet.", rekatLabel: "4 Rakʿa Fard", niyet: "Ich habe die Absicht gefasst, um Allahs Wohlgefallen willen das heutige Fard-Mittagsgebet (Dhuhr) zu verrichten." },
+    ikindi: { name: "Asr", sub: "Nachmittagsgebet", summary: "4 Rakʿa Fard-Pflichtgebet.", rekatLabel: "4 Rakʿa Fard", niyet: "Ich habe die Absicht gefasst, um Allahs Wohlgefallen willen das heutige Fard-Nachmittagsgebet (Asr) zu verrichten." },
+    aksam: { name: "Maghrib", sub: "Abendgebet", summary: "3 Rakʿa Fard-Pflichtgebet.", rekatLabel: "3 Rakʿa Fard", niyet: "Ich habe die Absicht gefasst, um Allahs Wohlgefallen willen das heutige Fard-Abendgebet (Maghrib) zu verrichten." },
+    yatsi: { name: "Ischa", sub: "Nachtgebet", summary: "4 Rakʿa Fard-Pflichtgebet.", rekatLabel: "4 Rakʿa Fard", niyet: "Ich habe die Absicht gefasst, um Allahs Wohlgefallen willen das heutige Fard-Nachtgebet (Ischa) zu verrichten." }
+  },
+
+  abdestSteps: [
+    { title: "Absicht (Niyya) und Basmala", farz: false, badge: "Sunna", desc: "Man fasst die Absicht: „Ich habe die Absicht gefasst, um Allahs Wohlgefallen willen den Wudu zu verrichten“ und spricht „Bismi llāhi r-raḥmāni r-raḥīm“." },
+    { title: "Hände bis zu den Handgelenken waschen", farz: false, badge: "Sunna", desc: "Beide Hände werden unter gründlichem Waschen der Fingerzwischenräume dreimal bis zu den Handgelenken gewaschen." },
+    { title: "Mund ausspülen (Madmada)", farz: false, badge: "Sunna", desc: "Mit der rechten Hand wird dreimal Wasser in den Mund genommen und ausgespült." },
+    { title: "Nase reinigen (Istinschaq)", farz: false, badge: "Sunna", desc: "Mit der rechten Hand wird dreimal Wasser in die Nase gezogen und mit der linken Hand gereinigt." },
+    { title: "Gesicht waschen", farz: true, badge: "Fard", desc: "Das Gesicht wird vom Haaransatz an der Stirn bis unter das Kinn und von einem Ohrläppchen zum anderen dreimal gewaschen. (Nach der schafiitischen Rechtsschule muss die Absicht für den Wudu auch beim Waschen des Gesichts gefasst werden.)" },
+    { title: "Arme einschließlich der Ellbogen waschen", farz: true, badge: "Fard", desc: "Zuerst wird der rechte, dann der linke Arm einschließlich der Ellbogen jeweils dreimal gewaschen, sodass keine trockene Stelle bleibt." },
+    { title: "Über den Kopf streichen (Masah)", farz: true, badge: "Fard", desc: "Mit feuchten Händen wird über mindestens ein Viertel des Kopfes gestrichen." },
+    { title: "Über Ohren und Nacken streichen", farz: false, badge: "Sunna", desc: "Mit den kleinen Fingern wird das Innere der Ohren, mit den Daumen die Rückseite der Ohren und mit dem Handrücken der Nacken benetzt." },
+    { title: "Füße einschließlich der Knöchel waschen", farz: true, badge: "Fard", desc: "Zuerst wird der rechte, dann der linke Fuß – beginnend bei den Zehenzwischenräumen – einschließlich der Knöchel jeweils dreimal gewaschen." }
+  ],
+
+  sartlar: {
+    disTitle: "Die 6 äußeren Voraussetzungen (Vorbereitung)",
+    icTitle: "Die 6 inneren Voraussetzungen (Säulen des Gebets)",
+    dis: [
+      { name: "Reinheit von ritueller Unreinheit (Tahara min al-Hadath)", desc: "Reinigung von einem Zustand ritueller Unreinheit (wie fehlendem Wudu oder Dschanaba) durch Wudu oder Ghusl." },
+      { name: "Reinheit von sichtbarer Unreinheit (Tahara min an-Nadschasa)", desc: "Der Gebetsplatz, der Körper und die Kleidung müssen frei von sichtbarem Schmutz und ritueller Verunreinigung sein." },
+      { name: "Bedeckung der Scham (Satr al-Awra)", desc: "Die im Gebet religiös vorgeschriebenen Körperbereiche müssen bedeckt sein." },
+      { name: "Ausrichtung zur Qibla (Istiqbal al-Qibla)", desc: "Während des Gebets wendet man sich in Richtung der Kaaba in Mekka (Qibla)." },
+      { name: "Gebetszeit (Waqt)", desc: "Jedes Gebet wird verrichtet, nachdem seine festgelegte Gebetszeit eingetreten ist." },
+      { name: "Absicht (Niyya)", desc: "Im Herzen bewusst zu wissen, welches Gebet man verrichtet, und sich aufrichtig um Allahs willen zuzuwenden." }
+    ],
+    ic: [
+      { name: "Eröffnungstakbir (Takbirat al-Ihram)", desc: "Das Gebet mit dem Eröffnungstakbir „Allāhu Akbar“ zu beginnen." },
+      { name: "Aufrechtes Stehen (Qiyam)", desc: "Wer dazu imstande ist, steht während des Gebets aufrecht." },
+      { name: "Koranrezitation (Qira'a)", desc: "Im Stehen die Sure al-Fatiha und eine weitere Sure aus dem Edlen Koran zu rezitieren." },
+      { name: "Verbeugung (Ruku)", desc: "Sich aus der Hüfte so zu verbeugen, dass die Hände die Knie erreichen, und kurz darin zu verharren." },
+      { name: "Niederwerfung (Sudschud)", desc: "Stirn, Nase, Hände, Knie und Zehenspitzen in vollkommener Hingabe auf den Boden zu setzen." },
+      { name: "Letztes Sitzen (Qa'da al-Achira)", desc: "Am Ende des Gebets so lange zu sitzen, wie es für die Rezitation des Taschahhud (At-Tahiyyat) erforderlich ist." }
+    ]
+  },
+
+  poseMeta: {
+    niyet: { title: "Absicht (Niyya)", cue: "Man wendet sich zur Qibla und fasst im Herzen die Absicht." },
+    tekbir: { title: "Eröffnungstakbir", cue: "Die Hände werden erhoben und der Takbir gesprochen." },
+    kiyam: { title: "Qiyam (Stehen)", cue: "Im Stehen werden die Hände gefaltet und die Rezitation gesprochen." },
+    ruku: { title: "Ruku (Verbeugung)", cue: "Man verbeugt sich mit geradem Rücken und legt die Hände auf die Knie." },
+    kavme: { title: "Qawma (Aufrichten)", cue: "Man richtet sich aus dem Ruku vollständig gerade auf." },
+    secde: { title: "Sudschud (Niederwerfung)", cue: "Stirn, Nase, Hände, Knie und Füße berühren den Boden." },
+    celse: { title: "Dschalsa (Zwischensitzen)", cue: "Kurzes Sitzen zwischen den zwei Niederwerfungen." },
+    oturus: { title: "Sitzen (Qa'da)", cue: "Man sitzt auf den Knien und legt die Hände auf die Oberschenkel." },
+    selam_sag: { title: "Salam nach rechts", cue: "Der Kopf wird zur rechten Schulter gedreht und der Friedensgruß gesprochen." },
+    selam_sol: { title: "Salam nach links", cue: "Der Kopf wird zur linken Schulter gedreht und der Friedensgruß gesprochen." }
+  },
+
+  steps: {
+    prepLabel: "Vorbereitung",
+    niyetBanner: "Absicht fassen",
+    niyetMeaning: "Man wendet sich zur Qibla und fasst im Herzen die Absicht für das jeweilige Gebet.",
+    startLabel: "Beginn",
+    iftitahBanner: "Eröffnungstakbir (Takbirat al-Ihram)",
+    rekatLabelTpl: "{r}. Rakʿa",
+    subhaneke: "Subhanaka-Bittgebet",
+    euzu: "Istiʿaḏa (Aʿūḏu)",
+    besmele: "Basmala",
+    fatiha: "Sure al-Fatiha",
+    kevser: "Sure al-Kauthar",
+    ihlas: "Sure al-Ichlas",
+    rukuTekbir: "Takbir zur Verbeugung (Ruku)",
+    rukuTekbirMeaning: "Mit „Allāhu Akbar“ (Allah ist am größten) verbeugt man sich in den Ruku.",
+    ruku: "Ruku (Verbeugung)",
+    kavme: "Aufrichten aus dem Ruku (Qawma)",
+    secde1Tekbir: "Takbir zur 1. Niederwerfung",
+    secde1TekbirMeaning: "Mit „Allāhu Akbar“ (Allah ist am größten) begibt man sich in die Niederwerfung.",
+    secde1: "1. Niederwerfung (Sudschud)",
+    celseTekbir: "Takbir zum Zwischensitzen (Dschalsa)",
+    celseTekbirMeaning: "Mit „Allāhu Akbar“ (Allah ist am größten) richtet man sich aus der Niederwerfung auf und sitzt kurz zwischen den zwei Niederwerfungen.",
+    secde2Tekbir: "Takbir zur 2. Niederwerfung",
+    secde2TekbirMeaning: "Mit „Allāhu Akbar“ (Allah ist am größten) begibt man sich in die zweite Niederwerfung.",
+    secde2: "2. Niederwerfung (Sudschud)",
+    rekat2End: "Ende der 2. Rakʿa",
+    firstSitTekbir: "Takbir zum ersten Sitzen",
+    sitTekbirMeaning: "Beim Einnehmen der Sitzhaltung spricht man „Allāhu Akbar“ (Allah ist am größten).",
+    firstSitTahiyyat: "Erstes Sitzen · Taschahhud (At-Tahiyyat)",
+    lastSitLabel: "Letztes Sitzen",
+    lastSitTekbir: "Takbir zum letzten Sitzen",
+    lastSitTahiyyat: "Letztes Sitzen · Taschahhud (At-Tahiyyat)",
+    salli: "Salawat · Allāhumma ṣalli",
+    barik: "Salawat · Allāhumma bārik",
+    finishLabel: "Abschluss",
+    selamSag: "Salam nach rechts",
+    selamSol: "Salam nach links",
+    standNextLabelTpl: "Aufstehen zur {r}. Rakʿa",
+    standNextTekbirTpl: "Takbir zum Aufstehen zur {r}. Rakʿa",
+    standNextMeaningTpl: "Man erhebt sich aus der Niederwerfung mit „Allāhu Akbar“ (Allah ist am größten) zur {r}. Rakʿa.",
+    stand3Label: "Aufstehen zur 3. Rakʿa",
+    stand3Tekbir: "Takbir zum Aufstehen zur 3. Rakʿa",
+    stand3Meaning: "Man erhebt sich aus dem ersten Sitzen mit „Allāhu Akbar“ (Allah ist am größten) zur 3. Rakʿa."
+  },
+
+  methodShort: {
+    DIYANET: "Diyanet",
+    MWL: "MWL",
+    ISNA: "ISNA",
+    UMM_AL_QURA: "Umm al-Qura",
+    EGYPTIAN: "Ägypten",
+    KARACHI: "Karatschi",
+    SINGAPORE: "Singapur",
+    DUBAI: "Dubai",
+    KUWAIT: "Kuwait",
+    QATAR: "Katar",
+    TEHRAN: "Teheran"
+  },
+
+  methodFull: {
+    AUTO: "Automatisch (nach Region)",
+    DIYANET: "Diyanet (Präsidium für Religionsangelegenheiten)",
+    MWL: "Islamische Weltliga (MWL)",
+    ISNA: "ISNA (Nordamerika)",
+    UMM_AL_QURA: "Umm al-Qura (Mekka)",
+    EGYPTIAN: "Ägyptische Generalbehörde",
+    KARACHI: "Universität für Islamwissenschaften Karatschi",
+    SINGAPORE: "Singapur / Malaysia (MUIS)",
+    DUBAI: "Dubai / VAE",
+    KUWAIT: "Kuwait",
+    QATAR: "Katar",
+    TEHRAN: "Teheran"
+  },
+
+  timeRows: {
+    imsak: "Fadschr (Morgengebet)",
+    gunes: "Sonnenaufgang",
+    ogle: "Dhuhr (Mittagsgebet)",
+    ikindi: "Asr (Nachmittagsgebet)",
+    aksam: "Maghrib (Abendgebet)",
+    yatsi: "Ischa (Nachtgebet)",
+    nextBadge: "Als Nächstes"
+  },
+
+  vakitLabels: {
+    sabah: "Fadschr",
+    ogle: "Dhuhr",
+    ikindi: "Asr",
+    aksam: "Maghrib",
+    yatsi: "Ischa"
+  },
+
+  statusLabels: {
+    on_time_30: "Rechtzeitig",
+    in_time: "30 Min.+",
+    qada: "Qada"
+  },
+
+  ui: {
+    progressPillTpl: "{done} / {total} Fard",
+    stepMetaTpl: "Schritt {idx} / {total}",
+    playAria: "Abspielen",
+    pauseAria: "Pausieren",
+    audioVoice: "Sprache",
+    audioChime: "Signal",
+    audioSilent: "Stumm",
+    genderMalePill: "Für Männer",
+    genderFemalePill: "Für Frauen",
+    copiedBtn: "Kopiert ✓",
+    copyBtn: "Code kopieren",
+    resetConfirmBtn: "Zum Bestätigen erneut tippen",
+    resetBtn: "Fortschritt zurücksetzen",
+    resetDone: "Alle gespeicherten Fortschritte wurden zurückgesetzt.",
+    offlineFoundTpl: "{n} Orte gefunden (Offline-Katalog). Für kleinere Ortschaften tippen Sie auf „Weltweit suchen“.",
+    offlineNotFound: "Kein Treffer im gespeicherten Katalog. Sie können mit „Weltweit suchen“ online suchen.",
+    searchMinChars: "Geben Sie mindestens 2 Zeichen für die Suche ein.",
+    searchingOnline: "Weltweite Suche läuft…",
+    onlineFoundTpl: "Weltweit {n} Ergebnisse gefunden:",
+    onlineNotFound: "Keine Online-Ergebnisse erhalten oder kein Treffer gefunden. Bitte prüfen Sie Ihre Internetverbindung.",
+    searchError: "Bei der Suche ist ein Fehler aufgetreten.",
+    selectedLocTpl: "Gewählter Standort: {prov} / {dist}",
+    selectedCustomLocTpl: "Aus der weltweiten Suche gewählt: {prov} / {dist}",
+    tzPillTpl: "Zeitzone: {tz} · Methode: {method}",
+    localTimeTpl: "Ortszeit: {hm}",
+    syncOfflineTpl: "Offline-Modus: {n} Einträge warten im lokalen Speicher und werden bei bestehender Internetverbindung automatisch in die Cloud übertragen.",
+    syncPendingTpl: "Cloud-Synchronisierung ausstehend ({n} Einträge). Wird automatisch übertragen, sobald eine Internetverbindung besteht.",
+    syncSuccess: "Alle ausstehenden lokalen Einträge wurden erfolgreich mit der Cloud synchronisiert ✓",
+    optLoggedTpl: "{base} (Heute gespeichert)",
+    optActiveTpl: "{base} (Aktive Gebetszeit)",
+    optQadaTpl: "{base} (Qada · Vorherige Gebetszeit)",
+    optClosedTpl: "{base} (Geschlossen)",
+    eligBeforeFajr: "Vor Eintritt der Fadschr-Zeit haben die heutigen Gebete noch nicht begonnen; Einträge für vergangene Tage oder spätere Gebetszeiten sind nicht möglich.",
+    eligActivePartTpl: "Aktive Gebetszeit: {vakit}",
+    eligQadaPartTpl: "Qada / Nachholgebet (nur unmittelbar vorherige Gebetszeit): {vakit}",
+    eligRuleSuffixTpl: "{parts}. Vergangene/zukünftige Tage sowie ältere/spätere Gebetszeiten werden nicht akzeptiert; eine doppelte Eingabe für dieselbe Gebetszeit ist nicht möglich.",
+    eligLoggedTodayTpl: " Heute gespeichert: {list}.",
+    kayitLocBadgeTpl: "Gewählter Standort: {prov} / {dist} ({tz})",
+    errInvalidName: "Bitte geben Sie einen gültigen Vor- und Nachnamen ein.",
+    errBirthFormat: "Bitte geben Sie das Geburtsdatum als Tag (2), Monat (2) und Jahr (4) in Ziffern ein.",
+    errBridgeUnavailable: "Die Datenbrücke der App ist nicht erreichbar.",
+    errInvalidBirth: "Bitte geben Sie ein gültiges Geburtsdatum ein.",
+    errProfileCreate: "Profil konnte nicht erstellt werden. Bitte überprüfen Sie Ihre Angaben.",
+    regOfflineHint: "Offline gespeichert; wird bei bestehender Internetverbindung automatisch in die Cloud übertragen.",
+    errRegisterGeneric: "Bei der Registrierung ist ein Fehler aufgetreten.",
+    errSelectCode: "Bitte wählen Sie Ihre 10-stellige persönliche Nummer aus dem Auswahlmenü.",
+    errSelectCodeFirst: "Bitte wählen Sie zuerst Ihre 10-stellige persönliche Nummer aus dem Auswahlmenü.",
+    errCloudUnavailable: "Cloud-Datenbank nicht erreichbar. Bitte prüfen Sie Ihre Internetverbindung.",
+    errCodeRecordsNotFound: "Zu dieser 10-stelligen Nummer wurden keine Einträge gefunden.",
+    errDateTimeRequired: "Bitte wählen Sie Datum und Uhrzeit aus.",
+    savingStatus: "Wird gespeichert…",
+    errCodeNotFound: "10-stellige Nummer nicht gefunden. Sie können weiter unten zunächst eine neue Nummer erstellen.",
+    errDuplicatePrayer: "Für diese Gebetszeit wurde heute bereits ein Eintrag gespeichert; eine zweite Eingabe ist nicht zulässig.",
+    errPastDate: "Gebete für gestern und vergangene Tage werden nicht akzeptiert.",
+    errFutureDate: "Für ein zukünftiges Datum kann kein Gebet gespeichert werden.",
+    errFutureTime: "Für eine zukünftige Uhrzeit kann kein Gebet gespeichert werden.",
+    errFuturePrayer: "Nachfolgende Gebete, deren Zeit noch nicht begonnen hat, können nicht gespeichert werden.",
+    errOldQada: "Qada (Nachholgebet) ist nur für die unmittelbar vor der aktuellen Gebetszeit liegende Gebetszeit zulässig; ältere Gebetszeiten werden nicht akzeptiert.",
+    errBeforeStart: "Die gewählte Uhrzeit darf nicht vor Beginn dieser Gebetszeit liegen.",
+    errInvalidDateTime: "Bitte geben Sie ein gültiges Datum und eine gültige Uhrzeit ein.",
+    errCloudConnect: "Verbindung zur Cloud-Datenbank fehlgeschlagen. Bitte prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.",
+    errSaveGeneric: "Gebet konnte nicht gespeichert werden. Bitte überprüfen Sie Ihre Angaben.",
+    savedCloudTpl: "Das {vakit}-Gebet wurde gespeichert und in die Cloud übertragen ({status}: +{score} Punkte). Gesamtpunktzahl: {total}",
+    savedLocalTpl: "Das {vakit}-Gebet wurde lokal gespeichert ({status}: +{score} Punkte). Gesamtpunktzahl: {total}. Es wird automatisch in die Cloud gesendet, sobald eine Internetverbindung besteht.",
+    errSaveException: "Beim Speichern ist ein Fehler aufgetreten.",
+    errPickUserToDelete: "Bitte wählen Sie zuerst in der Liste „Auswählen“ den Nutzer aus, den Sie entfernen möchten.",
+    errNoUsersToDelete: "Im System sind keine gespeicherten Nutzer zum Löschen vorhanden.",
+    confirmDeleteUserTpl: "Sie sind dabei, den Nutzer {label} nur aus der lokalen Liste auf diesem Gerät zu entfernen (Serverdaten bleiben erhalten). Sind Sie sicher?",
+    deletingUserStatus: "Nutzer wird aus der lokalen Liste entfernt…",
+    errDeleteUserFailed: "Nutzer konnte nicht entfernt werden.",
+    deletedUserDoneTpl: "Der Nutzer {label} wurde aus der lokalen Liste entfernt. Die Daten auf dem Server bleiben erhalten; wenn Sie einen neuen Nutzer anlegen, wird eine neue 10-stellige Nummer vergeben.",
+    errDeleteUserException: "Beim Entfernen des Nutzers ist ein Fehler aufgetreten.",
+    errPickRecordToDelete: "Bitte tippen Sie unten auf den Gebetseintrag, den Sie löschen möchten.",
+    confirmDeleteRecordTpl: "Möchten Sie den Eintrag {date} · {vakit} · {time} ({score} Punkte) dauerhaft löschen?",
+    deletingRecordStatus: "Eintrag wird gelöscht…",
+    errCloudPermDenied: "Cloud-Löschberechtigung verweigert. Bitte prüfen Sie die Firestore-Regeln.",
+    errDeleteRecordFailed: "Eintrag konnte nicht gelöscht werden.",
+    deletedRecordCloudTpl: "Der Eintrag {date} · {vakit} wurde lokal und aus der Cloud gelöscht.",
+    deletedRecordLocalTpl: "Der Eintrag {date} · {vakit} wurde lokal gelöscht und wird bei bestehender Internetverbindung auch aus der Cloud entfernt.",
+    errDeleteRecordException: "Beim Löschen des Eintrags ist ein Fehler aufgetreten.",
+    profileMetaTpl: "Geburtsdatum: {birth} · Code: {code}",
+    noRecordsYet: "Noch keine Gebetseinträge vorhanden.",
+    localPendingBadge: "⏳ Lokal",
+    ptsShortTpl: "{score} Pkt.",
+    pageAriaTpl: "Seite {n}",
+    totalScoreLeftTpl: "Gesamtpunktzahl ({n} Gebete)",
+    totalScoreRightTpl: "{score} Punkte",
+    errEnterFullCode: "Bitte geben Sie die 10-stellige persönliche Nummer vollständig ein.",
+    errUserNotFound: "Zu dieser 10-stelligen Nummer wurde kein Nutzer gefunden.",
+    errQueryException: "Bei der Abfrage ist ein Fehler aufgetreten.",
+    tabAllTpl: "Alle ({n})",
+    tabPageTpl: "Tab {n}",
+    noRecordsInTab: "In diesem Tab sind keine Gebetseinträge vorhanden.",
+    tabScoreLeftTpl: "Tab: {tabScore} Punkte · Gesamt",
+    pdfNotReady: "PDF-Erstellung ist noch nicht bereit.",
+    pdfPreparing: "PDF wird erstellt…",
+    pdfCreated: "PDF-Bericht wurde erstellt.",
+    errCloudUserNotFound: "Zu dieser 10-stelligen Nummer wurde in der Cloud kein Nutzer gefunden.",
+    errPdfCreate: "PDF konnte nicht erstellt werden.",
+    errPdfException: "Beim Erstellen des PDFs ist ein Fehler aufgetreten."
+  }
+};
+</script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore-compat.js"></script>
+<script src="../locations_data.js"></script>
+<script src="../namaz-web-bridge.js"></script>
+<script src="app-engine.js"></script>
+</body>
+</html>

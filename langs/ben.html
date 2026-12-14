@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>নামাজ শিক্ষা — ধাপে ধাপে নির্দেশিকা</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="app" id="appRoot">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="backBtn" class="icon-btn hidden" type="button" aria-label="ফিরে যান">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <span id="topbarEyebrow" class="topbar-eyebrow">ধাপে ধাপে নির্দেশিকা</span>
+            <h1 id="topbarTitle" class="topbar-title">নামাজ শিক্ষা</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="topVakitlerBtn" class="icon-btn" type="button" aria-label="নামাজের সময়সূচি" title="নামাজের সময়সূচি">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+          </button>
+          <button id="topEgitimciBtn" class="icon-btn" type="button" aria-label="শিক্ষক ও অভিভাবক পাতা" title="শিক্ষক ও অভিভাবক পাতা">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="12" rx="1.8" fill="#10b981" stroke="#065f46" stroke-width="1.6"/>
+              <path d="M7 10h6M7 13h4" stroke="#ecfdf5" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M8 16l-2 4M16 16l2 4M12 16v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button id="topSartlarBtn" class="icon-btn" type="button" aria-label="অজু ও নামাজের শর্তাবলি" title="অজু ও নামাজের শর্তাবলি">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7.5C4 6.7 4.7 6 5.5 6H12v9H5.5C4.7 15 4 14.3 4 13.5v-6z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M20 7.5C20 6.7 19.3 6 18.5 6H12v9h6.5c.8 0 1.5-.7 1.5-1.5v-6z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M7 19l5-4 5 4" stroke="#78350f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="সেটিংস" title="সেটিংস">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <section id="homeView" class="view" aria-label="ওয়াক্ত নির্বাচন">
+          <div class="home-intro">
+            <div>
+              <h2 class="home-heading">ওয়াক্ত নির্বাচন করুন</h2>
+              <p class="home-lede">সব বয়সের মানুষ যেন সহজেই নামাজ আদায় করতে পারেন...</p>
+            </div>
+            <span id="homeProgressPill" class="progress-pill">0 / 5 ফরজ</span>
+          </div>
+
+          <button id="resumeBanner" class="resume-banner hidden" type="button">
+            <div>
+              <span class="resume-label">যেখান থেকে ছেড়েছিলেন</span>
+              <span id="resumeTitle" class="resume-title"></span>
+            </div>
+            <span class="resume-cta">চালিয়ে যান ›</span>
+          </button>
+
+          <div class="vakit-grid">
+            <button class="vakit-card" type="button" data-vakit="sabah">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gSabah" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3b537d"/>
+                      <stop offset="50%" stop-color="#a291a8"/>
+                      <stop offset="82%" stop-color="#f2cba8"/>
+                      <stop offset="100%" stop-color="#fae4c4"/>
+                    </linearGradient>
+                    <radialGradient id="sSabah" cx="50%" cy="82%" r="36%">
+                      <stop offset="0%" stop-color="#fffef5"/>
+                      <stop offset="45%" stop-color="#fde39b" stop-opacity="0.85"/>
+                      <stop offset="100%" stop-color="#f5ba88" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gSabah)"/>
+                  <circle cx="60" cy="94" r="38" fill="url(#sSabah)"/>
+                  <circle cx="60" cy="96" r="14" fill="#fffdf0"/>
+                  <path d="M0 98 Q30 88 60 96 T120 94 L120 120 L0 120 Z" fill="#c7b8a8" opacity="0.55"/>
+                  <path d="M0 106 Q38 98 74 106 T120 104 L120 120 L0 120 Z" fill="#9d9087" opacity="0.65"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">ফজর</div>
+                <div class="vakit-sub">২ রাকাত ফরজ</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ogle">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gOgle" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#b8d9eb"/>
+                      <stop offset="60%" stop-color="#e5f0ea"/>
+                      <stop offset="100%" stop-color="#f9edd2"/>
+                    </linearGradient>
+                    <radialGradient id="sOgle" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#fff6b8"/>
+                      <stop offset="55%" stop-color="#f6cc52"/>
+                      <stop offset="100%" stop-color="#f6cc52" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gOgle)"/>
+                  <circle cx="74" cy="36" r="24" fill="url(#sOgle)"/>
+                  <circle cx="74" cy="36" r="10.5" fill="#ffd95a"/>
+                  <path d="M12 48 Q26 40 42 46 Q52 42 60 48 L12 48 Z" fill="#ffffff" opacity="0.72"/>
+                  <path d="M72 68 Q86 60 100 66 Q110 62 118 68 L72 68 Z" fill="#ffffff" opacity="0.65"/>
+                  <path d="M0 90 Q28 70 58 88 T120 82 L120 120 L0 120 Z" fill="#e6cf9f"/>
+                  <path d="M0 102 Q44 86 82 104 T120 98 L120 120 L0 120 Z" fill="#d3b479"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">জোহর</div>
+                <div class="vakit-sub">৪ রাকাত ফরজ</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ikindi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gIkindi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#879da8"/>
+                      <stop offset="45%" stop-color="#e9b26a"/>
+                      <stop offset="100%" stop-color="#f7c873"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gIkindi)"/>
+                  <polygon points="78,34 14,92 38,98" fill="#ffe6a3" opacity="0.28"/>
+                  <polygon points="78,34 46,98 72,102" fill="#ffe6a3" opacity="0.22"/>
+                  <circle cx="78" cy="34" r="11" fill="#fff1b0"/>
+                  <path d="M8 52 Q24 42 42 50 Q56 44 68 54 L8 54 Z" fill="#f9d89c" opacity="0.6"/>
+                  <path d="M0 88 Q32 72 62 88 T120 82 L120 120 L0 120 Z" fill="#d48446"/>
+                  <path d="M0 100 Q40 84 78 100 T120 96 L120 120 L0 120 Z" fill="#9c4e2b"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">আসর</div>
+                <div class="vakit-sub">৪ রাকাত ফরজ</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="aksam">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gAksam" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6b5c82"/>
+                      <stop offset="45%" stop-color="#d26c68"/>
+                      <stop offset="85%" stop-color="#f59e56"/>
+                      <stop offset="100%" stop-color="#f7b963"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gAksam)"/>
+                  <circle cx="60" cy="72" r="18" fill="#ffd27d" opacity="0.45"/>
+                  <circle cx="60" cy="72" r="11.5" fill="#ffb84d"/>
+                  <path d="M0 80 Q28 68 58 80 T120 76 L120 120 L0 120 Z" fill="#a85354" opacity="0.72"/>
+                  <path d="M0 94 Q38 82 74 96 T120 92 L120 120 L0 120 Z" fill="#63324b" opacity="0.88"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">মাগরিব</div>
+                <div class="vakit-sub">৩ রাকাত ফরজ</div>
+              </div>
+            </button>
+
+            <button class="vakit-card yatsi" type="button" data-vakit="yatsi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gYatsi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#111830"/>
+                      <stop offset="60%" stop-color="#1e294b"/>
+                      <stop offset="100%" stop-color="#2c3a63"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gYatsi)"/>
+                  <path d="M40 24 A13 13 0 1 0 54 44 A10.5 10.5 0 1 1 40 24 Z" fill="#fcd34d"/>
+                  <circle cx="76" cy="28" r="1.4" fill="#fde68a"/>
+                  <circle cx="90" cy="44" r="1.2" fill="#e2e8f0"/>
+                  <circle cx="66" cy="50" r="1.1" fill="#fde68a"/>
+                  <circle cx="28" cy="56" r="1.2" fill="#cbd5e1"/>
+                  <circle cx="96" cy="64" r="1.3" fill="#fde68a"/>
+                  <path d="M0 90 Q34 74 68 88 T120 84 L120 120 L0 120 Z" fill="#17223e"/>
+                  <path d="M0 102 Q42 88 82 102 T120 98 L120 120 L0 120 Z" fill="#0d1326"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">এশা</div>
+                <div class="vakit-sub">৪ রাকাত ফরজ</div>
+              </div>
+            </button>
+          </div>
+
+
+        </section>
+
+        <section id="rekatView" class="view hidden" aria-label="রাকাত নির্বাচন">
+          <div class="rekat-panel">
+            <div id="rekatIcon" class="rekat-icon-circle" aria-hidden="true"></div>
+            <h2 id="rekatHeading" class="rekat-heading">ফজর</h2>
+            <p id="rekatSubheading" class="rekat-summary">২ রাকাত সুন্নত এবং ২ রাকাত ফরজ নিয়ে গঠিত।</p>
+            <div id="rekatList" class="rekat-list"></div>
+          </div>
+        </section>
+
+        <section id="prayerView" class="view hidden" aria-label="নামাজ অনুশীলন">
+          <div class="prayer-top-strip">
+            <span id="prayerContextChip" class="prayer-context-chip">ফজর · ২ রাকাত সুন্নত</span>
+            <div class="prayer-quick-actions">
+              <button id="stepListToggleBtn" class="chip-action-btn" type="button" aria-expanded="false">ধাপসমূহ</button>
+              <span id="stepMeta" class="chip-action-btn" style="cursor:default;pointer-events:none;">ধাপ 1 / 1</span>
+            </div>
+          </div>
+
+          <div class="progress-strip" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <div id="stepDrawer" class="step-drawer hidden" aria-label="ধাপের তালিকা">
+            <div class="step-drawer-header">
+              <span class="step-drawer-title">নামাজের ধাপসমূহ</span>
+              <button id="closeDrawerBtn" class="chip-action-btn" type="button">বন্ধ করুন</button>
+            </div>
+            <div id="stepDrawerList" style="display:flex;flex-direction:column;gap:var(--space-xs);"></div>
+          </div>
+
+          <div id="poseStage" class="pose-stage">
+            <div id="poseSvgWrap" class="pose-svg-wrap" aria-hidden="true"></div>
+            <div class="pose-info-col">
+              <span id="poseRekatTag" class="pose-rekat-tag">শুরু</span>
+              <div id="poseTitle" class="pose-title">নিয়ত</div>
+              <div id="poseCue" class="pose-cue">কিবলামুখী হয়ে মনে মনে নিয়ত করা হয়।</div>
+            </div>
+            <div class="step-timer-track">
+              <div id="stepTimerFill" class="step-timer-fill"></div>
+            </div>
+          </div>
+
+          <div id="stepBanner" class="step-banner">নিয়ত করা হয়</div>
+
+          <div class="reading-stage">
+            <div id="arabicLine" class="arabic-text"></div>
+            <div id="transLine" class="trans-text"></div>
+            <div id="meaningLine" class="meaning-text"></div>
+          </div>
+
+          <div id="completeCard" class="complete-card hidden">
+            <div class="complete-title">এই অংশটি সম্পন্ন হয়েছে</div>
+            <p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">
+              আদায় করা নামাজটি আপনার ১০ অঙ্কের ব্যক্তিগত কোড দিয়ে অ্যাপে সংরক্ষণ করতে পারেন, শুরু থেকে পুনরাবৃত্তি করতে পারেন অথবা ওয়াক্তের পাতায় ফিরে যেতে পারেন।
+            </p>
+            <div style="display:flex;flex-direction:column;gap:var(--space-sm);align-items:center;width:100%;">
+              <button id="openNamazKayitBtn" class="btn-primary" type="button" style="width:100%;">
+                আমার নামাজ সংরক্ষণ করুন
+              </button>
+              <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;justify-content:center;width:100%;">
+                <button id="restartPrayerBtn" class="btn-secondary" type="button" style="flex:1;">শুরু থেকে আবার পড়ুন</button>
+                <button id="backToRekatBtn" class="btn-primary" type="button" style="flex:1;">ওয়াক্তসমূহে ফিরুন</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sartlarView" class="view hidden" aria-label="অজু ও নামাজের শর্তাবলি">
+          <div class="sartlar-tab-container">
+            <div class="sartlar-sub-tab-bar">
+              <button id="sartlarMainTabBilgiler" class="sartlar-main-tab-btn" type="button">
+                <span>গুরুত্বপূর্ণ তথ্য</span>
+              </button>
+            </div>
+            <div class="sartlar-main-tab-bar">
+              <button id="sartlarMainTabAbdest" class="sartlar-main-tab-btn active" type="button">
+                <span>অজুর নিয়ম ও শর্ত</span>
+              </button>
+              <button id="sartlarMainTabSartlar" class="sartlar-main-tab-btn" type="button">
+                <span>নামাজের শর্তাবলি</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="sartlarAbdestContent">
+            <div id="abdestHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">নামাজের পূর্বপ্রস্তুতি</div>
+                <h2 class="abdest-header-title">কীভাবে অজু করবেন?</h2>
+                <p class="abdest-header-desc">অজু শুরু করার আগে নিয়ত করা হয় এবং “বিসমিল্লাহির রাহমানির রাহিম” বলা হয়। ডান দিক থেকে শুরু করে ধারাবাহিকভাবে অঙ্গগুলো ধৌত করা হয় এবং পানি অপচয় না করার প্রতি বিশেষ যত্ন নেওয়া হয়।</p>
+              </div>
+            </div>
+            <div id="abdestStepsList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarNamazContent" class="hidden">
+            <div id="sartlarHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">১২টি মৌলিক ফরজ (শর্ত ও রুকন)</div>
+                <h2 class="abdest-header-title">নামাজের শর্তাবলি</h2>
+                <p class="abdest-header-desc">নামাজ সহিহ হওয়ার জন্য শুরু করার আগে পালনের ছয়টি প্রস্তুতিমূলক (বাহিরের) এবং নামাজের ভেতরে পালনের ছয়টি আবশ্যিক (ভিতরের) ফরজ রয়েছে।</p>
+              </div>
+            </div>
+            <div id="sartlarList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarBilgilerContent" class="hidden">
+            <div id="bilgilerHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">নির্দেশিকা ও সতর্কতা</div>
+                <h2 class="abdest-header-title">গুরুত্বপূর্ণ তথ্য</h2>
+                <p class="abdest-header-desc">এই পাতায় অজু ও নামাজ সংক্রান্ত গুরুত্বপূর্ণ তথ্য এবং যেসব বিষয়ে বিশেষভাবে খেয়াল রাখা প্রয়োজন তা তুলে ধরা হয়েছে। এর কয়েকটি হলো:</p>
+              </div>
+            </div>
+
+            <div class="abdest-steps-list">
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">1</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">সিজদায় পায়ের আঙুলগুলোর পেট মাটিতে লাগানো থাকতে হবে এবং পায়ের পাতা খাড়া রাখতে হবে।</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">2</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">সিজদায় কপাল খোলা থাকতে হবে এবং সরাসরি সিজদার স্থানে স্পর্শ করতে হবে।</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">3</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">নারীরা রুকু ও সিজদার সময় পুরুষদের বিপরীতে কনুই দুই পাশে না ছড়িয়ে শরীরের সাথে মিলিয়ে রাখবেন।</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-warning-box">
+              <div class="warning-title-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <span>গুরুত্বপূর্ণ নোট</span>
+              </div>
+              <p>এই নামাজ অ্যাপটি শিক্ষা ও শেখার উদ্দেশ্যে ব্যবহার করা যেতে পারে। আপনি যদি একা একাই নামাজ আদায় করা শিখে থাকেন, তবে নামাজ পড়ার সময় নির্দেশিকা হিসেবে অ্যাপটি ব্যবহার করবেন না।</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="egitimciView" class="view hidden" aria-label="শিক্ষক ও অভিভাবক নির্দেশিকা">
+          <div class="abdest-header-card">
+            <div>
+              <div class="abdest-header-kicker">শিক্ষক ও অভিভাবক পর্যবেক্ষণ ব্যবস্থা</div>
+              <h2 class="abdest-header-title">শিক্ষক ও অভিভাবক পাতা</h2>
+              <p class="abdest-header-desc">এই ব্যবস্থায় আলাদা কোনো পাতার পাসওয়ার্ড নেই। ব্যবহারকারীকে দেওয়া ১০ অঙ্কের ব্যক্তিগত নম্বরটি কেবল ব্যবহারকারীর কাছে এবং তিনি যার সাথে শেয়ার করেন সেই শিক্ষক বা অভিভাবকের কাছেই থাকে। নিচে ১০ অঙ্কের নম্বরটি লিখে আপনি আপনার শিক্ষার্থী/সন্তানের আদায় করা নামাজ, সময়, পয়েন্ট ও মোট পয়েন্ট দেখতে এবং পিডিএফ রিপোর্ট তৈরি করতে পারবেন।</p>
+            </div>
+            <div class="egitimci-avatar-badge" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="info-box attention-box" style="border-left:4px solid var(--primary);">
+            <span class="setting-label" style="color:var(--primary);">সতর্কতা</span>
+            <p style="margin:0;">অ্যাপটি ব্যবহার না করে যারা নামাজ আদায় করেন, তারাও পয়েন্ট সংগ্রহের জন্য যেকোনো নামাজের পাতার <strong>ধাপসমূহ</strong> তালিকা থেকে সরাসরি শেষ ধাপে গিয়ে রেকর্ড ফর্ম পূরণ করতে পারেন। তাই ফর্ম পূরণ করার অর্থ এই নয় যে নামাজটি অ্যাপের সাথে ধাপে ধাপে আদায় করা হয়েছে।</p>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">১০ অঙ্কের নম্বর দিয়ে অনুসন্ধান</span>
+            <p>আপনি যাকে পর্যবেক্ষণ করতে চান তার ১০ অঙ্কের ব্যক্তিগত নম্বরটি লিখুন।</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="eduCodeInput">১০ অঙ্কের ব্যক্তিগত নম্বর</label>
+                <div class="code-input-row">
+                  <input id="eduCodeInput" class="form-input" type="text" inputmode="numeric" maxlength="10" placeholder="যেমন: 4829103756">
+                  <button id="eduSearchBtn" class="btn-primary" type="button" style="flex-shrink:0;padding:0 18px;">অনুসন্ধান</button>
+                </div>
+              </div>
+            </div>
+            <div id="eduError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div id="eduReportCard" class="info-box hidden">
+            <div class="edu-report-header">
+              <div id="eduProfileSummary" style="min-width:0;display:flex;flex-direction:column;gap:2px;"></div>
+              <button id="eduPdfBtn" class="pdf-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>পিডিএফ তৈরি করুন</span>
+              </button>
+            </div>
+            <div id="eduPdfStatus" class="status-toast" aria-live="polite"></div>
+            <div id="eduFilterTabs" class="edu-tabs-row" role="tablist" aria-label="নামাজের ট্যাবসমূহ"></div>
+            <div id="eduPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="পাতার ট্যাবসমূহ"></div>
+            <div id="eduRecordsList" class="record-list"></div>
+            <div id="eduTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="vakitlerView" class="view hidden" aria-label="নামাজের সময়সূচি">
+          <div class="info-box">
+            <span class="setting-label">অবস্থান নির্বাচন (দেশ / প্রদেশ / শহর / বিশ্বব্যাপী)</span>
+            <p>তুরস্কের ৮১টি প্রদেশ ও ৯৭৩টি জেলাসহ বিশ্বের সকল দেশ ও শহর থেকে আপনার অবস্থান নির্বাচন করতে পারেন অথবা অনুসন্ধান বক্সের মাধ্যমে যেকোনো স্থান তাৎক্ষণিকভাবে খুঁজে পেতে পারেন।</p>
+            <div class="vakit-search-wrap">
+              <label class="form-label" for="vakitSearchInput">বিশ্বব্যাপী দ্রুত অবস্থান অনুসন্ধান (প্রদেশ / জেলা / শহর)</label>
+              <div class="vakit-search-row">
+                <input id="vakitSearchInput" class="form-input" type="search" placeholder="যেমন: ঢাকা, মক্কা, বার্লিন, টোকিও...">
+                <button id="vakitSearchOnlineBtn" class="btn-secondary" type="button" style="flex-shrink:0;padding:0 12px;">বিশ্বে খুঁজুন</button>
+              </div>
+              <div id="vakitSearchStatus" class="vakit-search-status"></div>
+              <div id="vakitSearchResults" class="vakit-search-results hidden"></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="vakitCountrySelect">দেশ</label>
+                <select id="vakitCountrySelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitProvinceSelect">প্রদেশ / অঞ্চল</label>
+                <select id="vakitProvinceSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitDistrictSelect">জেলা / শহর</label>
+                <select id="vakitDistrictSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitMethodSelect">ওয়াক্ত হিসাবের পদ্ধতি</label>
+                <select id="vakitMethodSelect" class="form-select"></select>
+              </div>
+            </div>
+            <div id="vakitTzPill" class="tz-meta-pill">সময় অঞ্চল: Europe/Istanbul</div>
+          </div>
+
+          <div class="info-box">
+            <div class="vakit-times-header">
+              <div>
+                <span class="setting-label" style="margin-bottom:2px;" id="vakitLocationHeading">দৈনিক নামাজের সময়সূচি</span>
+                <p id="vakitDateSub" style="margin:0;font-size:var(--label-size);"></p>
+              </div>
+            </div>
+            <div id="vakitTimesList" class="vakit-times-list"></div>
+          </div>
+        </section>
+
+        <section id="namazKayitView" class="view hidden" aria-label="নামাজ শেষে রেকর্ড সংরক্ষণ">
+          <div class="info-box">
+            <span class="setting-label">নামাজ সংরক্ষণ পর্দা (১০ অঙ্কের কোডসহ)</span>
+            <p>ড্রপডাউন তালিকা থেকে আপনার ১০ অঙ্কের ব্যক্তিগত নম্বরটি নির্বাচন করে আদায় করা নামাজটি লিপিবদ্ধ করুন। আপনার নির্বাচিত অবস্থানের নামাজের সময়সূচি অনুযায়ী পয়েন্ট হিসাব করা হয়।</p>
+            <div id="kayitLocationBadge" class="tz-meta-pill">নির্বাচিত অবস্থান: -</div>
+            <div id="kayitRuleHint" class="tz-meta-pill" style="margin-top:6px;display:block;line-height:1.45;">সংরক্ষণের নিয়মাবলি লোড হচ্ছে...</div>
+            <div id="kayitSyncBadge" class="tz-meta-pill hidden" style="margin-top:6px;display:block;line-height:1.4;"></div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="kayitCodeSelect">১০ অঙ্কের ব্যক্তিগত নম্বর (ড্রপডাউন তালিকা)</label>
+                <div class="code-input-row">
+                  <select id="kayitCodeSelect" class="form-select" aria-label="১০ অঙ্কের ব্যক্তিগত নম্বর" style="flex:1;min-width:0;">
+                    <option value="">নির্বাচন করুন</option>
+                  </select>
+                  <button id="kayitUserDeleteBtn" class="btn-danger-outline" type="button" disabled aria-label="নির্বাচিত ব্যবহারকারী মুছুন">ব্যবহারকারী মুছুন</button>
+                </div>
+                <div id="kayitUserDeleteConfirmBox" class="delete-confirm-box hidden" role="alert">
+                  <div id="kayitUserDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+                  <div class="delete-confirm-actions">
+                    <button id="kayitUserDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">বাতিল</button>
+                    <button id="kayitUserDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">হ্যাঁ, মুছুন</button>
+                  </div>
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="kayitVakitSelect">আদায় করা নামাজ</label>
+                <select id="kayitVakitSelect" class="form-select">
+                  <option value="sabah">ফজর</option>
+                  <option value="ogle">জোহর</option>
+                  <option value="ikindi">আসর</option>
+                  <option value="aksam">মাগরিব</option>
+                  <option value="yatsi">এশা</option>
+                </select>
+              </div>
+              <div class="two-col-row">
+                <div class="form-field">
+                  <label class="form-label" for="kayitDateInput">তারিখ (আজ)</label>
+                  <input id="kayitDateInput" class="form-input" type="date" disabled aria-readonly="true" style="opacity:0.85;cursor:not-allowed;">
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="kayitTimeInput">সময়</label>
+                  <input id="kayitTimeInput" class="form-input" type="time">
+                </div>
+              </div>
+              <button id="kayitSaveBtn" class="btn-primary" type="button" style="width:100%;">নামাজ সংরক্ষণ ও পয়েন্ট যোগ করুন</button>
+            </div>
+            <div id="kayitSaveStatus" class="status-toast" aria-live="polite"></div>
+            <div id="kayitSaveError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">আপনার কি ১০ অঙ্কের নম্বর নেই? (নতুন প্রোফাইল)</span>
+            <p>পূর্ণ নাম এবং জন্ম তারিখ লিখে আপনার নিজের জন্য একটি স্বতন্ত্র ১০ অঙ্কের তথ্য সংরক্ষণ ও অনুসন্ধান নম্বর পেতে পারেন।</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="regFullNameInput">পূর্ণ নাম</label>
+                <input id="regFullNameInput" class="form-input" type="text" placeholder="যেমন: আহমেদ করিম">
+              </div>
+              <div class="form-field">
+                <label class="form-label">জন্ম তারিখ (দিন - মাস - বছর)</label>
+                <div class="birth-row">
+                  <input id="regBirthDay" class="form-input" type="text" inputmode="numeric" maxlength="2" placeholder="দিন" aria-label="জন্মদিন">
+                  <select id="regBirthMonth" class="form-select" aria-label="জন্মমাস">
+                    <option value="">মাস</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                  </select>
+                  <input id="regBirthYear" class="form-input" type="text" inputmode="numeric" maxlength="4" placeholder="বছর" aria-label="জন্মবছর">
+                </div>
+              </div>
+              <button id="regCreateBtn" class="btn-secondary" type="button" style="width:100%;">১০ অঙ্কের ব্যক্তিগত নম্বর তৈরি করুন</button>
+            </div>
+            <div id="regError" class="error-toast" aria-live="polite"></div>
+            <div id="regResultBox" class="generated-code-box hidden">
+              <div style="font-size:var(--label-size);font-weight:600;color:var(--positive);">আপনার ১০ অঙ্কের ব্যক্তিগত নম্বর তৈরি হয়েছে</div>
+              <div id="regGeneratedCode" class="generated-code-value"></div>
+              <div style="font-size:var(--label-size);color:var(--on-surface-variant);">এই নম্বরটি আপনার তথ্য সংরক্ষণ ও অনুসন্ধানের পাসওয়ার্ড; এটি কেবল আপনার শিক্ষক বা অভিভাবকের সাথে শেয়ার করুন।</div>
+              <div id="regSyncHint" class="hidden" style="font-size:var(--label-size);color:#b45309;margin-top:4px;"></div>
+              <button id="regCopyCodeBtn" class="btn-secondary" type="button" style="margin-top:8px;min-height:36px;padding:4px 14px;font-size:var(--label-size);">কোড কপি করুন</button>
+            </div>
+          </div>
+
+          <div id="kayitReportCard" class="info-box hidden">
+            <span class="setting-label">ব্যক্তিগত নামাজের রেকর্ডসমূহ</span>
+            <div id="kayitProfileSummary" class="profile-summary-bar"></div>
+            <div id="kayitRecordsActionBar" class="records-action-bar">
+              <div id="kayitSelectHint" style="font-size:0.74rem;color:var(--on-surface-variant);flex:1;">যে রেকর্ডটি মুছতে চান তাতে ট্যাপ করুন, এরপর "মুছুন" বোতামে চাপুন।</div>
+              <button id="kayitDeleteBtn" class="btn-danger-outline" type="button" style="min-height:36px;padding:0 14px;">মুছুন</button>
+            </div>
+            <div id="kayitDeleteConfirmBox" class="delete-confirm-box hidden" role="alert" style="margin-top:0;margin-bottom:8px;">
+              <div id="kayitDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+              <div class="delete-confirm-actions">
+                <button id="kayitDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">বাতিল</button>
+                <button id="kayitDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">হ্যাঁ, মুছুন</button>
+              </div>
+            </div>
+            <div id="kayitRecordStatus" class="status-toast" style="margin-top:0;margin-bottom:4px;" aria-live="polite"></div>
+            <div id="kayitRecordError" class="error-toast" style="margin-top:0;margin-bottom:4px;min-height:0;" aria-live="polite"></div>
+            <div id="kayitRecordsList" class="record-list"></div>
+            <div id="kayitPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="ব্যক্তিগত রেকর্ডের পাতাসমূহ" style="margin-top:8px;margin-bottom:4px;flex-wrap:wrap;"></div>
+            <div id="kayitTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="settingsView" class="view hidden" aria-label="সেটিংস">
+          <div class="info-box">
+            <span class="setting-label">অ্যাপের ভাষা / Language</span>
+            <p>অ্যাপের ভাষা নির্বাচন করুন। ভাষা পরিবর্তন করলে আপনি বর্তমান পাতাতেই থাকতে পারবেন।</p>
+            <div class="pill-row" id="langRow"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">থিম (দৃশ্যপট)</span>
+            <p>হালকা থিম অথবা অন্ধকার (রাতের) মোড নির্বাচন করুন।</p>
+            <div class="pill-row" id="themeRow">
+              <button class="pill-btn active" type="button" data-theme="light">হালকা মোড</button>
+              <button class="pill-btn" type="button" data-theme="dark">রাতের মোড</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">লিঙ্গ নির্বাচন করুন</span>
+            <p>নামাজের ভঙ্গির চিত্রসমূহ আপনার নির্বাচিত লিঙ্গ অনুযায়ী দেখানো হয়।</p>
+            <div class="pill-row" id="genderRow">
+              <button class="pill-btn active" type="button" data-gender="e">পুরুষ</button>
+              <button class="pill-btn" type="button" data-gender="k">নারী</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">লেখার আকার</span>
+            <p>উচ্চারণ ও বাংলা অর্থের লেখার আকার নির্ধারণ করুন।</p>
+            <div class="pill-row" id="fontScaleRow">
+              <button class="pill-btn" type="button" data-scale="0.9">ছোট</button>
+              <button class="pill-btn active" type="button" data-scale="1">স্বাভাবিক</button>
+              <button class="pill-btn" type="button" data-scale="1.2">বড়</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">কণ্ঠ নির্দেশিকা</span>
+            <p>ধাপ পরিবর্তনের সময় অডিও পাঠ অথবা মৃদু সংকেত ধ্বনি নির্বাচন করুন।</p>
+            <div class="pill-row" id="audioModeRow">
+              <button class="pill-btn active" type="button" data-audio="voice">অডিও পাঠ</button>
+              <button class="pill-btn" type="button" data-audio="chime">সংকেত ধ্বনি</button>
+              <button class="pill-btn" type="button" data-audio="silent">নীরব</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">স্বয়ংক্রিয় প্রবাহের গতি</span>
+            <p>চালান (▶) বোতাম সক্রিয় থাকলে পরবর্তী ধাপে যাওয়ার গতি নির্ধারণ করুন।</p>
+            <div class="pill-row" id="speedSettingRow">
+              <button class="pill-btn" type="button" data-speed="0.75">0.75x</button>
+              <button class="pill-btn active" type="button" data-speed="1">1.0x</button>
+              <button class="pill-btn" type="button" data-speed="1.25">1.25x</button>
+              <button class="pill-btn" type="button" data-speed="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">দৃশ্যমান স্তরসমূহ</span>
+            <p>নামাজের ধাপ পর্দায় কোন কোন লেখা দেখানো হবে তা নির্বাচন করুন।</p>
+            <div class="toggle-list">
+              <div class="toggle-row">
+                <span class="toggle-text">আরবি পাঠ</span>
+                <button id="toggleArabicBtn" class="switch-btn" type="button" role="switch" aria-checked="false" aria-label="আরবি পাঠ দেখান"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">বাংলা উচ্চারণ</span>
+                <button id="toggleTransBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="বাংলা উচ্চারণ দেখান"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">বাংলা অর্থ</span>
+                <button id="toggleMeaningBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="বাংলা অর্থ দেখান"><span class="switch-thumb"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">সংরক্ষিত অগ্রগতি</span>
+            <p>প্রতিদিন আদায় করা প্রতিটি নামাজের জন্য মূল পর্দায় ছবির চারপাশে একটি সবুজ সীমানারেখা দেখা যায়। এই সবুজ রেখাগুলো ওই দিন আদায় করা নামাজের সংখ্যা নির্দেশ করে। এখান থেকে সম্পন্ন নামাজের রেকর্ড ও আপনার অগ্রগতি রিসেট করতে পারবেন।</p>
+            <button id="resetProgressBtn" class="danger-btn" type="button">অগ্রগতি রিসেট করুন</button>
+            <div id="resetStatus" class="status-toast" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="playerBar" class="player-bar hidden">
+        <button id="speedBtn" class="player-mini-btn" type="button" aria-label="চালানোর গতি">1.0x</button>
+        <button id="prevStepBtn" class="player-mini-btn" type="button" aria-label="পূর্ববর্তী ধাপ">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+        </button>
+        <button id="playToggleBtn" class="play-circle" type="button" aria-label="চালান বা বিরতি দিন">
+          <svg id="playIconSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <button id="nextStepBtn" class="player-mini-btn" type="button" aria-label="পরবর্তী ধাপ">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        </button>
+        <button id="fontCycleBtn" class="player-mini-btn" type="button" aria-label="লেখার আকার পরিবর্তন করুন">Aa</button>
+      </footer>
+    </div>
+  </div>
+<script>
+window.NAMAZ_I18N = {
+  lang: "bn",
+  locale: "bn-BD",
+  speechLang: "bn-BD",
+  langSelectAria: "অ্যাপের ভাষা / Language",
+  choosePlaceholder: "নির্বাচন করুন",
+
+  topbar: {
+    homeEyebrow: "ধাপে ধাপে নির্দেশিকা",
+    homeTitle: "নামাজ শিক্ষা",
+    rekatEyebrowTpl: "{sub} ওয়াক্ত",
+    rekatTitleTpl: "{name} নামাজ",
+    prayerEyebrowTpl: "{name} নামাজ",
+    sartlarEyebrow: "মৌলিক শর্ত ও অজু",
+    sartlarTitle: "অজু ও নামাজের শর্তাবলি",
+    egitimciEyebrow: "নির্দেশনা ও পর্যবেক্ষণ",
+    egitimciTitle: "শিক্ষক ও অভিভাবক পাতা",
+    vakitlerEyebrow: "অবস্থান ও সময় অঞ্চল",
+    vakitlerTitle: "নামাজের সময়সূচি",
+    kayitEyebrow: "পয়েন্টভিত্তিক পর্যবেক্ষণ",
+    kayitTitle: "নামাজ সংরক্ষণ পর্দা",
+    settingsEyebrow: "পছন্দসমূহ",
+    settingsTitle: "দৃশ্য ও অডিও সেটিংস"
+  },
+
+  texts: {
+    tekbir: {
+      trans: "আল্লাহু আকবার",
+      meaning: "আল্লাহ সর্বশ্রেষ্ঠ।"
+    },
+    subhanekeParts: [
+      { trans: "সুবহানাকা আল্লাহুম্মা ওয়া বিহামদিকা", meaning: "হে আল্লাহ! তুমি সকল ত্রুটি থেকে পবিত্র, আমি তোমার প্রশংসাসহ তোমার পবিত্রতা ঘোষণা করছি।" },
+      { trans: "ওয়া তাবারাকাসমুকা", meaning: "তোমার নাম বরকতময়।" },
+      { trans: "ওয়া তাআলা জাদ্দুকা", meaning: "তোমার মর্যাদা সুউচ্চ।" },
+      { trans: "ওয়া লা ইলাহা গাইরুকা", meaning: "তুমি ব্যতীত আর কোনো উপাস্য নেই।" }
+    ],
+    euzu: {
+      trans: "আউজু বিল্লাহি মিনাশ শাইতানির রাজিম",
+      meaning: "বিতাড়িত শয়তান থেকে আমি আল্লাহর আশ্রয় প্রার্থনা করছি।"
+    },
+    besmele: {
+      trans: "বিসমিল্লাহির রাহমানির রাহিম",
+      meaning: "পরম করুণাময় ও অসীম দয়ালু আল্লাহর নামে।"
+    },
+    fatihaParts: [
+      { trans: "আলহামদু লিল্লাহি রাব্বিল আলামিন", meaning: "সমস্ত প্রশংসা জগতসমূহের প্রতিপালক আল্লাহর জন্য।" },
+      { trans: "আর-রাহমানির রাহিম", meaning: "তিনি পরম করুণাময় ও অসীম দয়ালু।" },
+      { trans: "মালিকি ইয়াউমিদ্দিন", meaning: "বিচার ও প্রতিদান দিবসের মালিক।" },
+      { trans: "ইয়্যাকা না'বুদু ওয়া ইয়্যাকা নাসতাঈন", meaning: "আমরা কেবল তোমারই ইবাদত করি এবং কেবল তোমারই সাহায্য প্রার্থনা করি।" },
+      { trans: "ইহদিনাস সিরাতাল মুস্তাকিম", meaning: "আমাদেরকে সরল ও সঠিক পথ দেখাও;" },
+      { trans: "সিরাতাল্লাজিনা আন'আমতা আলাইহিম", meaning: "তাদের পথ, যাদেরকে তুমি নিয়ামত দান করেছ;" },
+      { trans: "গাইরিল মাগদুবি আলাইহিম ওয়া লাদ-দাল্লিন", meaning: "যাদের ওপর গজব নাজিল হয়েছে এবং যারা পথভ্রষ্ট হয়েছে, তাদের পথ নয়।" },
+      { trans: "আমিন", meaning: "হে আমাদের প্রতিপালক, আমাদের দোয়া কবুল করুন।" }
+    ],
+    kevserParts: [
+      { trans: "ইন্না আ'তাইনাকাল কাওসার", meaning: "নিশ্চয়ই আমি আপনাকে কাওসার দান করেছি।" },
+      { trans: "ফাসাল্লি লিরাব্বিকা ওয়ানহার", meaning: "অতএব, আপনি আপনার প্রতিপালকের জন্য নামাজ আদায় করুন এবং কোরবানি করুন।" },
+      { trans: "ইন্না শানিয়াকা হুয়াল আবতার", meaning: "নিশ্চয়ই আপনার প্রতি বিদ্বেষ পোষণকারীই নির্বংশ।" }
+    ],
+    ihlasParts: [
+      { trans: "কুল হুয়াল্লাহু আহাদ", meaning: "বলুন: তিনি আল্লাহ, এক ও অদ্বিতীয়।" },
+      { trans: "আল্লাহুস সামাদ", meaning: "আল্লাহ অমুখাপেক্ষী (সবকিছু তাঁর ওপর নির্ভরশীল)।" },
+      { trans: "লাম ইয়ালিদ ওয়া লাম ইউলাদ", meaning: "তিনি কাউকে জন্ম দেননি এবং তাঁকেও জন্ম দেওয়া হয়নি।" },
+      { trans: "ওয়া লাম ইয়াকুল্লাহু কুফুওয়ান আহাদ", meaning: "কোনো কিছুই তাঁর সমকক্ষ নয়।" }
+    ],
+    ruku: {
+      trans: "সুবহানা রাব্বিয়াল আজিম (৩ বার)",
+      meaning: "আমার মহান প্রতিপালক সকল ত্রুটি থেকে পবিত্র।"
+    },
+    kavme: {
+      trans: "সামিআল্লাহু লিমান হামিদাহ। রাব্বানা লাকাল হামদ।",
+      meaning: "যে আল্লাহর প্রশংসা করে, আল্লাহ তার কথা শোনেন। হে আমাদের প্রতিপালক, সমস্ত প্রশংসা তোমারই জন্য।"
+    },
+    secde: {
+      trans: "সুবহানা রাব্বিয়াল আ'লা (৩ বার)",
+      meaning: "আমার সর্বোচ্চ ও সুমহান প্রতিপালক সকল ত্রুটি থেকে পবিত্র।"
+    },
+    celse: {
+      trans: "আল্লাহু আকবার (দুই সিজদার মাঝে সংক্ষিপ্ত বৈঠক)",
+      meaning: "সিজদা থেকে উঠে একবার তাসবিহ পাঠের পরিমাণ সময় বসে থেকে দ্বিতীয় সিজদায় যাওয়া হয়।"
+    },
+    tahiyyatParts: [
+      { trans: "আত্তাহিয়্যাতু লিল্লাহি ওয়াস সালাওয়াতু ওয়াত তায়্যিবাত", meaning: "সকল মৌখিক, শারীরিক ও আর্থিক ইবাদত আল্লাহর জন্য নিবেদিত।" },
+      { trans: "আসসালামু আলাইকা আইয়্যুহান নাবিয়্যু ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ", meaning: "হে নবী, আপনার ওপর আল্লাহর শান্তি, রহমত ও বরকত বর্ষিত হোক।" },
+      { trans: "আসসালামু আলাইনা ওয়া আলা ইবাদিল্লাহিস সালিহিন", meaning: "আমাদের ওপর এবং আল্লাহর নেক বান্দাদের ওপর শান্তি বর্ষিত হোক।" },
+      { trans: "আশহাদু আল লা ইলাহা ইল্লাল্লাহ", meaning: "আমি সাক্ষ্য দিচ্ছি যে, আল্লাহ ব্যতীত আর কোনো উপাস্য নেই।" },
+      { trans: "ওয়া আশহাদু আন্না মুহাম্মাদান আবদুহু ওয়া রাসুলুহ", meaning: "এবং আমি আরও সাক্ষ্য দিচ্ছি যে, মুহাম্মদ (সা.) তাঁর বান্দা ও রাসুল।" }
+    ],
+    salliParts: [
+      { trans: "আল্লাহুম্মা সাল্লি আলা মুহাম্মাদিউঁ ওয়া আলা আলি মুহাম্মাদ", meaning: "হে আল্লাহ! মুহাম্মদ (সা.) এবং তাঁর উম্মতের ওপর রহমত বর্ষণ করুন।" },
+      { trans: "কামা সাল্লাইতা আলা ইবরাহিমা ওয়া আলা আলি ইবরাহিম", meaning: "যেমন আপনি রহমত বর্ষণ করেছিলেন ইবরাহিম (আ.) এবং তাঁর উম্মতের ওপর।" },
+      { trans: "ইন্নাকা হামিদুম মাজিদ", meaning: "নিশ্চয়ই আপনি প্রশংসিত ও মহিমান্বিত।" }
+    ],
+    barikParts: [
+      { trans: "আল্লাহুম্মা বারিক আলা মুহাম্মাদিউঁ ওয়া আলা আলি মুহাম্মাদ", meaning: "হে আল্লাহ! মুহাম্মদ (সা.) এবং তাঁর উম্মতের ওপর বরকত দান করুন।" },
+      { trans: "কামা বারাকতা আলা ইবরাহিমা ওয়া আলা আলি ইবরাহিম", meaning: "যেমন আপনি বরকত দান করেছিলেন ইবরাহিম (আ.) এবং তাঁর উম্মতের ওপর।" },
+      { trans: "ইন্নাকা হামিদুম মাজিদ", meaning: "নিশ্চয়ই আপনি প্রশংসিত ও মহিমান্বিত।" }
+    ],
+    selamSag: {
+      trans: "আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ (ডানে)",
+      meaning: "মাথা ডান কাঁধের দিকে ফিরিয়ে সালাম দেওয়া হয়: আপনাদের ওপর আল্লাহর শান্তি ও রহমত বর্ষিত হোক।"
+    },
+    selamSol: {
+      trans: "আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ (বামে)",
+      meaning: "মাথা বাম কাঁধের দিকে ফিরিয়ে সালাম দেওয়া হয়: আপনাদের ওপর আল্লাহর শান্তি ও রহমত বর্ষিত হোক।"
+    }
+  },
+
+  vakitler: {
+    sabah: { name: "ফজর", sub: "ফজরের নামাজ", summary: "২ রাকাত ফরজ নামাজ।", rekatLabel: "২ রাকাত ফরজ", niyet: "আমি আল্লাহর সন্তুষ্টির জন্য আজকের ফজরের ফরজ নামাজ আদায়ের নিয়ত করলাম।" },
+    ogle: { name: "জোহর", sub: "জোহরের নামাজ", summary: "৪ রাকাত ফরজ নামাজ।", rekatLabel: "৪ রাকাত ফরজ", niyet: "আমি আল্লাহর সন্তুষ্টির জন্য আজকের জোহরের ফরজ নামাজ আদায়ের নিয়ত করলাম।" },
+    ikindi: { name: "আসর", sub: "আসরের নামাজ", summary: "৪ রাকাত ফরজ নামাজ।", rekatLabel: "৪ রাকাত ফরজ", niyet: "আমি আল্লাহর সন্তুষ্টির জন্য আজকের আসরের ফরজ নামাজ আদায়ের নিয়ত করলাম।" },
+    aksam: { name: "মাগরিব", sub: "মাগরিবের নামাজ", summary: "৩ রাকাত ফরজ নামাজ।", rekatLabel: "৩ রাকাত ফরজ", niyet: "আমি আল্লাহর সন্তুষ্টির জন্য আজকের মাগরিবের ফরজ নামাজ আদায়ের নিয়ত করলাম।" },
+    yatsi: { name: "এশা", sub: "এশার নামাজ", summary: "৪ রাকাত ফরজ নামাজ।", rekatLabel: "৪ রাকাত ফরজ", niyet: "আমি আল্লাহর সন্তুষ্টির জন্য আজকের এশার ফরজ নামাজ আদায়ের নিয়ত করলাম।" }
+  },
+
+  abdestSteps: [
+    { title: "নিয়ত ও বিসমিল্লাহ", farz: false, badge: "সুন্নত", desc: "“আমি আল্লাহর সন্তুষ্টির জন্য অজু করার নিয়ত করলাম” বলে নিয়ত করা হয় এবং “বিসমিল্লাহির রাহমানির রাহিম” পড়া হয়।" },
+    { title: "কব্জি পর্যন্ত দুই হাত ধোয়া", farz: false, badge: "সুন্নত", desc: "আঙুলের ফাঁকগুলো ভালোভাবে খিলাল করে উভয় হাত কব্জি পর্যন্ত তিনবার ধৌত করা হয়।" },
+    { title: "কুলি করা (মাজমাজা)", farz: false, badge: "সুন্নত", desc: "ডান হাতের তালু দিয়ে মুখে তিনবার পানি নিয়ে ভালোভাবে কুলি করা হয়।" },
+    { title: "নাকে পানি দেওয়া (ইস্তিনশাক)", farz: false, badge: "সুন্নত", desc: "ডান হাতের তালু দিয়ে নাকে তিনবার পানি টেনে নিয়ে বাম হাত দিয়ে নাক পরিষ্কার করা হয়।" },
+    { title: "মুখমণ্ডল ধোয়া", farz: true, badge: "ফরজ", desc: "কপালের উপরিভাগ থেকে থুতনির নিচ পর্যন্ত এবং এক কানের লতি থেকে অন্য কানের লতি পর্যন্ত পুরো মুখমণ্ডল তিনবার ধৌত করা হয়। (শাফেয়ি মাজহাব অনুযায়ী মুখ ধোয়ার সময়ও অজুর নিয়ত করতে হয়।)" },
+    { title: "কনুইসহ দুই হাত ধোয়া", farz: true, badge: "ফরজ", desc: "প্রথমে ডান হাত এবং পরে বাম হাত কনুইসহ কোনো স্থান শুকনো না রেখে তিনবার করে ধৌত করা হয়।" },
+    { title: "মাথা মাসেহ করা", farz: true, badge: "ফরজ", desc: "ভেজা হাত দিয়ে মাথার অন্তত এক-চতুর্থাংশ মাসেহ করা হয়।" },
+    { title: "কান ও ঘাড় মাসেহ করা", farz: false, badge: "সুন্নত", desc: "কনিষ্ঠা আঙুল দিয়ে কানের ভেতর, বৃদ্ধাঙ্গুলি দিয়ে কানের পেছন এবং হাতের পিঠ দিয়ে ঘাড় মাসেহ করা হয়।" },
+    { title: "টাখনুসহ দুই পা ধোয়া", farz: true, badge: "ফরজ", desc: "প্রথমে ডান পা এবং পরে বাম পা আঙুলের ফাঁক থেকে শুরু করে টাখনুসহ তিনবার করে ধৌত করা হয়।" }
+  ],
+
+  sartlar: {
+    disTitle: "বাহিরের ৬টি ফরজ (প্রস্তুতিমূলক শর্ত)",
+    icTitle: "ভিতরের ৬টি ফরজ (নামাজের রুকন)",
+    dis: [
+      { name: "হাদাস থেকে পবিত্রতা", desc: "অজুহীনতা বা গোসল ফরজ হওয়ার মতো অদৃশ্য অপবিত্রতা থেকে অজু বা গোসলের মাধ্যমে পবিত্র হওয়া।" },
+      { name: "নাজাসাত থেকে পবিত্রতা", desc: "নামাজ আদায়ের স্থান, শরীর এবং পোশাক দৃশ্যমান ময়লা ও অপবিত্রতা থেকে পবিত্র থাকা।" },
+      { name: "সতর ঢাকা", desc: "নামাজে শরীরের যেসব অংশ ঢাকা শরিয়তের দৃষ্টিতে আবশ্যক, সেগুলো ঢেকে রাখা।" },
+      { name: "কিবলামুখী হওয়া", desc: "নামাজ আদায়ের সময় মক্কার পবিত্র কাবা শরিফের দিকে (কিবলামুখী) ফিরে দাঁড়ানো।" },
+      { name: "ওয়াক্ত (নির্ধারিত সময়)", desc: "প্রতিটি নামাজ তার নির্ধারিত সময় শুরু হওয়ার পর আদায় করা।" },
+      { name: "নিয়ত", desc: "কোন নামাজ আদায় করা হচ্ছে তা মনে মনে স্থির করা এবং আল্লাহর সন্তুষ্টির উদ্দেশ্যে মনোনিবেশ করা।" }
+    ],
+    ic: [
+      { name: "তাকবিরে তাহরিমা", desc: "“আল্লাহু আকবার” বলে প্রারম্ভিক তাকবিরের মাধ্যমে নামাজ শুরু করা।" },
+      { name: "কিয়াম", desc: "সামর্থ্যবান ব্যক্তির জন্য নামাজে সোজা হয়ে দাঁড়ানো।" },
+      { name: "কিরাত", desc: "কিয়ামে থাকা অবস্থায় পবিত্র কুরআন থেকে সূরা ফাতিহা ও অন্য সূরা পাঠ করা।" },
+      { name: "রুকু", desc: "হাত হাঁটু পর্যন্ত পৌঁছানো অবস্থায় কোমর থেকে ঝুঁকে কিছুক্ষণ স্থির থাকা।" },
+      { name: "সিজদা", desc: "কপাল, নাক, দুই হাত, দুই হাঁটু এবং পায়ের আঙুলের অগ্রভাগ মাটিতে রেখে পরিপূর্ণ আনুগত্যের সাথে অবনত হওয়া।" },
+      { name: "শেষ বৈঠক (কাদায়ে আখিরা)", desc: "নামাজের শেষে আত্তাহিয়্যাতু পাঠ করার পরিমাণ সময় শেষ বৈঠকে বসা।" }
+    ]
+  },
+
+  poseMeta: {
+    niyet: { title: "নিয়ত", cue: "কিবলামুখী হয়ে মনে মনে নিয়ত করা হয়।" },
+    tekbir: { title: "তাকবিরে তাহরিমা", cue: "দুই হাত তুলে তাকবির বলা হয়।" },
+    kiyam: { title: "কিয়াম", cue: "দাঁড়িয়ে হাত বেঁধে কিরাত পাঠ করা হয়।" },
+    ruku: { title: "রুকু", cue: "পিঠ সোজা রেখে ঝুঁকে দুই হাত হাঁটুতে রাখা হয়।" },
+    kavme: { title: "কওমা", cue: "রুকু থেকে সম্পূর্ণ সোজা হয়ে দাঁড়ানো হয়।" },
+    secde: { title: "সিজদা", cue: "কপাল, নাক, হাত, হাঁটু ও পা মাটিতে রাখা হয়।" },
+    celse: { title: "জলসা (দুই সিজদার মাঝে)", cue: "দুই সিজদার মাঝে কিছুক্ষণ বসা হয়।" },
+    oturus: { title: "বৈঠক (কাদা)", cue: "হাঁটুর ওপর বসে দুই হাত হাঁটুতে রাখা হয়।" },
+    selam_sag: { title: "ডানে সালাম", cue: "মাথা ডান কাঁধের দিকে ফিরিয়ে সালাম দেওয়া হয়।" },
+    selam_sol: { title: "বামে সালাম", cue: "মাথা বাম কাঁধের দিকে ফিরিয়ে সালাম দেওয়া হয়।" }
+  },
+
+  steps: {
+    prepLabel: "প্রস্তুতি",
+    niyetBanner: "নিয়ত করা হয়",
+    niyetMeaning: "কিবলামুখী হয়ে যে নামাজ আদায় করা হবে তার জন্য মনে মনে নিয়ত করা হয়।",
+    startLabel: "শুরু",
+    iftitahBanner: "তাকবিরে তাহরিমা",
+    rekatLabelTpl: "রাকাত {r}",
+    subhaneke: "সানা (সুবহানাকা দোয়া)",
+    euzu: "তাআউয (আউজুবিল্লাহ)",
+    besmele: "তাসমিয়া (বিসমিল্লাহ)",
+    fatiha: "সূরা ফাতিহা",
+    kevser: "সূরা কাওসার",
+    ihlas: "সূরা ইখলাস",
+    rukuTekbir: "রুকুতে যাওয়ার তাকবির",
+    rukuTekbirMeaning: "আল্লাহু আকবার (আল্লাহ সর্বশ্রেষ্ঠ) বলে রুকুতে ঝুঁকে পড়া হয়।",
+    ruku: "রুকু",
+    kavme: "রুকু থেকে সোজা হয়ে দাঁড়ানো (কওমা)",
+    secde1Tekbir: "১ম সিজদায় যাওয়ার তাকবির",
+    secde1TekbirMeaning: "আল্লাহু আকবার (আল্লাহ সর্বশ্রেষ্ঠ) বলে সিজদায় যাওয়া হয়।",
+    secde1: "১ম সিজদা",
+    celseTekbir: "দুই সিজদার মাঝে বসার তাকবির (জলসা)",
+    celseTekbirMeaning: "আল্লাহু আকবার (আল্লাহ সর্বশ্রেষ্ঠ) বলে সিজদা থেকে উঠে দুই সিজদার মাঝে কিছুক্ষণ বসা হয়।",
+    secde2Tekbir: "২য় সিজদায় যাওয়ার তাকবির",
+    secde2TekbirMeaning: "আল্লাহু আকবার (আল্লাহ সর্বশ্রেষ্ঠ) বলে দ্বিতীয় সিজদায় যাওয়া হয়।",
+    secde2: "২য় সিজদা",
+    rekat2End: "২য় রাকাত সমাপ্তি",
+    firstSitTekbir: "প্রথম বৈঠকের তাকবির",
+    sitTekbirMeaning: "বৈঠকে বসার সময় “আল্লাহু আকবার” (আল্লাহ সর্বশ্রেষ্ঠ) বলা হয়।",
+    firstSitTahiyyat: "প্রথম বৈঠক · তাশাহহুদ (আত্তাহিয়্যাতু)",
+    lastSitLabel: "শেষ বৈঠক",
+    lastSitTekbir: "শেষ বৈঠকের তাকবির",
+    lastSitTahiyyat: "শেষ বৈঠক · তাশাহহুদ (আত্তাহিয়্যাতু)",
+    salli: "দরুদ শরিফ (আল্লাহুম্মা সাল্লি)",
+    barik: "দরুদ শরিফ (আল্লাহুম্মা বারিক)",
+    finishLabel: "সমাপ্তি",
+    selamSag: "ডানে সালাম",
+    selamSol: "বামে সালাম",
+    standNextLabelTpl: "রাকাত {r}-এর জন্য দাঁড়ানো",
+    standNextTekbirTpl: "রাকাত {r}-এর জন্য দাঁড়ানোর তাকবির",
+    standNextMeaningTpl: "সিজদা থেকে “আল্লাহু আকবার” (আল্লাহ সর্বশ্রেষ্ঠ) বলে রাকাত {r}-এর জন্য দাঁড়াতে হয়।",
+    stand3Label: "৩য় রাকাতের জন্য দাঁড়ানো",
+    stand3Tekbir: "৩য় রাকাতের জন্য দাঁড়ানোর তাকবির",
+    stand3Meaning: "প্রথম বৈঠক থেকে “আল্লাহু আকবার” (আল্লাহ সর্বশ্রেষ্ঠ) বলে ৩য় রাকাতের জন্য দাঁড়াতে হয়।"
+  },
+
+  methodShort: {
+    DIYANET: "দিয়ানাত",
+    MWL: "MWL",
+    ISNA: "ISNA",
+    UMM_AL_QURA: "উম্মুল কুরা",
+    EGYPTIAN: "মিশরীয়",
+    KARACHI: "করাচি",
+    SINGAPORE: "সিঙ্গাপুর",
+    DUBAI: "দুবাই",
+    KUWAIT: "কুয়েত",
+    QATAR: "কাতার",
+    TEHRAN: "তেহরান"
+  },
+
+  methodFull: {
+    AUTO: "স্বয়ংক্রিয় (অঞ্চল অনুযায়ী)",
+    DIYANET: "দিয়ানাত (তুরস্ক ধর্মবিষয়ক অধিদপ্তর)",
+    MWL: "মুসলিম ওয়ার্ল্ড লিগ (MWL)",
+    ISNA: "ইসনা (উত্তর আমেরিকা)",
+    UMM_AL_QURA: "উম্মুল কুরা (মক্কা)",
+    EGYPTIAN: "মিশরীয় সাধারণ কর্তৃপক্ষ",
+    KARACHI: "করাচি ইসলামি বিশ্ববিদ্যালয়",
+    SINGAPORE: "সিঙ্গাপুর / মালয়েশিয়া (MUIS)",
+    DUBAI: "দুবাই / সংযুক্ত আরব আমিরাত",
+    KUWAIT: "কুয়েত",
+    QATAR: "কাতার",
+    TEHRAN: "তেহরান"
+  },
+
+  timeRows: {
+    imsak: "ফজর (সুবহে সাদিক)",
+    gunes: "সূর্যোদয়",
+    ogle: "জোহর",
+    ikindi: "আসর",
+    aksam: "মাগরিব",
+    yatsi: "এশা",
+    nextBadge: "পরবর্তী"
+  },
+
+  vakitLabels: {
+    sabah: "ফজর",
+    ogle: "জোহর",
+    ikindi: "আসর",
+    aksam: "মাগরিব",
+    yatsi: "এশা"
+  },
+
+  statusLabels: {
+    on_time_30: "সময়মতো",
+    in_time: "৩০মি.+",
+    qada: "কাজা"
+  },
+
+  ui: {
+    progressPillTpl: "{done} / {total} ফরজ",
+    stepMetaTpl: "ধাপ {idx} / {total}",
+    playAria: "চালান",
+    pauseAria: "বিরতি",
+    audioVoice: "অডিও",
+    audioChime: "সংকেত",
+    audioSilent: "নীরব",
+    genderMalePill: "পুরুষদের জন্য",
+    genderFemalePill: "নারীদের জন্য",
+    copiedBtn: "কপি হয়েছে ✓",
+    copyBtn: "কোড কপি করুন",
+    resetConfirmBtn: "নিশ্চিত করতে আবার ট্যাপ করুন",
+    resetBtn: "অগ্রগতি রিসেট করুন",
+    resetDone: "সংরক্ষিত সকল অগ্রগতি রিসেট করা হয়েছে।",
+    offlineFoundTpl: "{n}টি অবস্থান পাওয়া গেছে (অফলাইন তালিকা)। ছোট এলাকার জন্য \"বিশ্বে খুঁজুন\"-এ চাপুন।",
+    offlineNotFound: "সংরক্ষিত তালিকায় কোনো মিল পাওয়া যায়নি। \"বিশ্বে খুঁজুন\" ব্যবহার করে অনলাইনে খুঁজতে পারেন।",
+    searchMinChars: "অনুসন্ধানের জন্য অন্তত ২টি অক্ষর লিখুন।",
+    searchingOnline: "বিশ্বব্যাপী অনুসন্ধান করা হচ্ছে...",
+    onlineFoundTpl: "বিশ্বব্যাপী {n}টি ফলাফল পাওয়া গেছে:",
+    onlineNotFound: "অনলাইনে কোনো ফলাফল পাওয়া যায়নি বা মিল খুঁজে পাওয়া যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন।",
+    searchError: "অনুসন্ধানের সময় ত্রুটি ঘটেছে।",
+    selectedLocTpl: "নির্বাচিত অবস্থান: {prov} / {dist}",
+    selectedCustomLocTpl: "বিশ্ব অবস্থান থেকে নির্বাচিত: {prov} / {dist}",
+    tzPillTpl: "সময় অঞ্চল: {tz} · পদ্ধতি: {method}",
+    localTimeTpl: "স্থানীয় সময়: {hm}",
+    syncOfflineTpl: "অফলাইন মোড: {n}টি রেকর্ড স্থানীয় মেমোরিতে অপেক্ষমাণ। ইন্টারনেট সংযোগ ফিরলে স্বয়ংক্রিয়ভাবে ক্লাউডে পাঠানো হবে।",
+    syncPendingTpl: "ক্লাউড সিঙ্ক অপেক্ষমাণ ({n}টি রেকর্ড)। ইন্টারনেট সংযোগ স্থাপিত হলে স্বয়ংক্রিয়ভাবে স্থানান্তরিত হবে।",
+    syncSuccess: "অপেক্ষমাণ সকল স্থানীয় রেকর্ড সফলভাবে ক্লাউডে সিঙ্ক হয়েছে ✓",
+    optLoggedTpl: "{base} (আজ সংরক্ষিত হয়েছে)",
+    optActiveTpl: "{base} (চলমান ওয়াক্ত)",
+    optQadaTpl: "{base} (কাজা · পূর্ববর্তী ওয়াক্ত)",
+    optClosedTpl: "{base} (বন্ধ)",
+    eligBeforeFajr: "ফজরের সময় শুরু হওয়ার আগে আজকের নামাজগুলো এখনো শুরু হয়নি; বিগত দিন এবং পরবর্তী ওয়াক্তে রেকর্ড সংরক্ষণ করা যাবে না।",
+    eligActivePartTpl: "চলমান ওয়াক্ত: {vakit}",
+    eligQadaPartTpl: "কাজা (কেবল পূর্ববর্তী ওয়াক্ত): {vakit}",
+    eligRuleSuffixTpl: "{parts}। বিগত/ভবিষ্যৎ দিন এবং পুরোনো/পরবর্তী ওয়াক্ত গ্রহণযোগ্য নয়; একই ওয়াক্তে দ্বিতীয়বার এন্ট্রি করা যাবে না।",
+    eligLoggedTodayTpl: " আজ সংরক্ষিত: {list}।",
+    kayitLocBadgeTpl: "নির্বাচিত অবস্থান: {prov} / {dist} ({tz})",
+    errInvalidName: "অনুগ্রহ করে একটি সঠিক পূর্ণ নাম লিখুন।",
+    errBirthFormat: "জন্ম তারিখ দিন (২), মাস (২) এবং বছর (৪) অঙ্কে লিখুন।",
+    errBridgeUnavailable: "অ্যাপের ডাটা ব্রিজে সংযোগ স্থাপন করা যায়নি।",
+    errInvalidBirth: "অনুগ্রহ করে একটি সঠিক জন্ম তারিখ লিখুন।",
+    errProfileCreate: "প্রোফাইল তৈরি করা যায়নি। তথ্যগুলো পুনরায় পরীক্ষা করুন।",
+    regOfflineHint: "অফলাইনে সংরক্ষিত হয়েছে; ইন্টারনেট সংযোগ ফিরলে স্বয়ংক্রিয়ভাবে ক্লাউডে পাঠানো হবে।",
+    errRegisterGeneric: "নিবন্ধনের সময় একটি ত্রুটি ঘটেছে।",
+    errSelectCode: "অনুগ্রহ করে ড্রপডাউন তালিকা থেকে আপনার ১০ অঙ্কের ব্যক্তিগত নম্বর নির্বাচন করুন।",
+    errSelectCodeFirst: "অনুগ্রহ করে প্রথমে ড্রপডাউন তালিকা থেকে আপনার ১০ অঙ্কের ব্যক্তিগত নম্বর নির্বাচন করুন।",
+    errCloudUnavailable: "ক্লাউড ডাটাবেসে পৌঁছানো যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন।",
+    errCodeRecordsNotFound: "এই ১০ অঙ্কের নম্বরের কোনো রেকর্ড পাওয়া যায়নি।",
+    errDateTimeRequired: "অনুগ্রহ করে তারিখ ও সময় নির্বাচন করুন।",
+    savingStatus: "সংরক্ষণ করা হচ্ছে...",
+    errCodeNotFound: "১০ অঙ্কের নম্বরটি পাওয়া যায়নি। প্রথমে নিচ থেকে নতুন নম্বর তৈরি করতে পারেন।",
+    errDuplicatePrayer: "এই ওয়াক্তের জন্য আজ ইতিমধ্যেই রেকর্ড সংরক্ষিত হয়েছে; একই ওয়াক্তে দ্বিতীয়বার এন্ট্রি গ্রহণযোগ্য নয়।",
+    errPastDate: "গতকাল বা বিগত দিনগুলোর নামাজ গ্রহণযোগ্য নয়।",
+    errFutureDate: "ভবিষ্যৎ তারিখের জন্য নামাজ সংরক্ষণ করা যাবে না।",
+    errFutureTime: "ভবিষ্যৎ সময়ের জন্য নামাজ সংরক্ষণ করা যাবে না।",
+    errFuturePrayer: "যে নামাজের ওয়াক্ত এখনো শুরু হয়নি তা সংরক্ষণ করা যাবে না।",
+    errOldQada: "কাজা কেবল বর্তমান ওয়াক্তের ঠিক পূর্ববর্তী নামাজের জন্য প্রযোজ্য; আরও পুরোনো ওয়াক্ত গ্রহণযোগ্য নয়।",
+    errBeforeStart: "নির্বাচিত সময় এই নামাজের শুরুর সময়ের আগে হতে পারবে না।",
+    errInvalidDateTime: "অনুগ্রহ করে সঠিক তারিখ ও সময় লিখুন।",
+    errCloudConnect: "ক্লাউড ডাটাবেসে সংযোগ করা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    errSaveGeneric: "নামাজ সংরক্ষণ করা যায়নি। তথ্যগুলো পরীক্ষা করুন।",
+    savedCloudTpl: "{vakit} নামাজ সংরক্ষিত এবং ক্লাউডে পাঠানো হয়েছে ({status}: +{score} পয়েন্ট)। মোট পয়েন্ট: {total}",
+    savedLocalTpl: "{vakit} নামাজ স্থানীয় মেমোরিতে সংরক্ষিত হয়েছে ({status}: +{score} পয়েন্ট)। মোট পয়েন্ট: {total}। ইন্টারনেট সংযোগ ফিরলে স্বয়ংক্রিয়ভাবে ক্লাউডে পাঠানো হবে।",
+    errSaveException: "সংরক্ষণের সময় ত্রুটি ঘটেছে।",
+    errPickUserToDelete: "অনুগ্রহ করে প্রথমে \"নির্বাচন করুন\" তালিকা থেকে যে ব্যবহারকারীকে মুছতে চান তাকে নির্বাচন করুন।",
+    errNoUsersToDelete: "সিস্টেমে মোছার মতো কোনো নিবন্ধিত ব্যবহারকারী নেই।",
+    confirmDeleteUserTpl: "আপনি {label} ব্যবহারকারীকে কেবল এই ডিভাইসের স্থানীয় তালিকা থেকে মুছতে যাচ্ছেন (সার্ভারের রেকর্ডগুলো সংরক্ষিত থাকবে)। আপনি কি নিশ্চিত?",
+    deletingUserStatus: "স্থানীয় তালিকা থেকে ব্যবহারকারী মুছে ফেলা হচ্ছে...",
+    errDeleteUserFailed: "ব্যবহারকারী মুছে ফেলা যায়নি।",
+    deletedUserDoneTpl: "{label} ব্যবহারকারীকে স্থানীয় তালিকা থেকে মুছে ফেলা হয়েছে। সার্ভারে তথ্য সংরক্ষিত রয়েছে; নতুন ব্যবহারকারী তৈরি করলে নতুন একটি ১০ অঙ্কের নম্বর দেওয়া হবে।",
+    errDeleteUserException: "ব্যবহারকারী মোছার সময় একটি ত্রুটি ঘটেছে।",
+    errPickRecordToDelete: "অনুগ্রহ করে নিচ থেকে যে নামাজের রেকর্ডটি মুছতে চান তাতে ট্যাপ করে নির্বাচন করুন।",
+    confirmDeleteRecordTpl: "আপনি কি {date} · {vakit} · {time} ({score} পয়েন্ট) রেকর্ডটি স্থায়ীভাবে মুছে ফেলতে চান?",
+    deletingRecordStatus: "রেকর্ড মুছে ফেলা হচ্ছে...",
+    errCloudPermDenied: "ক্লাউড থেকে মোছার অনুমতি প্রত্যাখ্যান করা হয়েছে। Firestore নিয়মাবলি পরীক্ষা করুন।",
+    errDeleteRecordFailed: "রেকর্ড মুছে ফেলা যায়নি।",
+    deletedRecordCloudTpl: "{date} · {vakit} রেকর্ডটি স্থানীয় মেমোরি ও ক্লাউড থেকে মুছে ফেলা হয়েছে।",
+    deletedRecordLocalTpl: "{date} · {vakit} রেকর্ডটি স্থানীয় মেমোরি থেকে মুছে ফেলা হয়েছে। ইন্টারনেট ফিরলে ক্লাউড থেকেও মুছে ফেলা হবে।",
+    errDeleteRecordException: "রেকর্ড মোছার সময় একটি ত্রুটি ঘটেছে।",
+    profileMetaTpl: "জন্ম তারিখ: {birth} · কোড: {code}",
+    noRecordsYet: "এখনো কোনো নামাজের রেকর্ড নেই।",
+    localPendingBadge: "⏳ স্থানীয়",
+    ptsShortTpl: "{score} প.",
+    pageAriaTpl: "পাতা {n}",
+    totalScoreLeftTpl: "মোট পয়েন্ট ({n} নামাজ)",
+    totalScoreRightTpl: "{score} পয়েন্ট",
+    errEnterFullCode: "অনুগ্রহ করে ১০ অঙ্কের ব্যক্তিগত নম্বরটি সম্পূর্ণভাবে লিখুন।",
+    errUserNotFound: "এই ১০ অঙ্কের নম্বরের কোনো ব্যবহারকারী পাওয়া যায়নি।",
+    errQueryException: "অনুসন্ধানের সময় ত্রুটি ঘটেছে।",
+    tabAllTpl: "সকল ({n})",
+    tabPageTpl: "ট্যাব {n}",
+    noRecordsInTab: "এই ট্যাবে কোনো নামাজের রেকর্ড নেই।",
+    tabScoreLeftTpl: "ট্যাব: {tabScore} পয়েন্ট · সর্বমোট",
+    pdfNotReady: "পিডিএফ জেনারেটর প্রস্তুত নয়।",
+    pdfPreparing: "পিডিএফ তৈরি হচ্ছে...",
+    pdfCreated: "পিডিএফ রিপোর্ট তৈরি হয়েছে।",
+    errCloudUserNotFound: "এই ১০ অঙ্কের নম্বরের ব্যবহারকারীকে ক্লাউডে পাওয়া যায়নি।",
+    errPdfCreate: "পিডিএফ তৈরি করা যায়নি।",
+    errPdfException: "পিডিএফ তৈরির সময় ত্রুটি ঘটেছে।"
+  }
+};
+</script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore-compat.js"></script>
+<script src="../locations_data.js"></script>
+<script src="../namaz-web-bridge.js"></script>
+<script src="app-engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>예배 배우기</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="app" id="appRoot">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="backBtn" class="icon-btn hidden" type="button" aria-label="뒤로 가기">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"></path>
+            </svg>
+          </button>
+          <div class="topbar-title-group">
+            <span id="topbarEyebrow" class="topbar-eyebrow">단계별 가이드</span>
+            <h1 id="topbarTitle" class="topbar-title">예배 배우기</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button id="topVakitlerBtn" class="icon-btn" type="button" aria-label="예배 시간" title="예배 시간">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <polyline points="12 7 12 12 15.5 14" />
+            </svg>
+          </button>
+          <button id="topEgitimciBtn" class="icon-btn" type="button" aria-label="교육자 페이지" title="교육자 페이지">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="12" rx="1.8" fill="#10b981" stroke="#065f46" stroke-width="1.6"/>
+              <path d="M7 10h6M7 13h4" stroke="#ecfdf5" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M8 16l-2 4M16 16l2 4M12 16v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button id="topSartlarBtn" class="icon-btn" type="button" aria-label="우두와 예배의 조건" title="우두와 예배의 조건">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7.5C4 6.7 4.7 6 5.5 6H12v9H5.5C4.7 15 4 14.3 4 13.5v-6z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M20 7.5C20 6.7 19.3 6 18.5 6H12v9h6.5c.8 0 1.5-.7 1.5-1.5v-6z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+              <path d="M7 19l5-4 5 4" stroke="#78350f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="설정" title="설정">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <section id="homeView" class="view" aria-label="예배 시간 선택">
+          <div class="home-intro">
+            <div>
+              <h2 class="home-heading">예배 선택</h2>
+              <p class="home-lede">모든 연령대가 쉽게 예배를 드릴 수 있도록...</p>
+            </div>
+            <span id="homeProgressPill" class="progress-pill">0 / 5 파르드</span>
+          </div>
+
+          <button id="resumeBanner" class="resume-banner hidden" type="button">
+            <div>
+              <span class="resume-label">이어서 하기</span>
+              <span id="resumeTitle" class="resume-title"></span>
+            </div>
+            <span class="resume-cta">계속하기 ›</span>
+          </button>
+
+          <div class="vakit-grid">
+            <button class="vakit-card" type="button" data-vakit="sabah">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gSabah" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3b537d"/>
+                      <stop offset="50%" stop-color="#a291a8"/>
+                      <stop offset="82%" stop-color="#f2cba8"/>
+                      <stop offset="100%" stop-color="#fae4c4"/>
+                    </linearGradient>
+                    <radialGradient id="sSabah" cx="50%" cy="82%" r="36%">
+                      <stop offset="0%" stop-color="#fffef5"/>
+                      <stop offset="45%" stop-color="#fde39b" stop-opacity="0.85"/>
+                      <stop offset="100%" stop-color="#f5ba88" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gSabah)"/>
+                  <circle cx="60" cy="94" r="38" fill="url(#sSabah)"/>
+                  <circle cx="60" cy="96" r="14" fill="#fffdf0"/>
+                  <path d="M0 98 Q30 88 60 96 T120 94 L120 120 L0 120 Z" fill="#c7b8a8" opacity="0.55"/>
+                  <path d="M0 106 Q38 98 74 106 T120 104 L120 120 L0 120 Z" fill="#9d9087" opacity="0.65"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">파즈르 (새벽)</div>
+                <div class="vakit-sub">2 라카트 파르드</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ogle">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gOgle" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#b8d9eb"/>
+                      <stop offset="60%" stop-color="#e5f0ea"/>
+                      <stop offset="100%" stop-color="#f9edd2"/>
+                    </linearGradient>
+                    <radialGradient id="sOgle" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#fff6b8"/>
+                      <stop offset="55%" stop-color="#f6cc52"/>
+                      <stop offset="100%" stop-color="#f6cc52" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gOgle)"/>
+                  <circle cx="74" cy="36" r="24" fill="url(#sOgle)"/>
+                  <circle cx="74" cy="36" r="10.5" fill="#ffd95a"/>
+                  <path d="M12 48 Q26 40 42 46 Q52 42 60 48 L12 48 Z" fill="#ffffff" opacity="0.72"/>
+                  <path d="M72 68 Q86 60 100 66 Q110 62 118 68 L72 68 Z" fill="#ffffff" opacity="0.65"/>
+                  <path d="M0 90 Q28 70 58 88 T120 82 L120 120 L0 120 Z" fill="#e6cf9f"/>
+                  <path d="M0 102 Q44 86 82 104 T120 98 L120 120 L0 120 Z" fill="#d3b479"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">주흐르 (정오)</div>
+                <div class="vakit-sub">4 라카트 파르드</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="ikindi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gIkindi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#879da8"/>
+                      <stop offset="45%" stop-color="#e9b26a"/>
+                      <stop offset="100%" stop-color="#f7c873"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gIkindi)"/>
+                  <polygon points="78,34 14,92 38,98" fill="#ffe6a3" opacity="0.28"/>
+                  <polygon points="78,34 46,98 72,102" fill="#ffe6a3" opacity="0.22"/>
+                  <circle cx="78" cy="34" r="11" fill="#fff1b0"/>
+                  <path d="M8 52 Q24 42 42 50 Q56 44 68 54 L8 54 Z" fill="#f9d89c" opacity="0.6"/>
+                  <path d="M0 88 Q32 72 62 88 T120 82 L120 120 L0 120 Z" fill="#d48446"/>
+                  <path d="M0 100 Q40 84 78 100 T120 96 L120 120 L0 120 Z" fill="#9c4e2b"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">아스르 (오후)</div>
+                <div class="vakit-sub">4 라카트 파르드</div>
+              </div>
+            </button>
+
+            <button class="vakit-card" type="button" data-vakit="aksam">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gAksam" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6b5c82"/>
+                      <stop offset="45%" stop-color="#d26c68"/>
+                      <stop offset="85%" stop-color="#f59e56"/>
+                      <stop offset="100%" stop-color="#f7b963"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gAksam)"/>
+                  <circle cx="60" cy="72" r="18" fill="#ffd27d" opacity="0.45"/>
+                  <circle cx="60" cy="72" r="11.5" fill="#ffb84d"/>
+                  <path d="M0 80 Q28 68 58 80 T120 76 L120 120 L0 120 Z" fill="#a85354" opacity="0.72"/>
+                  <path d="M0 94 Q38 82 74 96 T120 92 L120 120 L0 120 Z" fill="#63324b" opacity="0.88"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">마그립 (일몰)</div>
+                <div class="vakit-sub">3 라카트 파르드</div>
+              </div>
+            </button>
+
+            <button class="vakit-card yatsi" type="button" data-vakit="yatsi">
+              <span class="vakit-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <defs>
+                    <linearGradient id="gYatsi" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#111830"/>
+                      <stop offset="60%" stop-color="#1e294b"/>
+                      <stop offset="100%" stop-color="#2c3a63"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="120" height="120" fill="url(#gYatsi)"/>
+                  <path d="M40 24 A13 13 0 1 0 54 44 A10.5 10.5 0 1 1 40 24 Z" fill="#fcd34d"/>
+                  <circle cx="76" cy="28" r="1.4" fill="#fde68a"/>
+                  <circle cx="90" cy="44" r="1.2" fill="#e2e8f0"/>
+                  <circle cx="66" cy="50" r="1.1" fill="#fde68a"/>
+                  <circle cx="28" cy="56" r="1.2" fill="#cbd5e1"/>
+                  <circle cx="96" cy="64" r="1.3" fill="#fde68a"/>
+                  <path d="M0 90 Q34 74 68 88 T120 84 L120 120 L0 120 Z" fill="#17223e"/>
+                  <path d="M0 102 Q42 88 82 102 T120 98 L120 120 L0 120 Z" fill="#0d1326"/>
+                </svg>
+              </span>
+              <div class="vakit-info">
+                <div class="vakit-name">이샤 (밤)</div>
+                <div class="vakit-sub">4 라카트 파르드</div>
+              </div>
+            </button>
+          </div>
+
+
+        </section>
+
+        <section id="rekatView" class="view hidden" aria-label="라카트 선택">
+          <div class="rekat-panel">
+            <div id="rekatIcon" class="rekat-icon-circle" aria-hidden="true"></div>
+            <h2 id="rekatHeading" class="rekat-heading">파즈르 (새벽)</h2>
+            <p id="rekatSubheading" class="rekat-summary">2 라카트 파르드(의무) 예배입니다.</p>
+            <div id="rekatList" class="rekat-list"></div>
+          </div>
+        </section>
+
+        <section id="prayerView" class="view hidden" aria-label="예배 배우기">
+          <div class="prayer-top-strip">
+            <span id="prayerContextChip" class="prayer-context-chip">파즈르 (새벽) · 2 라카트 파르드</span>
+            <div class="prayer-quick-actions">
+              <button id="stepListToggleBtn" class="chip-action-btn" type="button" aria-expanded="false">단계</button>
+              <span id="stepMeta" class="chip-action-btn" style="cursor:default;pointer-events:none;">단계 1 / 1</span>
+            </div>
+          </div>
+
+          <div class="progress-strip" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+
+          <div id="stepDrawer" class="step-drawer hidden" aria-label="단계 목록">
+            <div class="step-drawer-header">
+              <span class="step-drawer-title">예배 단계</span>
+              <button id="closeDrawerBtn" class="chip-action-btn" type="button">닫기</button>
+            </div>
+            <div id="stepDrawerList" style="display:flex;flex-direction:column;gap:var(--space-xs);"></div>
+          </div>
+
+          <div id="poseStage" class="pose-stage">
+            <div id="poseSvgWrap" class="pose-svg-wrap" aria-hidden="true"></div>
+            <div class="pose-info-col">
+              <span id="poseRekatTag" class="pose-rekat-tag">시작</span>
+              <div id="poseTitle" class="pose-title">의도 (니야트)</div>
+              <div id="poseCue" class="pose-cue">키블라를 향해 서서 마음속으로 의도를 다집니다.</div>
+            </div>
+            <div class="step-timer-track">
+              <div id="stepTimerFill" class="step-timer-fill"></div>
+            </div>
+          </div>
+
+          <div id="stepBanner" class="step-banner">의도(니야트)를 세웁니다</div>
+
+          <div class="reading-stage">
+            <div id="arabicLine" class="arabic-text"></div>
+            <div id="transLine" class="trans-text"></div>
+            <div id="meaningLine" class="meaning-text"></div>
+          </div>
+
+          <div id="completeCard" class="complete-card hidden">
+            <div class="complete-title">이 구간을 완료했습니다</div>
+            <p style="margin:0;font-size:var(--label-size);color:var(--on-surface-variant);">
+              드린 예배를 10자리 개인 번호로 앱에 기록하거나, 처음부터 다시 연습하거나, 예배 선택 화면으로 돌아갈 수 있습니다.
+            </p>
+            <div style="display:flex;flex-direction:column;gap:var(--space-sm);align-items:center;width:100%;">
+              <button id="openNamazKayitBtn" class="btn-primary" type="button" style="width:100%;">
+                내 예배 기록하기
+              </button>
+              <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;justify-content:center;width:100%;">
+                <button id="restartPrayerBtn" class="btn-secondary" type="button" style="flex:1;">처음부터 다시하기</button>
+                <button id="backToRekatBtn" class="btn-primary" type="button" style="flex:1;">예배 목록으로</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="sartlarView" class="view hidden" aria-label="우두와 예배의 조건">
+          <div class="sartlar-tab-container">
+            <div class="sartlar-sub-tab-bar">
+              <button id="sartlarMainTabBilgiler" class="sartlar-main-tab-btn" type="button">
+                <span>중요 안내</span>
+              </button>
+            </div>
+            <div class="sartlar-main-tab-bar">
+              <button id="sartlarMainTabAbdest" class="sartlar-main-tab-btn active" type="button">
+                <span>우두(세정)의 조건</span>
+              </button>
+              <button id="sartlarMainTabSartlar" class="sartlar-main-tab-btn" type="button">
+                <span>예배의 조건</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="sartlarAbdestContent">
+            <div id="abdestHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">예배 전 준비</div>
+                <h2 class="abdest-header-title">우두(세정)는 어떻게 하나요?</h2>
+                <p class="abdest-header-desc">우두(세정)를 시작하기 전에 마음으로 의도(니야트)를 세우고 “비스밀라히르 라흐마니르 라힘”이라고 말합니다. 신체 부위는 오른쪽부터 순서대로 씻으며, 물을 낭비하지 않도록 유의합니다.</p>
+              </div>
+            </div>
+            <div id="abdestStepsList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarNamazContent" class="hidden">
+            <div id="sartlarHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">12가지 핵심 요건과 준비</div>
+                <h2 class="abdest-header-title">예배의 조건</h2>
+                <p class="abdest-header-desc">예배가 올바르게 성립하려면 시작 전에 갖추어야 할 6가지 준비 조건(외부 조건)과 예배 중에 지켜야 할 6가지 필수 행위(내부 조건)가 있습니다.</p>
+              </div>
+            </div>
+            <div id="sartlarList" class="abdest-steps-list"></div>
+          </div>
+
+          <div id="sartlarBilgilerContent" class="hidden">
+            <div id="bilgilerHeaderCard" class="abdest-header-card">
+              <div>
+                <div class="abdest-header-kicker">안내 및 유의사항</div>
+                <h2 class="abdest-header-title">중요 안내</h2>
+                <p class="abdest-header-desc">이 페이지에서는 우두(세정)와 예배에 관한 중요한 정보와 유의해야 할 사항을 안내합니다. 주요 내용은 다음과 같습니다:</p>
+              </div>
+            </div>
+
+            <div class="abdest-steps-list">
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">1</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">수주드(절)를 할 때는 양발 발가락 바닥이 땅에 닿고 세워져 있어야 합니다.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">2</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">수주드(절)를 할 때는 이마 부분이 가려지지 않고 절하는 바닥에 직접 닿아야 합니다.</p>
+                </div>
+              </div>
+
+              <div class="abdest-step-card">
+                <div class="abdest-step-num">3</div>
+                <div class="abdest-step-body">
+                  <p class="abdest-step-desc" style="font-weight: 500; font-size: var(--body-size); color: var(--on-surface); margin: 0;">여성은 루쿠와 수주드를 할 때 남성과 달리 팔꿈치를 옆으로 벌리지 않고 몸에 가까이 붙입니다.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-warning-box">
+              <div class="warning-title-row">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <span>중요 참고</span>
+              </div>
+              <p>이 예배 앱은 교육 및 학습 목적으로 사용할 수 있습니다. 혼자서 예배를 드릴 수 있게 되었다면, 실제 예배 중에는 앱을 가이드로 사용하지 마십시오.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="egitimciView" class="view hidden" aria-label="교육자 및 학부모 안내">
+          <div class="abdest-header-card">
+            <div>
+              <div class="abdest-header-kicker">교육자 및 학부모 관리 시스템</div>
+              <h2 class="abdest-header-title">교육자 및 학부모 페이지</h2>
+              <p class="abdest-header-desc">이 시스템에는 별도의 페이지 비밀번호가 없습니다. 사용자에게 발급된 10자리 개인 번호는 오직 본인과 본인이 공유한 교사 또는 부모님만 알 수 있습니다. 아래에 10자리 번호를 입력하면 학생/자녀가 드린 예배, 시간, 점수 및 총점을 확인하고 PDF 보고서를 생성할 수 있습니다.</p>
+            </div>
+            <div class="egitimci-avatar-badge" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div class="info-box attention-box" style="border-left:4px solid var(--primary);">
+            <span class="setting-label" style="color:var(--primary);">주의</span>
+            <p style="margin:0;">앱을 사용하지 않고 예배를 드린 경우에도 점수를 기록하기 위해 아무 예배 페이지의 <strong>단계</strong> 메뉴에서 바로 마지막 단계로 이동해 기록 양식을 작성할 수 있습니다. 따라서 양식을 작성했다고 해서 반드시 앱을 따라 단계별로 예배를 드렸음을 의미하지는 않습니다.</p>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">10자리 번호로 조회하기</span>
+            <p>확인하려는 사용자의 10자리 개인 번호를 입력해 주세요.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="eduCodeInput">10자리 개인 번호</label>
+                <div class="code-input-row">
+                  <input id="eduCodeInput" class="form-input" type="text" inputmode="numeric" maxlength="10" placeholder="예: 4829103756">
+                  <button id="eduSearchBtn" class="btn-primary" type="button" style="flex-shrink:0;padding:0 18px;">조회</button>
+                </div>
+              </div>
+            </div>
+            <div id="eduError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div id="eduReportCard" class="info-box hidden">
+            <div class="edu-report-header">
+              <div id="eduProfileSummary" style="min-width:0;display:flex;flex-direction:column;gap:2px;"></div>
+              <button id="eduPdfBtn" class="pdf-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="12" y1="18" x2="12" y2="12"></line>
+                  <polyline points="9 15 12 18 15 15"></polyline>
+                </svg>
+                <span>PDF로 변환</span>
+              </button>
+            </div>
+            <div id="eduPdfStatus" class="status-toast" aria-live="polite"></div>
+            <div id="eduFilterTabs" class="edu-tabs-row" role="tablist" aria-label="예배 탭"></div>
+            <div id="eduPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="페이지 탭"></div>
+            <div id="eduRecordsList" class="record-list"></div>
+            <div id="eduTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="vakitlerView" class="view hidden" aria-label="예배 시간">
+          <div class="info-box">
+            <span class="setting-label">위치 선택 (국가 / 지역 / 도시 / 전 세계)</span>
+            <p>튀르키예의 81개 주와 973개 구역은 물론 전 세계 모든 국가와 도시 중에서 선택하거나, 검색창을 통해 원하는 지역을 즉시 찾을 수 있습니다.</p>
+            <div class="vakit-search-wrap">
+              <label class="form-label" for="vakitSearchInput">전 세계 빠른 위치 검색 (주 / 구역 / 도시)</label>
+              <div class="vakit-search-row">
+                <input id="vakitSearchInput" class="form-input" type="search" placeholder="예: 서울, 이스탄불, 메카, 도쿄...">
+                <button id="vakitSearchOnlineBtn" class="btn-secondary" type="button" style="flex-shrink:0;padding:0 12px;">전 세계 검색</button>
+              </div>
+              <div id="vakitSearchStatus" class="vakit-search-status"></div>
+              <div id="vakitSearchResults" class="vakit-search-results hidden"></div>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="vakitCountrySelect">국가</label>
+                <select id="vakitCountrySelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitProvinceSelect">주 / 지역</label>
+                <select id="vakitProvinceSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitDistrictSelect">구역 / 도시</label>
+                <select id="vakitDistrictSelect" class="form-select"></select>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="vakitMethodSelect">예배 시간 계산 기준</label>
+                <select id="vakitMethodSelect" class="form-select"></select>
+              </div>
+            </div>
+            <div id="vakitTzPill" class="tz-meta-pill">시간대: Europe/Istanbul</div>
+          </div>
+
+          <div class="info-box">
+            <div class="vakit-times-header">
+              <div>
+                <span class="setting-label" style="margin-bottom:2px;" id="vakitLocationHeading">일일 예배 시간</span>
+                <p id="vakitDateSub" style="margin:0;font-size:var(--label-size);"></p>
+              </div>
+            </div>
+            <div id="vakitTimesList" class="vakit-times-list"></div>
+          </div>
+        </section>
+
+        <section id="namazKayitView" class="view hidden" aria-label="예배 완료 기록">
+          <div class="info-box">
+            <span class="setting-label">예배 기록 화면 (10자리 번호 사용)</span>
+            <p>드롭다운 목록에서 10자리 개인 번호를 선택하여 드린 예배를 기록하세요. 점수는 선택한 위치의 예배 시간에 따라 계산됩니다.</p>
+            <div id="kayitLocationBadge" class="tz-meta-pill">선택된 위치: -</div>
+            <div id="kayitRuleHint" class="tz-meta-pill" style="margin-top:6px;display:block;line-height:1.45;">기록 규칙을 불러오는 중...</div>
+            <div id="kayitSyncBadge" class="tz-meta-pill hidden" style="margin-top:6px;display:block;line-height:1.4;"></div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="kayitCodeSelect">10자리 개인 번호 (선택 목록)</label>
+                <div class="code-input-row">
+                  <select id="kayitCodeSelect" class="form-select" aria-label="10자리 개인 번호" style="flex:1;min-width:0;">
+                    <option value="">선택하세요</option>
+                  </select>
+                  <button id="kayitUserDeleteBtn" class="btn-danger-outline" type="button" disabled aria-label="선택한 사용자 삭제">사용자 삭제</button>
+                </div>
+                <div id="kayitUserDeleteConfirmBox" class="delete-confirm-box hidden" role="alert">
+                  <div id="kayitUserDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+                  <div class="delete-confirm-actions">
+                    <button id="kayitUserDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">취소</button>
+                    <button id="kayitUserDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">예, 삭제</button>
+                  </div>
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="kayitVakitSelect">드린 예배</label>
+                <select id="kayitVakitSelect" class="form-select">
+                  <option value="sabah">파즈르 (새벽)</option>
+                  <option value="ogle">주흐르 (정오)</option>
+                  <option value="ikindi">아스르 (오후)</option>
+                  <option value="aksam">마그립 (일몰)</option>
+                  <option value="yatsi">이샤 (밤)</option>
+                </select>
+              </div>
+              <div class="two-col-row">
+                <div class="form-field">
+                  <label class="form-label" for="kayitDateInput">날짜 (오늘)</label>
+                  <input id="kayitDateInput" class="form-input" type="date" disabled aria-readonly="true" style="opacity:0.85;cursor:not-allowed;">
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="kayitTimeInput">시간</label>
+                  <input id="kayitTimeInput" class="form-input" type="time">
+                </div>
+              </div>
+              <button id="kayitSaveBtn" class="btn-primary" type="button" style="width:100%;">예배 기록 및 점수 계산</button>
+            </div>
+            <div id="kayitSaveStatus" class="status-toast" aria-live="polite"></div>
+            <div id="kayitSaveError" class="error-toast" aria-live="polite"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">10자리 번호가 없으신가요? (새 프로필)</span>
+            <p>이름과 생년월일을 입력하면 본인만의 고유한 10자리 기록·조회용 번호를 발급받을 수 있습니다.</p>
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="regFullNameInput">이름</label>
+                <input id="regFullNameInput" class="form-input" type="text" placeholder="예: 김민수">
+              </div>
+              <div class="form-field">
+                <label class="form-label">생년월일 (일 - 월 - 연)</label>
+                <div class="birth-row">
+                  <input id="regBirthDay" class="form-input" type="text" inputmode="numeric" maxlength="2" placeholder="일" aria-label="출생일">
+                  <select id="regBirthMonth" class="form-select" aria-label="출생월">
+                    <option value="">월</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                  </select>
+                  <input id="regBirthYear" class="form-input" type="text" inputmode="numeric" maxlength="4" placeholder="연" aria-label="출생연도">
+                </div>
+              </div>
+              <button id="regCreateBtn" class="btn-secondary" type="button" style="width:100%;">10자리 개인 번호 생성</button>
+            </div>
+            <div id="regError" class="error-toast" aria-live="polite"></div>
+            <div id="regResultBox" class="generated-code-box hidden">
+              <div style="font-size:var(--label-size);font-weight:600;color:var(--positive);">10자리 개인 번호가 생성되었습니다</div>
+              <div id="regGeneratedCode" class="generated-code-value"></div>
+              <div style="font-size:var(--label-size);color:var(--on-surface-variant);">이 번호는 기록 입력 및 조회용 비밀번호입니다. 선생님이나 부모님께만 공유해 주세요.</div>
+              <div id="regSyncHint" class="hidden" style="font-size:var(--label-size);color:#b45309;margin-top:4px;"></div>
+              <button id="regCopyCodeBtn" class="btn-secondary" type="button" style="margin-top:8px;min-height:36px;padding:4px 14px;font-size:var(--label-size);">번호 복사</button>
+            </div>
+          </div>
+
+          <div id="kayitReportCard" class="info-box hidden">
+            <span class="setting-label">개인 예배 기록</span>
+            <div id="kayitProfileSummary" class="profile-summary-bar"></div>
+            <div id="kayitRecordsActionBar" class="records-action-bar">
+              <div id="kayitSelectHint" style="font-size:0.74rem;color:var(--on-surface-variant);flex:1;">삭제할 기록을 탭하여 선택한 뒤 "삭제" 버튼을 눌러 주세요.</div>
+              <button id="kayitDeleteBtn" class="btn-danger-outline" type="button" style="min-height:36px;padding:0 14px;">삭제</button>
+            </div>
+            <div id="kayitDeleteConfirmBox" class="delete-confirm-box hidden" role="alert" style="margin-top:0;margin-bottom:8px;">
+              <div id="kayitDeleteConfirmText" style="font-size:var(--label-size);font-weight:600;color:var(--error);line-height:1.4;"></div>
+              <div class="delete-confirm-actions">
+                <button id="kayitDeleteCancelBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 12px;font-size:var(--label-size);">취소</button>
+                <button id="kayitDeleteConfirmBtn" class="btn-secondary" type="button" style="min-height:36px;padding:0 14px;font-size:var(--label-size);background:var(--error);color:#fff;border-color:var(--error);">예, 삭제</button>
+              </div>
+            </div>
+            <div id="kayitRecordStatus" class="status-toast" style="margin-top:0;margin-bottom:4px;" aria-live="polite"></div>
+            <div id="kayitRecordError" class="error-toast" style="margin-top:0;margin-bottom:4px;min-height:0;" aria-live="polite"></div>
+            <div id="kayitRecordsList" class="record-list"></div>
+            <div id="kayitPageTabs" class="edu-tabs-row hidden" role="tablist" aria-label="개인 기록 페이지" style="margin-top:8px;margin-bottom:4px;flex-wrap:wrap;"></div>
+            <div id="kayitTotalScoreBar" class="total-score-bar"></div>
+          </div>
+        </section>
+
+        <section id="settingsView" class="view hidden" aria-label="설정">
+          <div class="info-box">
+            <span class="setting-label">앱 언어 / Language</span>
+            <p>앱 언어를 선택하세요. 언어를 변경해도 현재 보고 있는 페이지에서 계속 이어집니다.</p>
+            <div class="pill-row" id="langRow"></div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">테마 (화면 모드)</span>
+            <p>밝은 테마(라이트 모드) 또는 어두운 테마(다크 모드)를 선택하세요.</p>
+            <div class="pill-row" id="themeRow">
+              <button class="pill-btn active" type="button" data-theme="light">라이트 모드</button>
+              <button class="pill-btn" type="button" data-theme="dark">다크 모드</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">성별 선택</span>
+            <p>선택한 성별에 따라 예배 자세 그림이 표시됩니다.</p>
+            <div class="pill-row" id="genderRow">
+              <button class="pill-btn active" type="button" data-gender="e">남성</button>
+              <button class="pill-btn" type="button" data-gender="k">여성</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">글자 크기</span>
+            <p>발음 표기와 한국어 의미 글자 크기를 조절합니다.</p>
+            <div class="pill-row" id="fontScaleRow">
+              <button class="pill-btn" type="button" data-scale="0.9">작게</button>
+              <button class="pill-btn active" type="button" data-scale="1">보통</button>
+              <button class="pill-btn" type="button" data-scale="1.2">크게</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">음성 안내</span>
+            <p>단계가 넘어갈 때 음성 낭송 또는 부드러운 알림음을 선택하세요.</p>
+            <div class="pill-row" id="audioModeRow">
+              <button class="pill-btn active" type="button" data-audio="voice">음성 낭송</button>
+              <button class="pill-btn" type="button" data-audio="chime">전환 알림음</button>
+              <button class="pill-btn" type="button" data-audio="silent">무음</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">자동 진행 속도</span>
+            <p>재생(▶) 버튼이 켜져 있을 때 다음 단계로 넘어가는 속도를 설정하세요.</p>
+            <div class="pill-row" id="speedSettingRow">
+              <button class="pill-btn" type="button" data-speed="0.75">0.75x</button>
+              <button class="pill-btn active" type="button" data-speed="1">1.0x</button>
+              <button class="pill-btn" type="button" data-speed="1.25">1.25x</button>
+              <button class="pill-btn" type="button" data-speed="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">표시 항목</span>
+            <p>예배 단계 화면에 표시할 텍스트 항목을 선택하세요.</p>
+            <div class="toggle-list">
+              <div class="toggle-row">
+                <span class="toggle-text">아랍어 원문</span>
+                <button id="toggleArabicBtn" class="switch-btn" type="button" role="switch" aria-checked="false" aria-label="아랍어 원문 표시"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">한국어 발음 표기</span>
+                <button id="toggleTransBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="한국어 발음 표기 표시"><span class="switch-thumb"></span></button>
+              </div>
+              <div class="toggle-row">
+                <span class="toggle-text">한국어 의미 (번역)</span>
+                <button id="toggleMeaningBtn" class="switch-btn" type="button" role="switch" aria-checked="true" aria-label="한국어 의미 표시"><span class="switch-thumb"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <span class="setting-label">저장된 진행 상태</span>
+            <p>하루에 예배를 하나씩 마칠 때마다 홈 화면의 해당 그림 테두리에 초록색 선이 표시됩니다. 이 초록색 테두리는 그날 드린 예배 수를 나타냅니다. 여기에서 완료한 예배 표시와 진행 상태를 초기화할 수 있습니다.</p>
+            <button id="resetProgressBtn" class="danger-btn" type="button">진행 상태 초기화</button>
+            <div id="resetStatus" class="status-toast" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="playerBar" class="player-bar hidden">
+        <button id="speedBtn" class="player-mini-btn" type="button" aria-label="재생 속도">1.0x</button>
+        <button id="prevStepBtn" class="player-mini-btn" type="button" aria-label="이전 단계">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="19 20 9 12 19 4 19 20"></polygon><line x1="5" y1="19" x2="5" y2="5"></line></svg>
+        </button>
+        <button id="playToggleBtn" class="play-circle" type="button" aria-label="재생 또는 일시정지">
+          <svg id="playIconSvg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <button id="nextStepBtn" class="player-mini-btn" type="button" aria-label="다음 단계">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4"></polygon><line x1="19" y1="5" x2="19" y2="19"></line></svg>
+        </button>
+        <button id="fontCycleBtn" class="player-mini-btn" type="button" aria-label="글자 크기 변경">Aa</button>
+      </footer>
+    </div>
+  </div>
+<script>
+window.NAMAZ_I18N = {
+  lang: "ko",
+  locale: "ko-KR",
+  speechLang: "ko-KR",
+  langSelectAria: "앱 언어 / Language",
+  choosePlaceholder: "선택하세요",
+
+  topbar: {
+    homeEyebrow: "단계별 가이드",
+    homeTitle: "예배 배우기",
+    rekatEyebrowTpl: "{sub} 시간",
+    rekatTitleTpl: "{name} 예배",
+    prayerEyebrowTpl: "{name} 예배",
+    sartlarEyebrow: "기본 조건 및 우두",
+    sartlarTitle: "우두와 예배의 조건",
+    egitimciEyebrow: "지도 및 확인",
+    egitimciTitle: "교육자 페이지",
+    vakitlerEyebrow: "위치 및 시간대",
+    vakitlerTitle: "예배 시간",
+    kayitEyebrow: "점수 기록",
+    kayitTitle: "예배 기록 화면",
+    settingsEyebrow: "환경설정",
+    settingsTitle: "화면 및 소리 설정"
+  },
+
+  texts: {
+    tekbir: {
+      trans: "알라후 아크바르",
+      meaning: "알라는 가장 위대하십니다."
+    },
+    subhanekeParts: [
+      { trans: "수브하나칼라훔마 와 비함디카", meaning: "오 알라여! 당신은 모든 결점에서 초월하신 분이시며, 저는 당신을 찬미하며 영광을 돌립니다." },
+      { trans: "와 타바라카스무카", meaning: "당신의 이름은 축복받으셨습니다." },
+      { trans: "와 타알라 잣두카", meaning: "당신의 위엄은 지극히 높으십니다." },
+      { trans: "와 라 일라하 가이루카", meaning: "당신 외에는 다른 신이 없습니다." }
+    ],
+    euzu: {
+      trans: "아우주 빌라히 미나쉬 샤이타니르 라짐",
+      meaning: "추방된 사탄(샤이탄)으로부터 알라께 피난처를 구합니다."
+    },
+    besmele: {
+      trans: "비스밀라히르 라흐마니르 라힘",
+      meaning: "자비로우시고 자애로우신 알라의 이름으로."
+    },
+    fatihaParts: [
+      { trans: "알함두 릴라히 랍빌 알라민", meaning: "모든 찬미는 온 세상의 주님이신 알라께 속합니다." },
+      { trans: "아르 라흐마니르 라힘", meaning: "그분은 자비로우시고 자애로우신 분이십니다." },
+      { trans: "말리키 야우밋 딘", meaning: "심판과 보응의 날의 주인이십니다." },
+      { trans: "이야카 나부두 와 이야카 나스타인", meaning: "우리는 오직 당신만을 경배하며, 오직 당신께만 도움을 구합니다." },
+      { trans: "이흐디나스 시라탈 무스타킴", meaning: "우리를 올바른 길로 인도해 주소서." },
+      { trans: "시라탈라지나 안암타 알라이힘", meaning: "당신께서 은혜를 베푸신 이들의 길로 인도해 주소서." },
+      { trans: "가이릴 마그두비 알라이힘 와 랏달린", meaning: "진노를 산 자들이나 방황하는 자들의 길이 아닌 길로 인도해 주소서." },
+      { trans: "아민", meaning: "주님, 우리의 기도를 받아주소서." }
+    ],
+    kevserParts: [
+      { trans: "인나 아아타이나칼 카우사르", meaning: "실로 우리는 그대에게 카우사르(풍성한 은혜)를 주었노라." },
+      { trans: "파살리 리랍비카 완하르", meaning: "그러므로 그대의 주님을 위해 예배드리고 희생 제물을 바치라." },
+      { trans: "인나 샤니아카 후왈 아브타르", meaning: "진정 끊어져 버릴 자는 그대를 미워하는 자이니라." }
+    ],
+    ihlasParts: [
+      { trans: "쿨 후왈라후 아하드", meaning: "말하라: 그분은 알라이시며, 유일하신 분이시라." },
+      { trans: "알라후스 사마드", meaning: "알라는 영원자존하신 분(사마드, 모든 존재가 그분께 의존하는 분)이시라." },
+      { trans: "람 얄리드 와 람 율라드", meaning: "그분은 낳지도 않으셨고 태어나지도 않으셨으며," },
+      { trans: "와 람 야쿤 라후 쿠푸완 아하드", meaning: "그분과 대등한 것은 아무것도 없느니라." }
+    ],
+    ruku: {
+      trans: "수브하나 랍비얄 아짐 (3회)",
+      meaning: "위대하신 나의 주님은 모든 결점에서 초월하신 분이십니다."
+    },
+    kavme: {
+      trans: "사미알라후 리만 하미다. 랍바나 라칼 함드.",
+      meaning: "알라는 자신을 찬미하는 자의 소리를 들으십니다. 우리 주님, 모든 찬미는 당신께 속합니다."
+    },
+    secde: {
+      trans: "수브하나 랍비얄 아알라 (3회)",
+      meaning: "지극히 높으신 나의 주님은 모든 결점에서 초월하신 분이십니다."
+    },
+    celse: {
+      trans: "알라후 아크바르 (두 수주드 사이의 짧은 앉음)",
+      meaning: "수주드에서 몸을 일으켜 잠시(타스비흐 한 번 할 정도) 앉았다가 두 번째 수주드로 나아갑니다."
+    },
+    tahiyyatParts: [
+      { trans: "앗타히야투 릴라히 왓살라와투 왓타이이바트", meaning: "모든 언어적·신체적·재물적 경배는 오직 알라께 속합니다." },
+      { trans: "앗살라무 알라이카 아이유한 나비유 와 라흐마툴라히 와 바라카투후", meaning: "오 선지자여, 알라의 평화와 자비와 축복이 당신 위에 있기를 바랍니다." },
+      { trans: "앗살라무 알라이나 와 알라 이바딜라히스 살리힌", meaning: "평화가 우리와 알라의 의로운 종들 위에 있기를 바랍니다." },
+      { trans: "아쉬하두 안 라 일라하 일랄라", meaning: "저는 알라 외에는 다른 신이 없음을 증언합니다." },
+      { trans: "와 아쉬하두 안나 무함마단 아브두후 와 라술루후", meaning: "그리고 무함마드가 그분의 종이자 사도이심을 증언합니다." }
+    ],
+    salliParts: [
+      { trans: "알라훔마 살리 알라 무함마딘 와 알라 알리 무함마드", meaning: "오 알라여! 무함마드와 무함마드의 공동체에게 자비를 베풀어 주소서." },
+      { trans: "카마 살라이타 알라 이브라히마 와 알라 알리 이브라힘", meaning: "이브라힘과 이브라힘의 공동체에게 자비를 베푸신 것처럼." },
+      { trans: "인나카 하미둔 마지드", meaning: "진정 당신은 찬미받으시기에 합당하시며 영광스러우신 분이십니다." }
+    ],
+    barikParts: [
+      { trans: "알라훔마 바리크 알라 무함마딘 와 알라 알리 무함마드", meaning: "오 알라여! 무함마드와 무함마드의 공동체에게 축복을 내려 주소서." },
+      { trans: "카마 바라크타 알라 이브라히마 와 알라 알리 이브라힘", meaning: "이브라힘과 이브라힘의 공동체에게 축복을 내리신 것처럼." },
+      { trans: "인나카 하미둔 마지드", meaning: "진정 당신은 찬미받으시기에 합당하시며 영광스러우신 분이십니다." }
+    ],
+    selamSag: {
+      trans: "앗살라무 알라이쿰 와 라흐마툴라 (오른쪽)",
+      meaning: "고개를 오른쪽 어깨로 돌리며 살람(인사)합니다: 알라의 평화와 자비가 여러분 위에 있기를 바랍니다."
+    },
+    selamSol: {
+      trans: "앗살라무 알라이쿰 와 라흐마툴라 (왼쪽)",
+      meaning: "고개를 왼쪽 어깨로 돌리며 살람(인사)합니다: 알라의 평화와 자비가 여러분 위에 있기를 바랍니다."
+    }
+  },
+
+  vakitler: {
+    sabah: { name: "파즈르 (새벽)", sub: "파즈르 예배", summary: "2 라카트 파르드(의무) 예배입니다.", rekatLabel: "2 라카트 파르드", niyet: "알라의 기쁨을 구하며 오늘의 파즈르(새벽) 파르드 예배를 드리고자 의도(니야트)합니다." },
+    ogle: { name: "주흐르 (정오)", sub: "주흐르 예배", summary: "4 라카트 파르드(의무) 예배입니다.", rekatLabel: "4 라카트 파르드", niyet: "알라의 기쁨을 구하며 오늘의 주흐르(정오) 파르드 예배를 드리고자 의도(니야트)합니다." },
+    ikindi: { name: "아스르 (오후)", sub: "아스르 예배", summary: "4 라카트 파르드(의무) 예배입니다.", rekatLabel: "4 라카트 파르드", niyet: "알라의 기쁨을 구하며 오늘의 아스르(오후) 파르드 예배를 드리고자 의도(니야트)합니다." },
+    aksam: { name: "마그립 (일몰)", sub: "마그립 예배", summary: "3 라카트 파르드(의무) 예배입니다.", rekatLabel: "3 라카트 파르드", niyet: "알라의 기쁨을 구하며 오늘의 마그립(일몰) 파르드 예배를 드리고자 의도(니야트)합니다." },
+    yatsi: { name: "이샤 (밤)", sub: "이샤 예배", summary: "4 라카트 파르드(의무) 예배입니다.", rekatLabel: "4 라카트 파르드", niyet: "알라의 기쁨을 구하며 오늘의 이샤(밤) 파르드 예배를 드리고자 의도(니야트)합니다." }
+  },
+
+  abdestSteps: [
+    { title: "의도(니야트)와 바스말라", farz: false, badge: "순나", desc: "“알라의 기쁨을 구하며 우두(세정)를 행하고자 의도합니다”라고 마음으로 의도하고 “비스밀라히르 라흐마니르 라힘”이라고 말합니다." },
+    { title: "손목까지 양손 씻기", farz: false, badge: "순나", desc: "손가락 사이사이를 문지르며 양손을 손목까지 세 번 씻습니다." },
+    { title: "입 헹구기 (마다마다)", farz: false, badge: "순나", desc: "오른손 바닥으로 물을 떠서 입안을 세 번 헹굽니다." },
+    { title: "코 헹구기 (이스틴샤크)", farz: false, badge: "순나", desc: "오른손 바닥으로 물을 코로 세 번 들이마신 뒤 왼손으로 깨끗이 풀어냅니다." },
+    { title: "얼굴 씻기", farz: true, badge: "파르드", desc: "이마 위쪽부터 턱 아래까지, 한쪽 귓불에서 다른 쪽 귓불까지 얼굴 전체를 세 번 씻습니다. (샤피이 학파에 따르면 얼굴을 씻을 때에도 우두 의도를 함께 세워야 합니다.)" },
+    { title: "팔꿈치까지 양팔 씻기", farz: true, badge: "파르드", desc: "먼저 오른팔, 다음으로 왼팔을 팔꿈치를 포함하여 마른 부분이 남지 않도록 각각 세 번씩 씻습니다." },
+    { title: "머리 쓸기 (마스흐)", farz: true, badge: "파르드", desc: "젖은 손으로 머리의 최소 4분의 1 이상을 쓸어 내립니다." },
+    { title: "귀와 목 쓸기 (마스흐)", farz: false, badge: "순나", desc: "새끼손가락으로 귀 안쪽을, 엄지손가락으로 귀 뒤쪽을, 손등으로 목 뒤를 쓸어 줍니다." },
+    { title: "복사뼈까지 양발 씻기", farz: true, badge: "파르드", desc: "먼저 오른발, 다음으로 왼발을 발가락 사이부터 시작해 복사뼈를 포함하여 각각 세 번씩 씻습니다." }
+  ],
+
+  sartlar: {
+    disTitle: "예배 밖의 6가지 조건 (준비 조건)",
+    icTitle: "예배 안의 6가지 조건 (예배의 필수 행위)",
+    dis: [
+      { name: "무형적 청결 (하다스로부터의 정화)", desc: "우두(세정)나 구슬(목욕)을 통해 세정이 풀린 상태나 대부정(주눕) 같은 규정상 불결함에서 정결해지는 것입니다." },
+      { name: "유형적 청결 (나자사로부터의 정화)", desc: "예배를 드릴 장소, 신체, 옷에 눈에 보이는 불결물과 오물이 없도록 깨끗이 하는 것입니다." },
+      { name: "신체 가림 (사트르 아우라)", desc: "예배 시 종교적으로 반드시 가려야 하는 신체 부위를 단정히 가리는 것입니다." },
+      { name: "키블라 방향 향하기 (이스티크발 키블라)", desc: "예배를 드릴 때 메카의 카바 방향(키블라)을 향해 서는 것입니다." },
+      { name: "예배 시간 (와크트)", desc: "각 예배를 정해진 예배 시간이 들어온 뒤에 드리는 것입니다." },
+      { name: "의도 (니야트)", desc: "어떤 예배를 드릴 것인지 마음속으로 분명히 인지하고 알라의 기쁨을 구하며 향하는 것입니다." }
+    ],
+    ic: [
+      { name: "입배 탁비르 (이프티타흐 탁비르)", desc: "“알라후 아크바르”라고 말하며 시작 탁비르로 예배에 들어가는 것입니다." },
+      { name: "서기 (키얌)", desc: "서 있을 수 있는 사람이 예배 중에 바르게 서 있는 것입니다." },
+      { name: "꾸란 낭송 (키라아트)", desc: "서 있는 자세(키얌)에서 꾸란의 파티하 장과 추가 수라(장)를 낭송하는 것입니다." },
+      { name: "허리 굽히기 (루쿠)", desc: "양손이 무릎에 닿도록 허리를 굽히고 잠시 머무르는 것입니다." },
+      { name: "엎드려 절하기 (수주드)", desc: "이마, 코, 양손, 양 무릎, 양발 끝을 바닥에 대고 온전한 복종으로 엎드리는 것입니다." },
+      { name: "마지막 앉음 (카다 아키라)", desc: "예배의 마지막에 앗타히야트(타샤후드)를 읽을 만큼의 시간 동안 앉아 있는 것입니다." }
+    ]
+  },
+
+  poseMeta: {
+    niyet: { title: "의도 (니야트)", cue: "키블라를 향해 서서 마음속으로 의도를 다집니다." },
+    tekbir: { title: "입배 탁비르", cue: "양손을 들어 올리며 탁비르를 외칩니다." },
+    kiyam: { title: "키얌 (서기)", cue: "바르게 서서 두 손을 모으고 키라아트를 낭송합니다." },
+    ruku: { title: "루쿠 (허리 굽히기)", cue: "등이 곧게 펴지도록 허리를 굽히고 양손을 무릎에 올립니다." },
+    kavme: { title: "카우마 (바로 서기)", cue: "루쿠에서 몸을 완전히 곧게 일으켜 섭니다." },
+    secde: { title: "수주드 (절)", cue: "이마, 코, 양손, 양 무릎, 양발 끝을 바닥에 댑니다." },
+    celse: { title: "잘사 (수주드 사이 앉음)", cue: "두 수주드 사이에 잠시 앉아 머뭅니다." },
+    oturus: { title: "앉음 (카다)", cue: "무릎을 꿇고 앉아 양손을 허벅지 위 무릎 근처에 올려둡니다." },
+    selam_sag: { title: "오른쪽 살람", cue: "고개를 오른쪽 어깨로 돌리며 살람합니다." },
+    selam_sol: { title: "왼쪽 살람", cue: "고개를 왼쪽 어깨로 돌리며 살람합니다." }
+  },
+
+  steps: {
+    prepLabel: "준비",
+    niyetBanner: "의도(니야트)를 세웁니다",
+    niyetMeaning: "키블라를 향해 서서 드릴 예배에 대해 마음속으로 의도(니야트)를 세웁니다.",
+    startLabel: "시작",
+    iftitahBanner: "입배 탁비르",
+    rekatLabelTpl: "{r} 라카트",
+    subhaneke: "수브하나카 기도",
+    euzu: "아우주 (피난 기도)",
+    besmele: "바스말라",
+    fatiha: "파티하 장 (수라 알파티하)",
+    kevser: "카우사르 장 (수라 알카우사르)",
+    ihlas: "이클라스 장 (수라 알이클라스)",
+    rukuTekbir: "루쿠로 내려가는 탁비르",
+    rukuTekbirMeaning: "“알라후 아크바르(알라는 가장 위대하십니다)”라고 말하며 루쿠로 허리를 굽힙니다.",
+    ruku: "루쿠",
+    kavme: "루쿠에서 바로 서기 (카우마)",
+    secde1Tekbir: "첫 번째 수주드 탁비르",
+    secde1TekbirMeaning: "“알라후 아크바르(알라는 가장 위대하십니다)”라고 말하며 수주드로 내려갑니다.",
+    secde1: "첫 번째 수주드",
+    celseTekbir: "두 수주드 사이 앉음 탁비르 (잘사)",
+    celseTekbirMeaning: "“알라후 아크바르(알라는 가장 위대하십니다)”라고 말하며 수주드에서 일어나 두 수주드 사이에 잠시 앉습니다.",
+    secde2Tekbir: "두 번째 수주드 탁비르",
+    secde2TekbirMeaning: "“알라후 아크바르(알라는 가장 위대하십니다)”라고 말하며 두 번째 수주드로 내려갑니다.",
+    secde2: "두 번째 수주드",
+    rekat2End: "2 라카트 마침",
+    firstSitTekbir: "첫 번째 앉음 탁비르",
+    sitTekbirMeaning: "앉는 자세로 옮기며 “알라후 아크바르”(알라는 가장 위대하십니다)라고 말합니다.",
+    firstSitTahiyyat: "첫 번째 앉음 · 앗타히야트",
+    lastSitLabel: "마지막 앉음",
+    lastSitTekbir: "마지막 앉음 탁비르",
+    lastSitTahiyyat: "마지막 앉음 · 앗타히야트",
+    salli: "알라훔마 살리 (살라와트)",
+    barik: "알라훔마 바리크 (살라와트)",
+    finishLabel: "마무리",
+    selamSag: "오른쪽 살람",
+    selamSol: "왼쪽 살람",
+    standNextLabelTpl: "{r} 라카트로 일어남",
+    standNextTekbirTpl: "{r} 라카트 기립 탁비르",
+    standNextMeaningTpl: "수주드에서 “알라후 아크바르”(알라는 가장 위대하십니다)라고 말하며 {r} 라카트를 위해 일어섭니다.",
+    stand3Label: "3 라카트로 일어남",
+    stand3Tekbir: "3 라카트 기립 탁비르",
+    stand3Meaning: "첫 번째 앉음에서 “알라후 아크바르”(알라는 가장 위대하십니다)라고 말하며 3 라카트를 위해 일어섭니다."
+  },
+
+  methodShort: {
+    DIYANET: "디야네트",
+    MWL: "MWL",
+    ISNA: "ISNA",
+    UMM_AL_QURA: "움 알쿠라",
+    EGYPTIAN: "이집트",
+    KARACHI: "카라치",
+    SINGAPORE: "싱가포르",
+    DUBAI: "두바이",
+    KUWAIT: "쿠웨이트",
+    QATAR: "카타르",
+    TEHRAN: "테헤란"
+  },
+
+  methodFull: {
+    AUTO: "자동 (지역 기준)",
+    DIYANET: "튀르키예 종무청 (Diyanet)",
+    MWL: "세계무슬림연맹 (MWL)",
+    ISNA: "북미이슬람협회 (ISNA)",
+    UMM_AL_QURA: "움 알쿠라 (메카)",
+    EGYPTIAN: "이집트 측량청",
+    KARACHI: "카라치 이슬람학 대학",
+    SINGAPORE: "싱가포르 / 말레이시아 (MUIS)",
+    DUBAI: "두바이 / UAE",
+    KUWAIT: "쿠웨이트",
+    QATAR: "카타르",
+    TEHRAN: "테헤란"
+  },
+
+  timeRows: {
+    imsak: "파즈르 (임사크/새벽)",
+    gunes: "일출",
+    ogle: "주흐르 (정오)",
+    ikindi: "아스르 (오후)",
+    aksam: "마그립 (일몰)",
+    yatsi: "이샤 (밤)",
+    nextBadge: "다음"
+  },
+
+  vakitLabels: {
+    sabah: "파즈르 (새벽)",
+    ogle: "주흐르 (정오)",
+    ikindi: "아스르 (오후)",
+    aksam: "마그립 (일몰)",
+    yatsi: "이샤 (밤)"
+  },
+
+  statusLabels: {
+    on_time_30: "정시",
+    in_time: "30분+",
+    qada: "카다"
+  },
+
+  ui: {
+    progressPillTpl: "{done} / {total} 파르드",
+    stepMetaTpl: "단계 {idx} / {total}",
+    playAria: "재생",
+    pauseAria: "일시정지",
+    audioVoice: "음성",
+    audioChime: "알림음",
+    audioSilent: "무음",
+    genderMalePill: "남성용",
+    genderFemalePill: "여성용",
+    copiedBtn: "복사됨 ✓",
+    copyBtn: "번호 복사",
+    resetConfirmBtn: "확인하려면 다시 탭하세요",
+    resetBtn: "진행 상태 초기화",
+    resetDone: "저장된 모든 진행 상태가 초기화되었습니다.",
+    offlineFoundTpl: "{n}개의 위치를 찾았습니다 (오프라인 목록). 더 작은 지역은 \"전 세계 검색\"을 눌러 주세요.",
+    offlineNotFound: "저장된 목록에서 일치하는 위치를 찾지 못했습니다. \"전 세계 검색\"으로 온라인 검색을 이용하세요.",
+    searchMinChars: "검색하려면 최소 2글자 이상 입력해 주세요.",
+    searchingOnline: "전 세계에서 검색 중...",
+    onlineFoundTpl: "전 세계에서 {n}개의 결과를 찾았습니다:",
+    onlineNotFound: "온라인 결과를 가져오지 못했거나 일치하는 항목이 없습니다. 인터넷 연결을 확인해 주세요.",
+    searchError: "검색 중 오류가 발생했습니다.",
+    selectedLocTpl: "선택된 위치: {prov} / {dist}",
+    selectedCustomLocTpl: "전 세계 검색에서 선택됨: {prov} / {dist}",
+    tzPillTpl: "시간대: {tz} · 기준: {method}",
+    localTimeTpl: "현지 시각: {hm}",
+    syncOfflineTpl: "오프라인 모드: {n}건의 기록이 기기에 보관 중입니다. 인터넷에 연결되면 자동으로 클라우드에 전송됩니다.",
+    syncPendingTpl: "클라우드 동기화 대기 중 ({n}건). 인터넷에 연결되면 자동으로 전송됩니다.",
+    syncSuccess: "대기 중이던 모든 로컬 기록이 클라우드에 성공적으로 동기화되었습니다 ✓",
+    optLoggedTpl: "{base} (오늘 기록됨)",
+    optActiveTpl: "{base} (현재 시간)",
+    optQadaTpl: "{base} (카다 · 직전 시간)",
+    optClosedTpl: "{base} (종료됨)",
+    eligBeforeFajr: "파즈르(임사크) 시간 전에는 오늘의 예배가 아직 시작되지 않았습니다. 지난 날짜나 이후 시간의 예배는 기록할 수 없습니다.",
+    eligActivePartTpl: "현재 시간: {vakit}",
+    eligQadaPartTpl: "카다(직전 예배만 가능): {vakit}",
+    eligRuleSuffixTpl: "{parts}. 과거/미래 날짜 및 이전/이후 예배 시간은 허용되지 않으며, 같은 예배 시간에는 중복 기록할 수 없습니다.",
+    eligLoggedTodayTpl: " 오늘 기록된 예배: {list}.",
+    kayitLocBadgeTpl: "선택된 위치: {prov} / {dist} ({tz})",
+    errInvalidName: "올바른 이름을 입력해 주세요.",
+    errBirthFormat: "생년월일을 일(2자리), 월(2자리), 연(4자리) 숫자로 입력해 주세요.",
+    errBridgeUnavailable: "앱 데이터 브리지에 연결할 수 없습니다.",
+    errInvalidBirth: "올바른 생년월일을 입력해 주세요.",
+    errProfileCreate: "프로필을 생성할 수 없습니다. 입력 정보를 확인해 주세요.",
+    regOfflineHint: "오프라인으로 저장되었습니다. 인터넷에 연결되면 자동으로 클라우드에 전송됩니다.",
+    errRegisterGeneric: "등록 중 오류가 발생했습니다.",
+    errSelectCode: "드롭다운 목록에서 10자리 개인 번호를 선택해 주세요.",
+    errSelectCodeFirst: "먼저 드롭다운 목록에서 10자리 개인 번호를 선택해 주세요.",
+    errCloudUnavailable: "클라우드 데이터베이스에 연결할 수 없습니다. 인터넷 연결을 확인해 주세요.",
+    errCodeRecordsNotFound: "이 10자리 번호에 해당하는 기록을 찾을 수 없습니다.",
+    errDateTimeRequired: "날짜와 시간을 선택해 주세요.",
+    savingStatus: "저장 중...",
+    errCodeNotFound: "10자리 번호를 찾을 수 없습니다. 먼저 아래에서 새 번호를 생성해 주세요.",
+    errDuplicatePrayer: "이 예배 시간은 오늘 이미 기록되었습니다. 같은 예배 시간에 중복 입력할 수 없습니다.",
+    errPastDate: "어제 및 지난 날짜의 예배는 기록할 수 없습니다.",
+    errFutureDate: "미래 날짜에는 예배를 기록할 수 없습니다.",
+    errFutureTime: "현재보다 앞선 미래 시각으로는 예배를 기록할 수 없습니다.",
+    errFuturePrayer: "아직 시간이 되지 않은 이후 예배는 기록할 수 없습니다.",
+    errOldQada: "카다(보충 예배)는 현재 예배 시간 바로 직전의 예배에만 해당하며, 그보다 이전 예배는 허용되지 않습니다.",
+    errBeforeStart: "선택한 시각은 해당 예배 시작 시간보다 이를 수 없습니다.",
+    errInvalidDateTime: "올바른 날짜와 시간을 입력해 주세요.",
+    errCloudConnect: "클라우드 데이터베이스에 연결하지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.",
+    errSaveGeneric: "예배를 저장할 수 없습니다. 입력 정보를 확인해 주세요.",
+    savedCloudTpl: "{vakit} 예배가 기록되어 클라우드에 전송되었습니다 ({status}: +{score}점). 총점: {total}",
+    savedLocalTpl: "{vakit} 예배가 기기에 저장되었습니다 ({status}: +{score}점). 총점: {total}. 인터넷에 연결되면 자동으로 클라우드에 전송됩니다.",
+    errSaveException: "저장 중 오류가 발생했습니다.",
+    errPickUserToDelete: "먼저 \"선택하세요\" 목록에서 삭제할 사용자를 선택해 주세요.",
+    errNoUsersToDelete: "삭제할 등록된 사용자가 없습니다.",
+    confirmDeleteUserTpl: "{label} 사용자를 이 기기의 로컬 목록에서만 제거하려고 합니다(서버 기록은 유지됩니다). 계속하시겠습니까?",
+    deletingUserStatus: "로컬 목록에서 사용자를 제거하는 중...",
+    errDeleteUserFailed: "사용자를 삭제할 수 없습니다.",
+    deletedUserDoneTpl: "{label} 사용자가 로컬 목록에서 제거되었습니다. 서버의 데이터는 안전하게 보관되며, 새 사용자를 생성하면 새로운 10자리 번호가 발급됩니다.",
+    errDeleteUserException: "사용자 삭제 중 오류가 발생했습니다.",
+    errPickRecordToDelete: "먼저 아래에서 삭제할 예배 기록을 탭하여 선택해 주세요.",
+    confirmDeleteRecordTpl: "{date} · {vakit} · {time} ({score}점) 기록을 영구적으로 삭제하시겠습니까?",
+    deletingRecordStatus: "기록 삭제 중...",
+    errCloudPermDenied: "클라우드 삭제 권한이 거부되었습니다. Firestore 규칙을 확인해 주세요.",
+    errDeleteRecordFailed: "기록을 삭제할 수 없습니다.",
+    deletedRecordCloudTpl: "{date} · {vakit} 기록이 기기와 클라우드에서 모두 삭제되었습니다.",
+    deletedRecordLocalTpl: "{date} · {vakit} 기록이 기기에서 삭제되었습니다. 인터넷에 연결되면 클라우드에서도 삭제됩니다.",
+    errDeleteRecordException: "기록 삭제 중 오류가 발생했습니다.",
+    profileMetaTpl: "생년월일: {birth} · 번호: {code}",
+    noRecordsYet: "아직 예배 기록이 없습니다.",
+    localPendingBadge: "⏳ 로컬",
+    ptsShortTpl: "{score}점",
+    pageAriaTpl: "{n}페이지",
+    totalScoreLeftTpl: "총점 (예배 {n}회)",
+    totalScoreRightTpl: "{score}점",
+    errEnterFullCode: "10자리 개인 번호를 모두 정확히 입력해 주세요.",
+    errUserNotFound: "이 10자리 번호에 해당하는 사용자를 찾을 수 없습니다.",
+    errQueryException: "조회 중 오류가 발생했습니다.",
+    tabAllTpl: "전체 ({n})",
+    tabPageTpl: "탭 {n}",
+    noRecordsInTab: "이 탭에는 예배 기록이 없습니다.",
+    tabScoreLeftTpl: "탭 점수: {tabScore}점 · 전체 총점",
+    pdfNotReady: "PDF 생성기가 아직 준비되지 않았습니다.",
+    pdfPreparing: "PDF를 준비하는 중...",
+    pdfCreated: "PDF 보고서가 생성되었습니다.",
+    errCloudUserNotFound: "이 10자리 번호에 해당하는 사용자를 클라우드에서 찾을 수 없습니다.",
+    errPdfCreate: "PDF를 생성할 수 없습니다.",
+    errPdfException: "PDF 생성 중 오류가 발생했습니다."
+  }
+};
+</script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore-compat.js"></script>
+<script src="../locations_data.js"></script>
+<script src="../namaz-web-bridge.js"></script>
+<script src="app-engine.js"></script>
+</body>
+</html>
